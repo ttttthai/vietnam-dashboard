@@ -257,3 +257,40 @@ Check 12.27 vs 11.94 against the SBV table; HNX October bonds; the 955,867.4 bn 
 
 ### Next run should
 Replace Finance's provisional 13/11 week; check SBV September tables; MoF weekly point (~12/11) in both Investing and Policy; NA phase-2 votes; grep old values (25,615; 98.29; 74.1%; "chưa biểu quyết") across all files including narration.
+
+
+## 2026-11-20 — weekly pre-approved run (cross-tab consistency after the eight tab agents)
+
+### Learned
+1. **Final accounts do not keep a fixed lag.** 2024 was approved in April 2026; 2025 on 13/11/2026, about five months earlier than the calendar said. The rule now says "either session". The resolution gives balanced totals with carry-overs, so only the deficit and borrowing can replace the estimate; the 2025 column in Economy is mixed until the MoF tables come.
+2. **A cross-reference goes stale inside one run.** Geopolitics wrote "the Finance tab stores 88.8/11.2" while Finance moved to 90/10 in the same run. Sentences that name another tab's stored value need a re-read at the end.
+3. **Old history notes keep the word "pending".** Policy's 17/10 budget entry still waited for a vote that happened on 9/11. Search the old status words ("chờ", "chưa biểu quyết", "pending") each run, not only old numbers.
+4. **Ceiling and list price differ by a few dong.** E5 RON92 18,576 (ministries) vs 18,570 (Petrolimex). Both right; each needs its label. A reader returned 18,670 from VnExpress: one page read is not enough to overturn three agreeing sources.
+5. **Customs half-month data reconcile with NSO to 0.1 bn.** Adding the half month to NSO's 10M gives the Customs cumulative within the October estimate gap. A quick sum is a good contradiction test.
+6. **Registration statistics are a second source, not a new vintage.** NSO's civil-registration TFR (1.66) sits beside the survey TFR (1.93) with 83.9% completeness. A guard line in the owner's definition and in the inventory is cheaper than finding it later in a film.
+7. **The weekly run ends before Friday events.** NA votes on 20–21/11 and Friday's fixing fall after Thursday 23:59. A follow-up check belongs in the schedule when a known event is the next day.
+8. **Search engines fail on same-day and same-week facts**: both date-specific queries returned older years. Not finding a second outlet for +13.26% is weak evidence; the label stays "one source".
+9. **Single-source labels must travel with the number.** Policy labelled the instrument but not the stance.
+
+### Convention recorded (Policy's question)
+Step series: a setting fixed by a signed document with a future effective date goes into `series` at that date as well as into `history` (as `ldr_cap` does for 1/12/2026), so the chart shows the scheduled step. `current_value` and `effective` stay on the setting in force today. Proposals and drafts never enter `series`. Under this rule `regional_minimum_wage.series` should gain 2027-01-01 = 5,700,000 (Decree 399/2026/NĐ-CP). Data not restructured this run; Policy applies it next run.
+
+### Decision recorded
+The Securities Law amendment is not added to `policy.json`: the registry covers monetary and fiscal instruments. It stays with Strategy and Investing.
+
+### Rules revised (evidence in release_calendar.json)
+`mof_final_accounts` (either session; confidence lowered to medium), `na_sessions` (phase-1 tally, phase-2 slots, follow-up), `mof_public_investment` (third observation: 6 days), `sbv_credit_total` (mid-month speech figures), `fed_fomc`, `sbv_central_rate`. New: `customs_half_month_trade`, `nso_crvs_report`, `fuel_price_period`, `lpg_monthly`, `retail_shelf_prices`, `numbeo_crowd`, `utility_tariffs`.
+
+### Files written
+- Data fixes under the weekly brief, each logged in the run report: `data/economy.json` (2025 deficit final, `final_accounts_2025`, notes; fuel ceiling label), `data/policy.json` (budget_2027 17/10 note; single-source label in the monetary stance), `data/geopolitics.json` (Fed-odds wording in the US actor and the minutes event).
+- Research: `inventory.json` (30 families refreshed, `soc.crvs` added), `release_calendar.json`, `source_log.json` (7 hosts updated, 4 added, probe row), `schedule.json` (2 jobs added, 2 reasons extended), `priority_watch.json`, `consistency_report.md` (Y1–Y14), `update_plan.md`, `living_log.md` (line for 20/11).
+
+### Agent-definition edits
+- `policy.md`: conventions block (future-dated steps in `series`; rewrite old "pending" notes; registry scope; single-source label everywhere; final accounts can come in autumn).
+- `economy.md`: final-account timing; the 2025 column is mixed (pitfall rewritten); fuel prices are ceilings; Customs half-month trade.
+- `society.md`: the registration TFR is never the fertility rate.
+- `geopolitics.md`: re-read Finance's stored value at the end of the run; ceiling vs list wording.
+- `living.md`: timing notes and the list-price label.
+
+### Next run should
+Read the phase-2 vote results in all four tabs; check that Policy added the 2027 wage point; replace Finance's provisional 20/11 week; confirm +13.26% against the SBV statement; search old status words as well as old numbers; check the narration items in the plan were refreshed.

@@ -1,11 +1,11 @@
 {
  "_meta": {
   "owner": "Investing agent",
-  "as_of": "2026-11-13",
-  "note": "Drop-in replacement for the MACRO dict hard-coded in invest.py (same keys and structure; extra keys are additive). Values re-checked 2026-10-06 against the latest releases (NSO 9M/Q3-2026 report and Sep-2026 CPI of 03/10/2026; MoF public-investment disbursement to 30/09/2026). All via search-engine excerpts: nso.gov.vn, mof.gov.vn and press pages are blocked from the sandbox. Changes vs invest.py: public_invest.plan_bn 991,931.6 -> 1,022,607 (the 62.9% headline rate is of the full plan; 991,931.6 is the plan excluding the 5% local reserve for the Lao Cai-Hanoi-Hai Phong railway, on which the rate is 64.8%, now in plan_ex_rail_bn / pct_ex_rail); gdp.q4_required_est 12.5 -> 12.6 (same formula, rounded correctly). Refreshed by Economy after each NSO monthly release (next: 03/11/2026). 2026-10-07: added MACRO.gdp.history_quarterly (Q1-2024…Q3-2026, additive key) for the I01 animation. 2026-11-06 (weekly run, Investing agent): additive keys only. No GDP release since 03/10, so MACRO.gdp is unchanged. Existing cpi and public_invest fields deliberately stay at their September/30-09 values because the page labels them 'T9' / '9T' and they are not comparable with the new plan base; newer data is in cpi.latest and public_invest.latest. New MACRO.fdi, MACRO.focus, MACRO.events are served through /api/invest/context under macro.* with no code change. 2026-11-06 (Research): MACRO.fdi re-pointed to the NSO report and economy_sync resolved; public_invest.latest gained the yoy comparison and the NSO concept note. 2026-11-13 (weekly run, Investing agent): additive keys only. No NSO/FDI/CPI release since 03/11, so gdp, cpi, fdi unchanged. public_invest.latest gained the MoF report number and central/local rates of the 31/10 report; weekly_path gained 29/10 and 05/11 (new plan base 964,354.3); new public_invest.latest_weekly (05/11). focus.POW gained SHS analyst statements (BBW 09/11); focus.GEE conflict on the rename updated; events gained the NA session close (21/11) and the GEE written vote (22/10)."
+  "as_of": "2026-11-20",
+  "note": "Drop-in replacement for the MACRO dict hard-coded in invest.py (same keys and structure; extra keys are additive). Values re-checked 2026-10-06 against the latest releases (NSO 9M/Q3-2026 report and Sep-2026 CPI of 03/10/2026; MoF public-investment disbursement to 30/09/2026). All via search-engine excerpts: nso.gov.vn, mof.gov.vn and press pages are blocked from the sandbox. Changes vs invest.py: public_invest.plan_bn 991,931.6 -> 1,022,607 (the 62.9% headline rate is of the full plan; 991,931.6 is the plan excluding the 5% local reserve for the Lao Cai-Hanoi-Hai Phong railway, on which the rate is 64.8%, now in plan_ex_rail_bn / pct_ex_rail); gdp.q4_required_est 12.5 -> 12.6 (same formula, rounded correctly). Refreshed by Economy after each NSO monthly release (next: 03/11/2026). 2026-10-07: added MACRO.gdp.history_quarterly (Q1-2024…Q3-2026, additive key) for the I01 animation. 2026-11-06 (weekly run, Investing agent): additive keys only. No GDP release since 03/10, so MACRO.gdp is unchanged. Existing cpi and public_invest fields deliberately stay at their September/30-09 values because the page labels them 'T9' / '9T' and they are not comparable with the new plan base; newer data is in cpi.latest and public_invest.latest. New MACRO.fdi, MACRO.focus, MACRO.events are served through /api/invest/context under macro.* with no code change. 2026-11-06 (Research): MACRO.fdi re-pointed to the NSO report and economy_sync resolved; public_invest.latest gained the yoy comparison and the NSO concept note. 2026-11-13 (weekly run, Investing agent): additive keys only. No NSO/FDI/CPI release since 03/11, so gdp, cpi, fdi unchanged. public_invest.latest gained the MoF report number and central/local rates of the 31/10 report; weekly_path gained 29/10 and 05/11 (new plan base 964,354.3); new public_invest.latest_weekly (05/11). focus.POW gained SHS analyst statements (BBW 09/11); focus.GEE conflict on the rename updated; events gained the NA session close (21/11) and the GEE written vote (22/10). 2026-11-20 (weekly run, Investing agent): additive keys only. No NSO/GDP/CPI/FDI release since 03/11 (next 03/12), so gdp, cpi, fdi unchanged; public_invest.latest (31/10 monthly report) unchanged. weekly_path gained 12/11 (plan base now 969,595.3); public_invest.latest_weekly moved from 05/11 to 12/11 (the 05/11 point stays in weekly_path). focus.POW.plan_2026 gained 'adjusted' (plan raised 10/11; original revenue/pat keys kept). events: POW plan adjustment (10/11), Securities Law amendment passed (13/11) and its effective date (01/03/2027) added; NA close row and GAS dividend row re-read."
  },
  "MACRO": {
-  "as_of": "2026-11-13",
+  "as_of": "2026-11-20",
   "gdp": {
    "q1": 8.15,
    "q2": 8.81,
@@ -137,6 +137,15 @@
       "plan_bn": 964354.3,
       "pct_ex_rail": 76.8,
       "url": "https://vietstock.vn/2026/11/den-ngay-511-giai-ngan-von-dau-tu-cong-vuot-74-ke-hoach-5-bo-co-quan-van-duoi-20-768-1514113.htm"
+     },
+     {
+      "date": "2026-11-12",
+      "disbursed_bn": 730006.4,
+      "pct": 75.3,
+      "plan_bn": 969595.3,
+      "pct_ex_rail": 77.7,
+      "note": "on the 969,595.3 base (central plan raised again); not comparable with the 74.37% at 05/11, which is on 964,354.3",
+      "url": "https://baochinhphu.vn/giai-ngan-von-dau-tu-cong-vuot-75-ke-hoach-102261118173429117.htm"
      }
     ],
     "pct_yoy_pts": 19.7,
@@ -170,41 +179,53 @@
     "split_verified": "article text read 2026-11-13 (Báo Đấu thầu, 04/11/2026): 'vốn ngân sách trung ương đạt 182.047,2 tỷ đồng, bằng 59,6%', 'vốn ngân sách địa phương đạt 526.520,2 tỷ đồng, bằng 81%', 76,6% ex-rail."
    },
    "latest_weekly": {
-    "as_of_date": "2026-11-05",
-    "disbursed_bn": 717161.3,
-    "plan_bn": 964354.3,
-    "pct": 74.37,
-    "plan_ex_rail_bn": 933678.9,
-    "pct_ex_rail": 76.8,
-    "plan_central_bn": 314127.7,
+    "as_of_date": "2026-11-12",
+    "disbursed_bn": 730006.4,
+    "plan_bn": 969595.3,
+    "pct": 75.3,
+    "plan_ex_rail_bn": 938920.0,
+    "pct_ex_rail": 77.7,
+    "plan_central_bn": 319368.7,
     "plan_local_bn": 650226.6,
     "central_bn": null,
     "local_bn": null,
-    "week_disbursed_bn": 25338.1,
-    "prior_week_disbursed_bn": 17853.1,
+    "week_disbursed_bn": 12845.1,
+    "prior_week_disbursed_bn": 25338.1,
     "prior": {
-     "date": "2026-10-29",
-     "disbursed_bn": 691823.2,
-     "pct": 71.74
+     "date": "2026-11-05",
+     "disbursed_bn": 717161.3,
+     "pct": 74.37,
+     "plan_bn": 964354.3,
+     "pct_on_current_base_est": 73.97,
+     "pct_on_current_base_method": "≈ derived, not published: 717,161.3 / 969,595.3"
     },
     "other_plan_figures": {
      "na_approved_bn": 1105823.4,
-     "gov_assigned_bn": 969595.4,
+     "gov_assigned_bn": 969595.3,
      "gov_not_yet_assigned_central_bn": 136228.0,
-     "local_increase_bn": 59223.7,
-     "total_incl_local_increase_bn": 1023577.9,
-     "allocated_to_projects_bn": 1007393.7,
-     "allocated_ex_local_increase_bn": 948170.1,
-     "allocated_ex_local_increase_pct": 98.3,
-     "unallocated_central_bn": 16184.2
+     "local_increase_bn": 60203.1,
+     "total_incl_local_increase_bn": 1029798.4,
+     "total_incl_local_increase_as_of": "2026-11-17",
+     "allocated_to_projects_bn": 1015065.3,
+     "allocated_central_bn": 304835.3,
+     "allocated_local_bn": 710230.0,
+     "allocated_ex_local_increase_bn": 954862.3,
+     "allocated_ex_local_increase_pct": 98.5,
+     "unallocated_central_bn": 14733.0,
+     "unallocated_note": "14,733 bn (1.5% of the PM-assigned plan), described as central-budget capital of 9 central bodies and 29 localities. 969,595.3 − 954,862.3 = 14,733.0 checks; central plan less central allocated (319,368.7 − 304,835.3) gives 14,533.4, a 199.6 bn gap the articles do not explain."
     },
     "slow_central_bodies_below_20pct": 5,
-    "period": "cumulative to 05/11/2026 (weekly quick report)",
-    "source": "Bộ Tài chính, công văn 18175/BTC-ĐTPT ngày 11/11/2026 (báo cáo nhanh hằng tuần), as reported by Vietstock (FILI) 12/11/2026 and Thời báo Tài chính Việt Nam 11/11/2026",
-    "url": "https://vietstock.vn/2026/11/den-ngay-511-giai-ngan-von-dau-tu-cong-vuot-74-ke-hoach-5-bo-co-quan-van-duoi-20-768-1514113.htm",
-    "alt_url": "https://thoibaotaichinhvietnam.vn/giai-ngan-dau-tu-cong-tang-toc-trong-tuan-dau-thang-11-206777.html",
-    "verified": "both article texts read 2026-11-13; 717,161.3 / 964,354.3 = 74.37% and 717,161.3 / 933,678.9 = 76.81% checked; 691,823.2 + 25,338.1 = 717,161.3 checks. MoF original not seen; central/local disbursed amounts not given (null).",
-    "conflict": "Plan base changed again: 955,867.4 bn in the 31/10 monthly report (908/BC-BTC) vs 964,354.3 bn in the 05/11 weekly report, which also restates 29/10 on the new base (central plan 305,640.8 → 314,127.7, +8,486.9, ≈ derived; local unchanged at 650,226.6). On the 964,354.3 base, 31/10 would be ≈ 73.5% (708,567.4 / 964,354.3, derived). Do not compare 74.37% with 74.1% as a 0.3-point rise; the amount rose ≈ 8,593.9 bn from 31/10 to 05/11 (derived, mixing a monthly and a weekly report)."
+    "slow_central_bodies_zero_disbursed": 1,
+    "below_national_average": {
+     "central_bodies": 27,
+     "localities": 17
+    },
+    "period": "cumulative to 12/11/2026 (weekly quick report)",
+    "source": "Bộ Tài chính, báo cáo 18586/BTC-ĐTPT ngày 17/11/2026 (báo cáo nhanh hằng tuần), as reported by Báo Điện tử Chính phủ 18/11/2026 and Vietstock 19/11/2026",
+    "url": "https://baochinhphu.vn/giai-ngan-von-dau-tu-cong-vuot-75-ke-hoach-102261118173429117.htm",
+    "alt_url": "https://vietstock.vn/2026/11/giai-ngan-von-dau-tu-cong-vuot-75-ke-hoach-761-1516002.htm",
+    "verified": "both article texts read 2026-11-20; 730,006.4 / 969,595.3 = 75.29% and 730,006.4 / 938,920 = 77.75% (published 75.3% and 77.7%) checked; 717,161.3 + 12,845.1 = 730,006.4 checks; 319,368.7 + 650,226.6 = 969,595.3 checks; 969,595.3 + 60,203.1 = 1,029,798.4 checks. MoF original not seen; central/local disbursed amounts and the comparison with the same period of 2025 are not given (null).",
+    "conflict": "Plan base changed a third time: 955,867.4 bn (31/10 monthly report 908/BC-BTC) → 964,354.3 bn (05/11 weekly) → 969,595.3 bn (12/11 weekly; central plan 314,127.7 → 319,368.7, +5,241.0, ≈ derived; local unchanged at 650,226.6). The report still quotes 05/11 as 74.37%, which is on the 964,354.3 base; on the 969,595.3 base 05/11 would be ≈ 73.97% (derived), so the published 74.37 → 75.3 understates the same-base change (≈ +1.3 points, derived). Compare amounts, not rates: +12,845.1 bn in the week to 12/11 against +25,338.1 bn in the week to 05/11 (about half)."
    }
   },
   "cpi": {
@@ -267,7 +288,7 @@
    "economy_sync": "Resolved 2026-11-06 (Research): all values match data/economy.json ECON_OFFICIAL.ytd_latest (Jan–Oct 2026) and the NSO report."
   },
   "focus": {
-   "as_of": "2026-11-13",
+   "as_of": "2026-11-20",
    "disclaimer": "Thông tin mang tính mô tả, không phải khuyến nghị đầu tư. / Descriptive information only, not investment advice.",
    "basis": "Q3-2026 and 9M-2026 unaudited figures as reported by the press from company statements; primary HOSE filings were not opened and the Vietcap statement cross-check was not available this run. bn VND.",
    "POW": {
@@ -301,17 +322,45 @@
     "plan_2026": {
      "revenue": 49887,
      "pat": 1124,
-     "url": "https://mekongasean.vn/chi-sau-6-thang-pv-power-vuot-chi-tieu-loi-nhuan-ca-nam-2026-57934.html"
+     "url": "https://mekongasean.vn/chi-sau-6-thang-pv-power-vuot-chi-tieu-loi-nhuan-ca-nam-2026-57934.html",
+     "note": "revenue/pat = original plan approved at the 2026 AGM; see 'adjusted' for the plan raised on 10/11/2026",
+     "adjusted": {
+      "date": "2026-11-10",
+      "basis": "consolidated; 'tổng doanh thu' (total revenue) as worded in the plan, while the 9M figure below is net revenue",
+      "revenue": 53308,
+      "revenue_vs_original_pct": 7,
+      "pbt": 5568,
+      "pbt_vs_original_note": "x4.2",
+      "pat": 4973,
+      "pat_vs_original_note": "x4.4",
+      "parent": {
+       "revenue": 44437,
+       "pbt": 4695,
+       "pat": 4317
+      },
+      "q4_output_target_bn_kwh": 5.7,
+      "m9_output_bn_kwh": 19.3,
+      "m9_revenue_pct_est": 92.7,
+      "m9_pat_pct_est": 138.7,
+      "pct_method": "≈ derived, not published: 9M net revenue 49,406 / 53,308 and 9M PAT 6,899 / 4,973 (the article states 9M PAT is 39% above the adjusted target)",
+      "approval_form": null,
+      "approval_note": "The press says the company 'thông qua' the adjustment on 10/11 without naming the body (board resolution or shareholder vote); the HOSE filing was not opened.",
+      "url": "https://24hmoney.vn/news/pow-nang-muc-tieu-loi-nhuan-ca-nam-len-gap-hon-4-lan-c2a2857462.html",
+      "alt_url": "https://24hmoney.vn/news/bao-cao-nhanh-ke-hoach-dieu-chinh-kinh-doanh-nam-2026-va-ket-qua-9-thang-cua-pv-power-pow-c30a2856919.html",
+      "verified": "both article texts read 2026-11-20 (24HMoney, 11/11 and 12/11/2026); 53,308 / 49,887 = 1.069 and 4,973 / 1,124 = 4.42 check against the original plan"
+     }
     },
     "supporting": [
      "Higher dispatch: Nhơn Trạch 2 output +53.2%, Vũng Áng 1 +20.6%, Cà Mau 1&2 +3.9%; Nhơn Trạch 3&4 in commercial operation, with Qc payments for undispatched output of about 1,463 bn in 9M (Báo Đầu tư citing SHS Research, 02/11/2026).",
-     "SHS estimates Nhơn Trạch 3&4 revenue at about 4,456 bn in Q3 (26.6% of the total) and revenue growth excluding the two plants at +56.8% (BBW, 09/11/2026)."
+     "SHS estimates Nhơn Trạch 3&4 revenue at about 4,456 bn in Q3 (26.6% of the total) and revenue growth excluding the two plants at +56.8% (BBW, 09/11/2026).",
+     "On 10/11/2026 the company raised its 2026 consolidated plan to total revenue 53,308 bn (+7%), pre-tax profit 5,568 bn and after-tax profit 4,973 bn (x4.4 the original 1,124 bn); 9M output about 19.3 bn kWh, 21% above the original 9M plan; Q4 output target about 5.7 bn kWh (24HMoney, 12/11/2026)."
     ],
     "contrary": [
      "Consolidated interest expense rose from 411 bn to 1,569 bn (+281.8%).",
      "Parent-only Q3 profit includes a provision reversal of about 325 bn tied to Cà Mau O&M receivables; SHS estimates Q3 parent core profit at about 1,580 bn.",
      "Q3 gross margin fell from 16.4% to 13.8% (consolidated); SHS attributes this to fuel costs passed through to selling prices taking a larger share of revenue (BBW, 09/11/2026).",
-     "SHS forecasts parent net profit of about 7,443 bn for 2026 and about 5,130 bn for 2027 (about −31%); analyst forecast, not company guidance (BBW, 09/11/2026: https://bbw.vn/pv-power-phia-sau-muc-lai-quy-iii-tang-hon-gap-doi-61412.html)."
+     "SHS forecasts parent net profit of about 7,443 bn for 2026 and about 5,130 bn for 2027 (about −31%); analyst forecast, not company guidance (BBW, 09/11/2026: https://bbw.vn/pv-power-phia-sau-muc-lai-quy-iii-tang-hon-gap-doi-61412.html).",
+     "The adjusted full-year after-tax target (4,973 bn) is below the 9M result already reported (6,899 bn). Đinh Quang Dũng (investment adviser, writing on 24HMoney, 11/11/2026) calls the new plan 'rất thận trọng' and links it to possible provisions and Q4 overhaul, maintenance and fuel costs; his view, not company guidance. The company's reasoning was not seen in a filing."
     ],
     "conflicts": [
      "9M revenue 49,406 bn (consolidated statements, Báo Đầu tư 03/11) vs 46,161 bn (company estimate for the whole corporation, 15/10); different basis/vintage.",
@@ -475,21 +524,37 @@
     "url": "https://markettimes.vn/loi-nhuan-quy-3-2026-tang-40-co-phieu-pvtrans-van-giam-san-von-hoa-mat-hon-800-ty-dong-133606.html"
    },
    {
+    "date": "2026-11-10",
+    "symbol": "POW",
+    "event": "2026 business plan raised: consolidated total revenue 53,308 bn (+7%), after-tax profit 4,973 bn (x4.4 the original plan); approving body not stated in the press",
+    "status": "past",
+    "url": "https://24hmoney.vn/news/pow-nang-muc-tieu-loi-nhuan-ca-nam-len-gap-hon-4-lan-c2a2857462.html"
+   },
+   {
+    "date": "2026-11-13",
+    "symbol": null,
+    "event": "National Assembly passed the Law amending the Securities Law (463/464 present): controlled testing of new products and models, the Prime Minister decides the exchange model, fewer depository-registration conditions, practising-standard rules by role; 3 articles",
+    "status": "past",
+    "url": "https://thitruongtaichinhtiente.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-87022.html",
+    "note": "Article text read 2026-11-20; law number and full text not seen. Policy tab owns legal documents; reported to Policy."
+   },
+   {
     "date": "2026-11-20",
     "symbol": "GAS",
     "event": "Expected payment of the 2025 cash dividend: 25% (2,500 VND/share), about 6,032.4 bn; record date 23/09/2026, ex-date 22/09/2026",
     "status": "expected",
     "url": "https://mekongasean.vn/pv-gas-chot-ngay-tra-co-tuc-pvn-du-kien-nhan-gan-5800-ty-dong-59622.html",
     "alt_url": "https://www.dnse.com.vn/senses/tin-tuc/pv-gas-du-kien-chi-hon-6000-ty-dong-tra-co-tuc-nam-2025-35286552?from=GAS",
-    "note": "Payment date 20/11/2026 re-checked 13/11/2026 against the HOSE notice as reported by DNSE; not yet paid at as_of."
+    "note": "Scheduled payment date is today (20/11/2026), as in the HOSE notice reported by DNSE; re-checked 20/11/2026, no report confirming the payment was found yet, so the row stays 'expected'."
    },
    {
     "date": "2026-11-21",
     "symbol": null,
-    "event": "National Assembly session (XVI, 2nd) scheduled to close (phase-2 law votes 20–21/11). The 2027 budget was already passed on 09/11 (471/471): deficit 739,597 bn = 4.5% GDP; development spending 1,755,679 bn for the whole state budget (central >757 tn)",
+    "event": "National Assembly session (XVI, 2nd) scheduled to close (phase 2: 20–21/11). Phase 1 (17/10–13/11) passed 3 laws and 5 resolutions, including the amended Securities Law (13/11) and the 2027 budget (09/11, 471/471): deficit 739,597 bn = 4.5% GDP; development spending 1,755,679 bn for the whole state budget (central >757 tn)",
     "status": "expected",
     "url": "https://thoibaotaichinhvietnam.vn/thong-qua-du-toan-ngan-sach-2027-tong-chi-hon-4-trieu-ty-dong-206607.html",
-    "note": "Updated 2026-11-13 by Research (weekly run): the earlier text said the 2027 budget 'awaits approval' and quoted ~757,200 bn as development spending; it was passed on 09/11 and 757,200 was the central-budget share. Same facts as data/policy.json POLICY.fis budget_2027 (Policy owner)."
+    "note": "Updated 2026-11-13 by Research (weekly run): the earlier text said the 2027 budget 'awaits approval' and quoted ~757,200 bn as development spending; it was passed on 09/11 and 757,200 was the central-budget share. Same facts as data/policy.json POLICY.fis budget_2027 (Policy owner). Re-read 2026-11-20 (Investing): still future at as_of; closing date 21/11 kept in the amended agenda; phase-1 tally added from Thị trường Tài chính Tiền tệ, 15/11/2026.",
+    "alt_url": "https://thitruongtaichinhtiente.vn/dot-1-ky-hop-thu-2-quoc-hoi-khoa-xvi-thong-qua-3-luat-5-nghi-quyet-thao-luan-43-du-an-luat-87053.html"
    },
    {
     "date": "2026-12-03",
@@ -504,6 +569,13 @@
     "event": "NSO Q4 and full-year 2026 report: first full-year GDP estimate against the ≥10% target",
     "status": "expected",
     "url": "https://baochinhphu.vn/chinh-phu-thay-doi-lich-pho-bien-mot-so-thong-tin-thong-ke-quan-trong-102260114171529601.htm"
+   },
+   {
+    "date": "2027-03-01",
+    "symbol": null,
+    "event": "Amended Securities Law takes effect (passed 13/11/2026); firms have a two-year transition for the new personnel standards",
+    "status": "expected",
+    "url": "https://thitruongtaichinhtiente.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-87022.html"
    }
   ]
  }

@@ -1,13 +1,13 @@
 {
  "_meta": {
   "owner": "Living agent",
-  "as_of": "2026-11-13",
+  "as_of": "2026-11-20",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing."
  },
  "LIVING": {
-  "as_of": "2026-11-13",
-  "note_vi": "Giá niêm yết bằng VND. Hàng tiêu dùng đóng gói: giá trên trang bán hàng trực tuyến của LOTTE Mart theo từng cửa hàng (Hà Nội: Tây Hồ/Ba Đình; Đà Nẵng; TP.HCM: Nam Sài Gòn) đọc ngày 10/11/2026, kiểm tra lại ngày 12/11/2026 (không đổi) – là giá khách trả hôm đó, có thể là giá khuyến mãi (khi đó ghi 'regular' là giá gốc). Thực phẩm tươi TP.HCM: Bách Hóa XANH. Điện, xăng, học phí: biểu giá toàn quốc. Nước: biểu giá chính thức từng thành phố. Thuê nhà, ăn ngoài, cắt tóc: Numbeo (dữ liệu cộng đồng, chỉ tham khảo, đánh dấu estimate). Giá trị tính từ biểu giá được đánh dấu estimate.",
-  "note_en": "Prices in VND. Packaged goods: LOTTE Mart online shelf prices for a named store in each city (Hanoi: Tay Ho/Ba Dinh; Da Nang; HCMC: Nam Sai Gon), read 10 Nov 2026, re-checked 12 Nov 2026 (unchanged) – the price a shopper paid that day, which may be a promotion (then 'regular' holds the list price). Fresh food in HCMC: Bach Hoa Xanh. Electricity, fuel, tuition: national tariffs. Water: each city's official tariff. Rent, eating out, haircut: Numbeo (crowd-sourced, reference only, flagged estimate). Values computed from tariffs are flagged estimate.",
+  "as_of": "2026-11-20",
+  "note_vi": "Giá niêm yết bằng VND. Hàng tiêu dùng đóng gói: giá trên trang bán hàng trực tuyến của LOTTE Mart theo từng cửa hàng (Hà Nội: Tây Hồ/Ba Đình; Đà Nẵng; TP.HCM: Nam Sài Gòn) đọc ngày 10/11/2026, đọc lại toàn bộ ngày 20/11/2026 (ngày ghi ở từng giá) – là giá khách trả hôm đó, có thể là giá khuyến mãi (khi đó ghi 'regular' là giá gốc). Thực phẩm tươi TP.HCM: Bách Hóa XANH. Điện, xăng, học phí: biểu giá toàn quốc. Nước: biểu giá chính thức từng thành phố. Thuê nhà, ăn ngoài, cắt tóc: Numbeo (dữ liệu cộng đồng, chỉ tham khảo, đánh dấu estimate). Giá trị tính từ biểu giá được đánh dấu estimate.",
+  "note_en": "Prices in VND. Packaged goods: LOTTE Mart online shelf prices for a named store in each city (Hanoi: Tay Ho/Ba Dinh; Da Nang; HCMC: Nam Sai Gon), read 10 Nov 2026, all re-read 20 Nov 2026 (each price carries its own date) – the price a shopper paid that day, which may be a promotion (then 'regular' holds the list price). Fresh food in HCMC: Bach Hoa Xanh. Electricity, fuel, tuition: national tariffs. Water: each city's official tariff. Rent, eating out, haircut: Numbeo (crowd-sourced, reference only, flagged estimate). Values computed from tariffs are flagged estimate.",
   "cities": [
    {
     "id": "hanoi",
@@ -95,7 +95,8 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 210500,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026 (cùng mức giá khuyến mãi kỳ trước)"
      },
      "danang": {
       "value": 210000,
@@ -107,7 +108,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 131900,
@@ -121,7 +122,8 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 210500,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026 (cùng mức giá khuyến mãi kỳ trước)"
      }
     },
     "note_vi": "Hà Nội và TP.HCM đang khuyến mãi (giá gốc 210.500đ); Đà Nẵng niêm yết 210.000đ.",
@@ -138,8 +140,8 @@
     "unit_en": "5 kg bag",
     "prices": {
      "hanoi": {
-      "value": 165900,
-      "date": "2026-11-10",
+      "value": 162900,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -149,7 +151,8 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 228900,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026"
      },
      "danang": {
       "value": 249000,
@@ -161,11 +164,11 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 165900,
-      "date": "2026-11-10",
+      "value": 162900,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Nam Sài Gòn (TP.HCM) – online, mã cửa hàng nsg",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -175,11 +178,24 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 233000,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026"
      }
     },
     "note_vi": "Giá khuyến mãi ở Hà Nội, TP.HCM; giá gốc 228.900–233.000đ.",
-    "note_en": "Promotional price in Hanoi and HCMC; list 228,900–233,000."
+    "note_en": "Promotional price in Hanoi and HCMC; list 228,900–233,000.",
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 165900
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 165900
+     }
+    ]
    },
    {
     "id": "pork_belly_300g",
@@ -206,7 +222,7 @@
       "regular": 45300,
       "promo": true,
       "note": "Flash Sale -7% (tối đa 10 kg/đơn)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Chỉ có giá TP.HCM (Bách Hóa XANH). Giá chợ/siêu thị Hà Nội, Đà Nẵng chưa tìm được nguồn có ngày.",
@@ -232,8 +248,8 @@
      "hanoi": null,
      "danang": null,
      "hcmc": {
-      "value": 26488,
-      "date": "2026-11-10",
+      "value": 27046,
+      "date": "2026-11-20",
       "where": "Bách Hóa XANH online (vị trí mặc định, TP.HCM)",
       "src": {
        "name": "Bách Hóa XANH – trang danh mục",
@@ -241,14 +257,21 @@
       },
       "estimate": false,
       "basis": "shelf price (online)",
-      "regular": 28500,
+      "regular": 29100,
       "promo": true,
-      "note": "giá theo cân, có thể dao động theo khay; 12/11/2026 có thêm suất Flash Sale 21.124đ (không dùng)",
-      "checked": "2026-11-13"
+      "note": "giá theo cân, có thể dao động theo khay; giảm 7% so với giá gốc 29.100đ",
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Chỉ có giá TP.HCM.",
-    "note_en": "HCMC only."
+    "note_en": "HCMC only.",
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 26488
+     }
+    ]
    },
    {
     "id": "eggs_10",
@@ -275,7 +298,7 @@
       "regular": 28000,
       "promo": true,
       "note": "mua từ 2 hộp: 25.000đ/hộp",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Chỉ có giá TP.HCM. LOTTE Mart Nam Sài Gòn: trứng Happy Egg hộp 10 quả 35.900đ.",
@@ -303,13 +326,14 @@
       },
       "estimate": false,
       "basis": "shelf price (online)",
-      "regular": 33200,
+      "regular": 23300,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Giá gốc trên trang nay là 23.300đ (trước ghi 33.200đ); có thêm suất Flash Sale 18.000đ (không dùng)"
      }
     },
-    "note_vi": "Chỉ có giá TP.HCM; đang khuyến mãi -37%.",
-    "note_en": "HCMC only; on 37% promotion."
+    "note_vi": "Chỉ có giá TP.HCM; đang khuyến mãi -10% (giá gốc 23.300đ).",
+    "note_en": "HCMC only; on 10% promotion (list price 23,300)."
    },
    {
     "id": "milk_1l",
@@ -322,16 +346,19 @@
     "unit_en": "1 l carton",
     "prices": {
      "hanoi": {
-      "value": 41500,
-      "date": "2026-11-10",
-      "where": "LOTTE Mart Ba Đình (Hà Nội) – online, mã cửa hàng bdh",
+      "value": 36600,
+      "date": "2026-11-20",
+      "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
-       "url": "https://www.lottemart.vn/vi-bdh/product/sua-tuoi-tiet-trung-vinamilk-co-duong-hop-1l-8934673573399-p63"
+       "url": "https://www.lottemart.vn/vi-wle/product/sua-tuoi-tiet-trung-vinamilk-co-duong-hop-1l-8934673573399-p63"
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "regular": 41500,
+      "promo": true,
+      "note": "Khuyến mãi 17/11–01/12/2026. Từ 20/11/2026 đọc giá ở cửa hàng Tây Hồ (wle) vì trang cửa hàng Ba Đình (bdh) không còn hiển thị sản phẩm; giá gốc hai cửa hàng như nhau (41.500đ)"
      },
      "danang": {
       "value": 36900,
@@ -343,11 +370,11 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 41500,
-      "date": "2026-11-10",
+      "value": 36600,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Nam Sài Gòn (TP.HCM) – online, mã cửa hàng nsg",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -355,9 +382,26 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "regular": 41500,
+      "promo": true,
+      "note": "Khuyến mãi 17/11–01/12/2026"
      }
-    }
+    },
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 41500
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 41500
+     }
+    ],
+    "note_vi": "Hà Nội, TP.HCM đang khuyến mãi (giá gốc 41.500đ) đến 01/12/2026. Hà Nội: đọc ở cửa hàng Tây Hồ từ 20/11/2026.",
+    "note_en": "Hanoi and HCMC on promotion (list price 41,500) until 1 Dec 2026. Hanoi read at the Tay Ho store from 20 Nov 2026."
    },
    {
     "id": "instant_noodles",
@@ -370,8 +414,8 @@
     "unit_en": "75 g pack",
     "prices": {
      "hanoi": {
-      "value": 4500,
-      "date": "2026-11-10",
+      "value": 4100,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -379,7 +423,10 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "regular": 4500,
+      "promo": true,
+      "note": "Khuyến mãi 17/11–01/12/2026"
      },
      "danang": {
       "value": 4000,
@@ -391,11 +438,11 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 4500,
-      "date": "2026-11-10",
+      "value": 4100,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Nam Sài Gòn (TP.HCM) – online, mã cửa hàng nsg",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -403,11 +450,26 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "note": "12/11/2026: trang sản phẩm của cửa hàng nsg bị tắt (disabled-product), không đọc được giá; giữ giá đọc ngày 10/11"
+      "note": "Khuyến mãi 17/11–01/12/2026; trang sản phẩm cửa hàng nsg hoạt động lại (bị tắt ngày 12/11)",
+      "regular": 4500,
+      "promo": true,
+      "checked": "2026-11-20"
      }
     },
-    "note_vi": "Thùng 30 gói: Bách Hóa XANH 129.000đ (TP.HCM). TP.HCM: ngày 12/11/2026 trang sản phẩm bị tắt, giữ giá ngày 10/11.",
-    "note_en": "30-pack carton: 129,000 at Bach Hoa Xanh (HCMC). HCMC: product page disabled on 12 Nov 2026; price of 10 Nov kept."
+    "note_vi": "Thùng 30 gói: Bách Hóa XANH 129.000đ (TP.HCM, đọc 10/11). Hà Nội, TP.HCM đang khuyến mãi (giá gốc 4.500đ) đến 01/12/2026.",
+    "note_en": "30-pack carton: 129,000 at Bach Hoa Xanh (HCMC, read 10 Nov). Hanoi and HCMC on promotion (list price 4,500) until 1 Dec 2026.",
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 4500
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 4500
+     }
+    ]
    },
    {
     "id": "cooking_oil_1l",
@@ -420,8 +482,8 @@
     "unit_en": "1 l bottle",
     "prices": {
      "hanoi": {
-      "value": 60900,
-      "date": "2026-11-10",
+      "value": 61500,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -431,7 +493,8 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 70500,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026"
      },
      "danang": {
       "value": 71000,
@@ -443,11 +506,11 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 60900,
-      "date": "2026-11-10",
+      "value": 61500,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Nam Sài Gòn (TP.HCM) – online, mã cửa hàng nsg",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -457,9 +520,22 @@
       "basis": "shelf price (online, store-specific)",
       "regular": 68900,
       "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Khuyến mãi 18/11–01/12/2026"
      }
-    }
+    },
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 60900
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 60900
+     }
+    ]
    },
    {
     "id": "sugar_1kg",
@@ -472,8 +548,8 @@
     "unit_en": "1 kg pack",
     "prices": {
      "hanoi": {
-      "value": 30500,
-      "date": "2026-11-10",
+      "value": 34500,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -481,9 +557,8 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "regular": 34500,
-      "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Hết khuyến mãi (30.500đ đến giữa tháng 11); trở về giá niêm yết"
      },
      "danang": {
       "value": 31000,
@@ -495,11 +570,11 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 30500,
-      "date": "2026-11-10",
+      "value": 34500,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Nam Sài Gòn (TP.HCM) – online, mã cửa hàng nsg",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -507,11 +582,24 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "regular": 34500,
-      "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Hết khuyến mãi (30.500đ đến giữa tháng 11); trở về giá niêm yết"
      }
-    }
+    },
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 30500
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 30500
+     }
+    ],
+    "note_vi": "Hà Nội, TP.HCM hết khuyến mãi, trở về giá niêm yết 34.500đ (20/11/2026).",
+    "note_en": "Promotion ended in Hanoi and HCMC; back to the list price of 34,500 (20 Nov 2026)."
    },
    {
     "id": "fish_sauce_500ml",
@@ -533,7 +621,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 36500,
@@ -546,7 +634,7 @@
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
       "note": "mã hàng khác (10 độ đạm, cùng tên/dung tích)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 38500,
@@ -558,7 +646,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     }
    },
@@ -582,7 +670,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 110000,
@@ -594,7 +682,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 159900,
@@ -606,7 +694,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Đà Nẵng niêm yết thấp hơn nhiều (110.000đ), không ghi giá gốc.",
@@ -632,7 +720,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 85100,
@@ -644,7 +732,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 85100,
@@ -656,7 +744,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Cùng chuỗi, cùng giá ở cả ba thành phố.",
@@ -682,7 +770,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": null,
      "hcmc": {
@@ -695,7 +783,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Không tìm thấy gói đúng 3 kg; trang Đà Nẵng không hiển thị giá.",
@@ -721,7 +809,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": null,
      "hcmc": {
@@ -734,7 +822,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     }
    },
@@ -758,7 +846,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": null,
      "hcmc": null
@@ -787,7 +875,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": null
     },
@@ -805,8 +893,8 @@
     "unit_en": "630 g pouch",
     "prices": {
      "hanoi": {
-      "value": 135900,
-      "date": "2026-11-10",
+      "value": 156900,
+      "date": "2026-11-20",
       "where": "LOTTE Mart Tây Hồ (Hà Nội) – online, mã cửa hàng wle",
       "src": {
        "name": "LOTTE Mart Vietnam – trang sản phẩm",
@@ -814,15 +902,21 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "regular": 156900,
-      "promo": true,
-      "checked": "2026-11-13"
+      "checked": "2026-11-20",
+      "note": "Hết khuyến mãi (135.900đ); trở về giá niêm yết"
      },
      "danang": null,
      "hcmc": null
     },
-    "note_vi": "Chỉ có giá Hà Nội.",
-    "note_en": "Hanoi only."
+    "note_vi": "Chỉ có giá Hà Nội; hết khuyến mãi, trở về giá niêm yết 156.900đ (20/11/2026).",
+    "note_en": "Hanoi only; promotion ended, back to the list price of 156,900 (20 Nov 2026).",
+    "history": [
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 135900
+     }
+    ]
    },
    {
     "id": "soap_bar_90g",
@@ -844,7 +938,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 13300,
@@ -856,7 +950,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": null
     }
@@ -881,7 +975,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 22000,
@@ -893,7 +987,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 25900,
@@ -905,7 +999,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     }
    },
@@ -929,7 +1023,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 349000,
@@ -941,7 +1035,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 407900,
@@ -953,7 +1047,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     }
    },
@@ -978,7 +1072,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 20700,
@@ -990,7 +1084,7 @@
       },
       "estimate": false,
       "basis": "shelf price (online, store-specific)",
-      "checked": "2026-11-13"
+      "checked": "2026-11-20"
      }
     }
    },
@@ -1005,8 +1099,8 @@
     "unit_en": "pair",
     "prices": {
      "hanoi": {
-      "value": 1171431,
-      "date": "2026-11-10",
+      "value": 1377499,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1014,12 +1108,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
-      "value": 1066667,
-      "date": "2026-11-06",
+      "value": 1432545,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1027,12 +1121,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 1342655,
-      "date": "2026-11-10",
+      "value": 1549030,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1040,12 +1134,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     },
-    "note_vi": "Số liệu cộng đồng (crowd-sourced), chỉ để tham khảo.",
-    "note_en": "Crowd-sourced; reference only.",
+    "note_vi": "Số liệu cộng đồng (crowd-sourced), chỉ để tham khảo. Bản cập nhật Numbeo 18/11/2026 nâng mức trung bình ở cả ba thành phố 15–34% trong một tuần – do thay đổi mẫu khai báo, không phải biến động giá bán lẻ.",
+    "note_en": "Crowd-sourced; reference only. Numbeo's 18 Nov 2026 update lifted the average in all three cities by 15–34% within a week – a change in the sample of entries, not a retail price move.",
     "history": [
      {
       "date": "2026-11-06",
@@ -1056,6 +1150,21 @@
       "date": "2026-11-06",
       "city": "hcmc",
       "value": 1341718
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 1171431
+     },
+     {
+      "date": "2026-11-06",
+      "city": "danang",
+      "value": 1066667
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 1342655
      }
     ]
    },
@@ -1079,7 +1188,8 @@
       },
       "estimate": true,
       "basis": "computed from official tariff",
-      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT"
+      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 419000,
@@ -1091,7 +1201,8 @@
       },
       "estimate": true,
       "basis": "computed from official tariff",
-      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT"
+      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT",
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 419000,
@@ -1103,7 +1214,8 @@
       },
       "estimate": true,
       "basis": "computed from official tariff",
-      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT"
+      "note": "Tính: 100 kWh × 1.901 + 100 kWh × 2.289; chưa gồm VAT",
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Biểu giá điện thống nhất toàn quốc nên ba thành phố như nhau.",
@@ -1180,7 +1292,7 @@
       "estimate": false,
       "basis": "announced retail price",
       "note": "PV GAS +14.400đ so với tháng 10. Petrolimex Hà Nội: báo đưa 598.752đ (12/11), không khớp mức 644.122đ ghi tháng 10 – chưa đối chiếu được",
-      "checked": "2026-11-12"
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 609000,
@@ -1192,7 +1304,7 @@
       },
       "estimate": false,
       "basis": "announced retail price",
-      "checked": "2026-11-12",
+      "checked": "2026-11-20",
       "note": "Vẫn 609.000đ theo bảng khảo sát ngày 12/11/2026 (Thương Trường); không nêu thương hiệu"
      },
      "hcmc": {
@@ -1205,7 +1317,7 @@
       },
       "estimate": false,
       "basis": "announced retail price",
-      "checked": "2026-11-12",
+      "checked": "2026-11-20",
       "note": "PV GAS +25.000đ so với tháng 10. Petrolimex TP.HCM: 612.000đ"
      }
     },
@@ -1332,47 +1444,47 @@
     "unit_en": "litre",
     "prices": {
      "hanoi": {
-      "value": 19840,
-      "date": "2026-11-12",
+      "value": 19100,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      },
      "danang": {
-      "value": 19840,
-      "date": "2026-11-12",
+      "value": 19100,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      },
      "hcmc": {
-      "value": 19840,
-      "date": "2026-11-12",
+      "value": 19100,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      }
     },
-    "note_vi": "Ba thành phố thuộc vùng 1, cùng giá. Từ 2026 xăng RON95 bán dưới dạng E10.",
-    "note_en": "All three cities are zone 1, same price. RON95 is now sold as E10.",
+    "note_vi": "Ba thành phố thuộc vùng 1, cùng giá. Từ 2026 xăng RON95 bán dưới dạng E10. Kỳ 19/11/2026: giảm 740đ/lít (lần giảm thứ 5 liên tiếp).",
+    "note_en": "All three cities are zone 1, same price. RON95 is now sold as E10. 19 Nov 2026 adjustment: down 740/litre (fifth cut in a row).",
     "history": [
      {
       "date": "2026-11-05",
@@ -1388,6 +1500,21 @@
       "date": "2026-11-05",
       "city": "hcmc",
       "value": 21150
+     },
+     {
+      "date": "2026-11-12",
+      "city": "hanoi",
+      "value": 19840
+     },
+     {
+      "date": "2026-11-12",
+      "city": "danang",
+      "value": 19840
+     },
+     {
+      "date": "2026-11-12",
+      "city": "hcmc",
+      "value": 19840
      }
     ]
    },
@@ -1402,43 +1529,43 @@
     "unit_en": "litre",
     "prices": {
      "hanoi": {
-      "value": 19390,
-      "date": "2026-11-12",
+      "value": 18570,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      },
      "danang": {
-      "value": 19390,
-      "date": "2026-11-12",
+      "value": 18570,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      },
      "hcmc": {
-      "value": 19390,
-      "date": "2026-11-12",
+      "value": 18570,
+      "date": "2026-11-19",
       "where": "Petrolimex vùng 1",
       "src": {
-       "name": "Báo Lào Cai – Giá xăng dầu đồng loạt giảm mạnh từ 15h hôm nay (12/11), 12/11/2026 15:02 (điều hành liên Bộ Công Thương – Tài chính, hiệu lực 15:00 ngày 12/11/2026); đối chiếu LuatVietnam 12/11/2026 và Báo Văn hóa 12/11/2026 (giá tối đa 19.845 / 19.399 đ/lít)",
-       "url": "https://baolaocai.vn/gia-xang-dau-dong-loat-giam-manh-tu-15h-hom-nay-1211-post914311.html"
+       "name": "Báo Lâm Đồng – Bảng giá xăng dầu Petrolimex vùng 1 (cập nhật 18:38 ngày 19/11/2026; hiệu lực 15:00 ngày 19/11/2026); đối chiếu Báo Tin tức/TTXVN 19/11/2026 (giá tối đa liên Bộ Công Thương – Tài chính: E5RON92 18.576, E10RON95-III 19.100 đ/lít; QĐ 3081/QĐ-BCT)",
+       "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
       },
       "estimate": false,
       "basis": "official retail price (zone 1)",
-      "checked": "2026-11-13",
-      "effective": "2026-11-12 15:00"
+      "checked": "2026-11-20",
+      "effective": "2026-11-19 15:00"
      }
     },
     "history": [
@@ -1456,8 +1583,25 @@
       "date": "2026-11-05",
       "city": "hcmc",
       "value": 20890
+     },
+     {
+      "date": "2026-11-12",
+      "city": "hanoi",
+      "value": 19390
+     },
+     {
+      "date": "2026-11-12",
+      "city": "danang",
+      "value": 19390
+     },
+     {
+      "date": "2026-11-12",
+      "city": "hcmc",
+      "value": 19390
      }
-    ]
+    ],
+    "note_vi": "Ba thành phố thuộc vùng 1, cùng giá. Kỳ 19/11/2026: giảm 820đ/lít (lần giảm thứ 5 liên tiếp).",
+    "note_en": "All three cities are zone 1, same price. 19 Nov 2026 adjustment: down 820/litre (fifth cut in a row)."
    },
    {
     "id": "bike_hailing_5km",
@@ -1518,7 +1662,8 @@
       },
       "estimate": false,
       "basis": "official fare",
-      "note": "Miễn vé cho hành trình trong Vành đai 1 từ 1/7/2026 đến 30/6/2027"
+      "note": "Miễn vé cho hành trình trong Vành đai 1 từ 1/7/2026 đến 30/6/2027",
+      "checked": "2026-11-20"
      },
      "danang": null,
      "hcmc": {
@@ -1532,7 +1677,8 @@
       "estimate": false,
       "basis": "official fare",
       "note": "Miễn 100% vé 1/7–31/12/2026; giá thường 5.000đ (dưới 15 km)",
-      "regular": 5000
+      "regular": 5000,
+      "checked": "2026-11-20"
      }
     },
     "note_vi": "Đà Nẵng: chưa tìm được văn bản giá vé hiện hành.",
@@ -1616,8 +1762,8 @@
     "unit_en": "meal",
     "prices": {
      "hanoi": {
-      "value": 50000,
-      "date": "2026-11-10",
+      "value": 52500,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1625,8 +1771,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 60000,
@@ -1638,12 +1784,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 54768,
-      "date": "2026-11-10",
+      "value": 54980,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1651,8 +1797,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     },
     "history": [
@@ -1665,6 +1811,16 @@
       "date": "2026-11-06",
       "city": "hcmc",
       "value": 54356
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 50000
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 54768
      }
     ]
    },
@@ -1688,8 +1844,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 500000,
@@ -1701,8 +1857,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
       "value": 600000,
@@ -1714,8 +1870,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     }
    },
@@ -1730,8 +1886,8 @@
     "unit_en": "cup",
     "prices": {
      "hanoi": {
-      "value": 48912,
-      "date": "2026-11-10",
+      "value": 49686,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1739,8 +1895,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 43000,
@@ -1752,12 +1908,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 46955,
-      "date": "2026-11-06",
+      "value": 48320,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1765,8 +1921,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     },
     "history": [
@@ -1774,6 +1930,16 @@
       "date": "2026-11-06",
       "city": "hanoi",
       "value": 48883
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 48912
+     },
+     {
+      "date": "2026-11-06",
+      "city": "hcmc",
+      "value": 46955
      }
     ]
    },
@@ -1788,8 +1954,8 @@
     "unit_en": "month",
     "prices": {
      "hanoi": {
-      "value": 11302137,
-      "date": "2026-11-10",
+      "value": 11296016,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1797,12 +1963,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
-      "value": 14268682,
-      "date": "2026-11-11",
+      "value": 14270793,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1810,12 +1976,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 15964985,
-      "date": "2026-11-10",
+      "value": 15913616,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1823,8 +1989,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     },
     "history": [
@@ -1842,6 +2008,21 @@
       "date": "2026-11-06",
       "city": "hcmc",
       "value": 15954851
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 11302137
+     },
+     {
+      "date": "2026-11-11",
+      "city": "danang",
+      "value": 14268682
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 15964985
      }
     ]
    },
@@ -1856,8 +2037,8 @@
     "unit_en": "month",
     "prices": {
      "hanoi": {
-      "value": 7503124,
-      "date": "2026-11-10",
+      "value": 7198889,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1865,12 +2046,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
-      "value": 9225720,
-      "date": "2026-11-11",
+      "value": 9226302,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1878,12 +2059,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 7738771,
-      "date": "2026-11-10",
+      "value": 7726792,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1891,8 +2072,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
     },
     "history": [
@@ -1910,6 +2091,21 @@
       "date": "2026-11-06",
       "city": "hcmc",
       "value": 7736120
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hanoi",
+      "value": 7503124
+     },
+     {
+      "date": "2026-11-11",
+      "city": "danang",
+      "value": 9225720
+     },
+     {
+      "date": "2026-11-10",
+      "city": "hcmc",
+      "value": 7738771
      }
     ]
    },
@@ -1924,8 +2120,8 @@
     "unit_en": "visit",
     "prices": {
      "hanoi": {
-      "value": 150000,
-      "date": "2026-11-06",
+      "value": 120000,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1933,8 +2129,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 150000,
@@ -1946,12 +2142,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 210000,
-      "date": "2026-11-06",
+      "value": 200000,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -1959,10 +2155,22 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
-    }
+    },
+    "history": [
+     {
+      "date": "2026-11-06",
+      "city": "hanoi",
+      "value": 150000
+     },
+     {
+      "date": "2026-11-06",
+      "city": "hcmc",
+      "value": 210000
+     }
+    ]
    },
    {
     "id": "doctor_visit_public",
@@ -2082,8 +2290,8 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,131 entries / 87 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,233 entries / 91 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "danang": {
       "value": 11605407,
@@ -2095,12 +2303,12 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "746 entries / 78 contributors (12 months); Numbeo last update 11/11/2026",
-      "checked": "2026-11-13"
+      "note": "781 entries / 78 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      },
      "hcmc": {
-      "value": 13723022,
-      "date": "2026-11-06",
+      "value": 14052021,
+      "date": "2026-11-18",
       "where": "Numbeo (crowd-sourced average)",
       "src": {
        "name": "Numbeo – Cost of Living (crowd-sourced)",
@@ -2108,10 +2316,17 @@
       },
       "estimate": true,
       "basis": "crowd-sourced average",
-      "note": "1,297 entries / 110 contributors (12 months); Numbeo last update 10/11/2026",
-      "checked": "2026-11-13"
+      "note": "1,411 entries / 114 contributors (12 months); Numbeo last update 18/11/2026",
+      "checked": "2026-11-20"
      }
-    }
+    },
+    "history": [
+     {
+      "date": "2026-11-06",
+      "city": "hcmc",
+      "value": 13723022
+     }
+    ]
    }
   ],
   "tariffs": {
@@ -2370,9 +2585,9 @@
     }
    ],
    "totals": {
-    "hanoi": 3531604,
-    "danang": 3529000,
-    "hcmc": 3528281
+    "hanoi": 3473204,
+    "danang": 3512600,
+    "hcmc": 3469881
    },
    "note_vi": "Chỉ gồm các mặt hàng có giá ở cả ba thành phố; chưa gồm thịt, cá, rau tươi (thiếu dữ liệu Hà Nội, Đà Nẵng), tiền thuê nhà và ăn ngoài. Điện chưa VAT; nước theo cơ sở VAT của từng thành phố.",
    "note_en": "Only items priced in all three cities; excludes fresh meat, fish and vegetables (no Hanoi/Da Nang data), rent and eating out. Electricity excl. VAT; water on each city's VAT basis."
@@ -2390,9 +2605,11 @@
    "Basic T-shirt price not sourced; jeans from Numbeo only.",
    "Doctor visit: 42,100 is the 2023 insurance price for class I hospitals (Thông tư 22/2023/TT-BYT). A 2026 price list of Bệnh viện Nhi đồng Thành phố (TP.HCM, June 2026) shows 50,600 for an insurance exam, but the legal basis and whether it applies to all class I hospitals were not found (checked 13/11/2026); value kept.",
    "Mobile plan read via search index of the official Viettel 5G page (page is JavaScript-rendered).",
-   "LPG: November 2026 PV GAS prices taken from press price tables (Techz 2 Nov, Thuong Truong 12 Nov), not from a PV GAS notice; Da Nang figure has no brand; Petrolimex Hanoi figures in the press are inconsistent between October (644,122) and November (598,752, reported as unchanged).",
-   "12 Nov 2026: LOTTE Mart Nam Sai Gon (nsg) page for Hao Hao 75 g is disabled; HCMC price of 10 Nov kept. Several Da Nang (dda) pages now show out of stock but still list a price.",
-   "Fuel: prices are those of the 15:00 12 Nov 2026 adjustment, taken from dated press reports (Bao Lao Cai, LuatVietnam, Bao Van hoa), not read from the Petrolimex zone table itself (its site lists the 12 Nov notice but the table was not readable); VnExpress printed 19,740 for E5 RON92, which does not match the stated cut of 1,500 from 20,890 and was not used."
+   "LPG: November 2026 PV GAS prices taken from press price tables (Techz 2 Nov, Thuong Truong 12 Nov), not from a PV GAS notice; Da Nang figure has no brand; Petrolimex Hanoi figures in the press are inconsistent between October (644,122) and November (598,752, reported as unchanged). 20 Nov 2026: no mid-November LPG price change found in the press; November list kept; next change due 1 Dec 2026.",
+   "20 Nov 2026: LOTTE Mart Ba Dinh (bdh) page for Vinamilk 1 L no longer loads; Hanoi milk now read at the Tay Ho (wle) store. Most Da Nang (dda) pages show out of stock but still list a price (unchanged since 10 Nov). Pages for the missing store/item pairs (laundry, dish soap, bin bags, shampoo in Da Nang; toothpaste, socks in Hanoi; bin bags, toothpaste, shampoo, soap in HCMC) still return no product.",
+   "Fuel: prices are those of the 15:00 19 Nov 2026 adjustment. Petrolimex zone-1 retail (E5 RON92 18,570; E10 RON95-III 19,100) read from Bao Lam Dong's Petrolimex table (updated 18:38 19/11), not from the Petrolimex zone table itself (its site lists the 19 Nov notice but the table is not readable). The ministries' ceiling for E5 RON92 is 18,576; Petrolimex rounds down to 18,570.",
+   "Numbeo 18 Nov 2026 update: jeans average jumped in all three cities in one week (Hanoi 1,171,431 → 1,377,499; Da Nang 1,066,667 → 1,432,545; HCMC 1,342,655 → 1,549,030) and Hanoi rent outside the centre fell 4% (7,503,124 → 7,198,889); values read directly from the pages; treated as a change in the crowd sample, not a market move.",
+   "20 Nov 2026 check of on-decision items: no new household water tariff decision for Hanoi, Da Nang or HCMC; no extension of HCMC free bus fares beyond 31/12/2026 found; Hanoi adds free bus/metro travel for approved 'talent' and Hoa Lac High-Tech Park staff from 1/12/2026 (ordinary fares unchanged); EVN tariff of 1/11/2026 unchanged; no new Be/Grab/Xanh SM per-km fare published."
   ],
   "sources": [
    {
@@ -2530,8 +2747,16 @@
    {
     "name": "LuatVietnam – Giá xăng giảm xuống dưới 20.000 đồng/lít từ 15h chiều nay, 12/11/2026",
     "url": "https://luatvietnam.vn/tin-van-ban-moi/gia-xang-ngay-12-11-2026-186-115596-article.html"
+   },
+   {
+    "name": "Báo Lâm Đồng – Giá xăng dầu Petrolimex (bảng vùng 1, cập nhật 19/11/2026)",
+    "url": "https://baolamdong.vn/gia-xang-dau/petrolimex"
+   },
+   {
+    "name": "Báo Tin tức (TTXVN) – Giá xăng giảm lần thứ 5 liên tiếp, E10RON95-III giảm 745 đồng/lít, 19/11/2026",
+    "url": "https://baotintuc.vn/gia-xang-giam-lan-thu-5-lien-tiep-e10ron95-iii-giam-745-donglit-post1404268.html"
    }
   ],
-  "last_checked": "2026-11-12"
+  "last_checked": "2026-11-20"
  }
 }

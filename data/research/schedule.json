@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-13",
+ "as_of": "2026-11-20",
  "built_by": "Research agent",
  "status": "PROPOSED — no routine has been created; the main session asks the user before creating any.",
  "cron_note": "cron_ict fields are minute hour day month weekday in Asia/Ho_Chi_Minh (use CRON_TZ=Asia/Ho_Chi_Minh). Minutes are off the hour to avoid :00 congestion.",
@@ -77,7 +77,7 @@
    "cron_ict": "20 9 5 1,7,8,12 *",
    "window_days": 7,
    "priority": "P2",
-   "reason": "Annual series cannot change between these windows — polling monthly wastes the search budget.",
+   "reason": "Annual series cannot change between these windows — polling monthly wastes the search budget. 2026-11-20: the 2025 final accounts were approved at the autumn session (13/11/2026), not in spring; watch both NA sessions.",
    "runner": "agent run",
    "web_cost": "medium"
   },
@@ -386,7 +386,7 @@
    "rule": "inside the Thursday weekly run: read the latest MoF weekly letter (press ~6–7 days after cut-off); both tabs store the same point with its plan base",
    "window_days": 2,
    "priority": "medium",
-   "reason": "Added 2026-11-13: Investing held 05/11 while Policy stopped at 31/10, and the plan base moved twice in two weeks. One point, one base, both tabs."
+   "reason": "Added 2026-11-13: Investing held 05/11 while Policy stopped at 31/10, and the plan base moved twice in two weeks. One point, one base, both tabs. 2026-11-20: worked as designed (both tabs hold 730,006.4 / 969,595.3 / 75.3% at 12/11)."
   },
   {
    "id": "fx-ops-weekly",
@@ -399,6 +399,33 @@
    "window_days": 2,
    "priority": "medium",
    "reason": "Added 2026-11-13: SBV publishes results only in interviews (swap result 2 days after value date); Policy and Finance had different readings of the same swap."
+  },
+  {
+   "id": "na-phase2-followup",
+   "owner_agent": "Strategy (lead) + Policy + Investing + Economy",
+   "series_ids": [
+    "na_sessions"
+   ],
+   "rule": "one-off check 2026-11-23 (after the 20–21/11 votes and the 23/11 reserve day); otherwise picked up by the 2026-11-26 weekly run",
+   "window_days": 3,
+   "priority": "high",
+   "status": "PROPOSED",
+   "reason": "Added 2026-11-20: the weekly run ends before the phase-2 votes (Land, Housing, RE Business, State Budget, Bidding, Investment, Electricity, tax amendments). 12 drafts in strategy_directives.json sit at 'Chờ thông qua'; Policy's tax and budget-law instruments and Investing's 21/11 event depend on the results. The existing 'policy after NA session' routine (2026-11-21 10:13) fires before the 21/11 afternoon votes."
+  },
+  {
+   "id": "living-daily",
+   "owner_agent": "Living",
+   "series_ids": [
+    "fuel_price_period",
+    "retail_shelf_prices",
+    "lpg_monthly",
+    "numbeo_crowd",
+    "utility_tariffs"
+   ],
+   "rule": "existing local task 05:00 ICT daily; fuel is only new on Thursdays after 15:00 (so the Friday run), LPG on the 1st, Numbeo once a week (inside the Thursday weekly run), utilities on the 1st and 15–31 Dec",
+   "window_days": 1,
+   "priority": "medium",
+   "reason": "Recorded 2026-11-20: Living had no series in the calendar. No new routine proposed; the note says which parts of the daily run can skip on which days."
   }
  ],
  "priority_watch_note": "2026-10-06: user standing task — FDI registered vs disbursed, remittances, tourism get special focus. Coverage: monthly via econ-monthly-nso (4th); HCMC remittances via priority-remit-hcmc (25th of quarter-start months); BoP via priority-bop-quarterly; news via research-weekly-audit. All routines are PAUSED (routines.json) until the repo is attached; these are proposals for the main session."

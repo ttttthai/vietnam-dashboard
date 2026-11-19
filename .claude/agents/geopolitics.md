@@ -57,6 +57,9 @@ Cross-tab numbers (Research, 2026-11-13): Fed odds, the SBV central rate and fue
 Quote Finance's stored FedWatch value and Policy's latest central rate with their dates, and when you refresh a
 number also refresh any older copy of it in `board.story`, `board.chokepoints` and `actors` (the 13/11 run left
 "~66% (6/11)" and "25,615 (6/11)" in `board.story[8]`).
+When you write "the Finance tab stores X", re-read `data/finance.json` at the end of the run: Finance may have
+moved to a newer reading in the same run (2026-11-20: text still called 88.8/11.2 the stored value after Finance
+moved to 90/10). Fuel: say "ceiling" for the ministries' prices and "Petrolimex list" for the others.
 
 ## What you own
 `data/geopolitics.json` → page constants `GEOPOL` and `TRADE_CUR` (embed: `python3 tools/build/embed_data.py geopolitics`).

@@ -2,7 +2,7 @@
  "_meta": {
   "owner": "Economy agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "as_of": "2026-11-13",
+  "as_of": "2026-11-20",
   "cpi_model_note": "CPI_BASKET (CPI groups: 2020 basket weights, y/y by month, sub-items) and the CPI projection inputs CPI_FC_SCEN, CPI_FC_TEMPLATE, CPI_FC_VAT_JAN27, CPI_FC_DRIVERS moved here from the page on 2026-10-10 (user decision recorded in data/research/animation_plan.md); the Economy agent owns and refreshes them."
  },
  "ECONFLOW": {
@@ -1768,7 +1768,7 @@
     "top_markets": "Taiwan 39,890; Japan 35,837; Korea 6,133",
     "url": "https://nhandan.vn/tam-thang-hon-90000-lao-dong-di-lam-viec-o-nuoc-ngoai-theo-hop-dong-post988075.html",
     "verified": "search-engine excerpt (page fetch blocked by egress proxy), 2026-10-06",
-    "note": "9M-2026 not yet published (as of 2026-10-06)."
+    "note": "9M-2026 and 10M-2026 not found (first noted 2026-10-06; searched again 2026-11-20: press and DOLAB results still end at Jan–Aug; dolab.moha.gov.vn not reachable)."
    }
   },
   "budget": {
@@ -2004,7 +2004,7 @@
     293313,
     291564,
     323308,
-    462000,
+    400163,
     605800
    ],
    "deficit_pct_gdp": [
@@ -2015,7 +2015,7 @@
     3.07,
     2.83,
     2.8,
-    3.6,
+    3.1,
     4.2
    ],
    "basis": [
@@ -2093,7 +2093,8 @@
      "url": "https://tapchikinhtetaichinh.vn/boi-chi-ngan-sach-nha-nuoc-nam-2025-uoc-khoang-36-gdp-thap-hon-du-toan-100288.html",
      "alt_urls": "https://vneconomy.vn/nam-2025-ngan-sach-nha-nuoc-thang-du-hon-248-nghin-ty-dong.htm | https://xaydungchinhsach.chinhphu.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2025-119260105155650719.htm | https://vnexpress.net/thu-ngan-sach-2025-dat-ky-luc-2-65-trieu-ty-dong-5002519.html",
      "replaced": "2026-10-06 (owner-approved): untraced column revenue 2,681,500 / domestic 2,308,400 / oil 48,300 / import-export 318,800 / grants 5,900 / PIT 235,100 / env 42,500 / land-use 498,600 / lottery 57,200 / fees 110,300; expenditure 3,312,600 / dev 1,039,100 / recurrent 1,683,300 / interest 108,100; deficit 429,000 = 3.3% GDP",
-     "verified": "search excerpt, 2026-10-06"
+     "verified": "search excerpt, 2026-10-06",
+     "deficit_final": "2026-11-20: deficit and deficit_pct_gdp for 2025 replaced by the final accounts approved by the NA on 13/11/2026: 400,163 bn = 3.1% GDP (was the MoF estimate 462,000 = 3.6%). Revenue and expenditure lines stay on the MoF Jan-2026 estimate (final lines excluding carry-overs not published), so the column is mixed and basis stays 'estimate'. See final_accounts_2025. https://nhandan.vn/quoc-hoi-phe-chuan-quyet-toan-ngan-sach-nha-nuoc-nam-2025-post1002355.html"
     },
     "2026": {
      "v": "plan: revenue 2,529,467; expenditure 3,159,106; deficit 605,800 = 4.2% GDP",
@@ -2101,7 +2102,7 @@
      "verified": "search excerpt, 2026-10-06"
     }
    },
-   "qc_note": "QC 2026-10-06: (1) 2025 column replaced with the MoF Jan-2026 year-end execution estimate (owner-approved); untraceable sub-lines set to null. The 2025 spending waffle now shows recurrent 1,553.0 (64.7%), development 732.0 (30.5%), interest 109.4 (4.6%) and \"Khác\" 7.1 (0.3%, the un-itemised remainder of the same release, not a plug from another source). Revenue sub-lines PIT/land-use/env/lottery/fees 2025 are null, so the renderer's \"other domestic taxes\" slice equals all domestic revenue (2,279.9) for 2025. (2) The 2025 estimate is cash-basis execution and excludes carry-over spending (chi chuyển nguồn) that the 2018–2024 final accounts include; the 2024→2025 change in the line chart is therefore not like-for-like. (3) deficit ≠ revenue − expenditure in every year (MoF deficit definition); expected. (4) deficit_pct_gdp 2018–2020 (2.80, 2.67, 3.44) match the pre-2019-revision GDP denominator; on the current gdp.GDP series they would be 2.18, 2.10, 2.69. Published ratios kept. (5) FY2025 final account (quyết toán) not yet published as of 2026-10-06 (due NA spring 2027), so 2025 stays \"estimate\".",
+   "qc_note": "QC 2026-10-06: (1) 2025 column replaced with the MoF Jan-2026 year-end execution estimate (owner-approved); untraceable sub-lines set to null. The 2025 spending waffle now shows recurrent 1,553.0 (64.7%), development 732.0 (30.5%), interest 109.4 (4.6%) and \"Khác\" 7.1 (0.3%, the un-itemised remainder of the same release, not a plug from another source). Revenue sub-lines PIT/land-use/env/lottery/fees 2025 are null, so the renderer's \"other domestic taxes\" slice equals all domestic revenue (2,279.9) for 2025. (2) The 2025 estimate is cash-basis execution and excludes carry-over spending (chi chuyển nguồn) that the 2018–2024 final accounts include; the 2024→2025 change in the line chart is therefore not like-for-like. (3) deficit ≠ revenue − expenditure in every year (MoF deficit definition); expected. (4) deficit_pct_gdp 2018–2020 (2.80, 2.67, 3.44) match the pre-2019-revision GDP denominator; on the current gdp.GDP series they would be 2.18, 2.10, 2.69. Published ratios kept. (5) FY2025 final account (quyết toán) not yet published as of 2026-10-06 (due NA spring 2027), so 2025 stays \"estimate\". Update 2026-11-20 (Research, weekly run): (5) is superseded. The NA approved the FY2025 final accounts on 13/11/2026, earlier than usual: deficit 400,163 bn = 3.1% GDP. deficit[2025] and deficit_pct_gdp[2025] now hold the final figures (was 462,000 / 3.6, kept in mof_execution_2025_jan2026); revenue.* and expenditure.* for 2025 remain the cash-basis estimate, so basis[2025] stays 'estimate' until the final revenue and spending lines are published. The page still labels the 2025 deficit as an estimate ('ước'): label change proposed to the main session.",
    "detail": {
     "as_of": "2026-10-10",
     "classification_note": "Two revenue classifications are kept apart: revenue_domestic_by_source (ownership sector + revenue type — the official presentation) and revenue_domestic_by_tax (tax type — mostly unpublished nationally). Items in \"items\" add up to the held total; \"of_which\" lines are subsets and must never be added. Every table carries a \"reconciles\" block: gaps are reported, never plugged. Columns: 2018–2024 final accounts, 2025 MoF Jan-2026 estimate (the held column), 2026 plan, 9M-2026 execution. Units bn VND.",
@@ -4602,6 +4603,26 @@
     "alt_url": "https://thoibaotaichinhvietnam.vn/thong-qua-du-toan-ngan-sach-2027-tong-chi-hon-4-trieu-ty-dong-206607.html",
     "verified": "press pages read 2026-11-13",
     "column_status": "Not yet appended to budget.years/basis: the chapter-2 'what to watch' card reads plan_2027_draft as 'đề xuất, chưa biểu quyết' and Bu.deficit_pct_gdp[last] as the 2026 plan; append 2027 (basis 'plan': revenue 3,334,338; expenditure 4,073,935; development 1,755,679; recurrent 2,061,313; deficit 739,597; 4.5% GDP; other lines null) once the render reads plan_2027_resolution."
+   },
+   "final_accounts_2025": {
+    "period": "FY2025",
+    "basis": "final (quyết toán), approved by the National Assembly on 13/11/2026",
+    "unit": "bn VND",
+    "approved": "2026-11-13",
+    "votes": "458/461 deputies present",
+    "balanced_revenue_incl_carryover": 4267354,
+    "balanced_revenue_note": "includes carry-over from 2024, 2024 local-budget surpluses and drawings on the financial reserve fund; not comparable with revenue.total",
+    "balanced_expenditure_incl_carryover": 4560931,
+    "balanced_expenditure_note": "includes spending carried over from 2025 into 2026; not comparable with expenditure.total",
+    "deficit": 400163,
+    "deficit_pct_gdp": 3.1,
+    "deficit_note": "excludes local-budget surpluses; the earlier MoF estimate was 462,000 = about 3.6% GDP and the plan 471,500 = 3.8% GDP",
+    "total_borrowing": 763909,
+    "not_published_yet": "revenue and expenditure excluding carry-overs, and their breakdown lines; the 2025 column of revenue.* and expenditure.* therefore stays on the MoF Jan-2026 cash-basis estimate and basis[2025] stays 'estimate'",
+    "check": "400,163 / gdp.GDP[2025] 12,847,571 = 3.11% (derived), matching the published 3.1%. 4,267,354 − 4,560,931 = −293,577, not the deficit: both totals include carry-overs",
+    "url": "https://nhandan.vn/quoc-hoi-phe-chuan-quyet-toan-ngan-sach-nha-nuoc-nam-2025-post1002355.html",
+    "verified": "page read 2026-11-20 (Research, weekly run): 4.267.354; 4.560.931; 400.163 tỷ = 3,1% GDP; 763.909; 458/461",
+    "added": "2026-11-20 by Research (weekly pre-approved run), same figures as data/policy.json POLICY.fis budget_outturn 2026-11-13"
    }
   },
   "inv": {
@@ -9497,13 +9518,17 @@
      "name_en": "Durian (within fruit & vegetables)",
      "export_value_2025_busd": 3.86,
      "export_volume_2025_kt": null,
-     "export_value_ytd_busd": 3.5,
+     "export_value_ytd_busd": 3.45,
      "ytd_period": "9M-2026",
      "value_src": {
-      "name": "Customs via Trung tâm WTO (26/01/2026): 2025 'khoảng 3,86 tỷ USD'; 9M-2026 3.5 bn USD, +52% y/y per VINAFRUIT (trungtamwto 15/10/2026). Group total: fruit & vegetables 8.562 bn USD in 2025 (NSO).",
+      "name": "Customs via Trung tâm WTO (26/01/2026): 2025 'khoảng 3,86 tỷ USD'; 9M-2026 'hơn 3,45 tỷ USD', +25% y/y, Customs preliminary (CafeF 08/11/2026; VietNamNet 10/11/2026 gives the same 3.45 bn / +25% via VINAFRUIT, China 95.5% of the value). Group total: fruit & vegetables 8.562 bn USD in 2025 (NSO).",
       "url": "https://trungtamwto.vn/tin-tuc/31679-xuat-khau-dua-lan-dau-tien-mang-ve-doanh-thu-hon-nua-ty-usd",
-      "url_ytd": "https://trungtamwto.vn/tin-tuc/33662-xuat-khau-rau-qua-tang-toc-moc-ky-luc-10-ty-usd-da-rat-gan",
-      "verified": "search-excerpt verified (page read)"
+      "url_ytd": "https://cafef.vn/trung-quoc-bao-tin-vui-lon-cho-viet-nam-nuoc-ta-thu-ve-gan-33-ty-usd-188261107233740904.chn",
+      "verified": "press pages read 2026-11-20 (CafeF, VietNamNet); 2025 figure search-excerpt verified (page read)",
+      "url_ytd_alt": "https://vietnamnet.vn/en/china-accounts-for-95-5-of-vietnam-s-durian-export-revenue-2573476.html",
+      "ytd_china_busd": 3.3,
+      "ytd_china_note": "'gần 3,3 tỷ USD', +27.6% y/y, almost 96% of the total (Customs preliminary via CafeF); 9M-2026",
+      "ytd_conflict_note": "Corrected 2026-11-20: was 3.5 bn / +52% y/y (VINAFRUIT as quoted by VnEconomy, republished by Trung tâm WTO 15/10/2026, https://trungtamwto.vn/tin-tuc/33662-xuat-khau-rau-qua-tang-toc-moc-ky-luc-10-ty-usd-da-rat-gan). Two later pages give Customs preliminary 3.45 bn / +25%; Customs is kept as the primary source. +25% is also consistent with FY2025 3.86 bn (implied 9M-2025 base ≈2.76 bn, derived); +52% would imply ≈2.3 bn. VINAFRUIT full-year 2026 outlook: about 4.5–4.7 bn USD. 10M-2026 not found (searched 2026-11-20)."
      },
      "group_fruitveg": {
       "export_value_2025_busd": 8.562,
@@ -9589,8 +9614,8 @@
       "derived": true
      },
      "benchmark": null,
-     "note_vi": "Không có số liệu lượng XK sầu riêng theo tháng từ nguồn công khai nên chưa tính được giá XK bình quân; kim ngạch 9 tháng 2026 tăng 52% nhờ thị trường Trung Quốc.",
-     "note_en": "No public monthly durian export volume, so no unit price; 9M-2026 value up 52% y/y on China demand."
+     "note_vi": "Không có số liệu lượng XK sầu riêng theo tháng từ nguồn công khai nên chưa tính được giá XK bình quân; kim ngạch 9 tháng 2026 hơn 3,45 tỷ USD, tăng 25% (sơ bộ Hải quan); Trung Quốc chiếm gần 96%.",
+     "note_en": "No public monthly durian export volume, so no unit price; 9M-2026 value just over 3.45 bn USD, up 25% y/y (Customs preliminary); China takes almost 96%."
     },
     {
      "id": "rubber",
@@ -10311,7 +10336,7 @@
     }
    ],
    "gaps": [
-    "Durian: no public monthly export volume (Customs publishes value occasionally via press), so no unit price; no world benchmark. 2025 value 3.86 bn USD is a Customs figure via press; 10M-2026 not found (9M 3.5 bn per VINAFRUIT).",
+    "Durian: no public monthly export volume (Customs publishes value occasionally via press), so no unit price; no world benchmark. 2025 value 3.86 bn USD is a Customs figure via press; 10M-2026 not found (9M 3.45 bn, +25%, Customs preliminary; searched again 2026-11-20).",
     "Coconut: no monthly export volume/value series; benchmark is World Bank coconut oil (proxy). 2025 1.15 bn USD covers coconut and coconut products (Customs preliminary, via press); 2026 YTD not found.",
     "Cinnamon: VPSA monthly data only found for Aug and Sep 2026 (Sep derived as 9M minus 8M); other months null. No public benchmark.",
     "Cashew (W320), pepper (IPC / Vietnam black 500 g/l FOB) and cassava (chips/starch FOB): no free public monthly benchmark series found; only Vietnam's export unit price.",
@@ -12551,7 +12576,8 @@
     null,
     null
    ],
-   "vintage": "Viet Nam Economic Update, May 2026 (4.2 / 3.8 / 3.5). A 2026 CPI of 4.2% also appears in search summaries of the 06/10/2026 EAP Update, but the attribution could not be confirmed (the excerpt wording matches the May VEU); row kept on the May vintage. Re-check when the EAP Update tables can be read."
+   "vintage": "2026: 4.2% confirmed in the East Asia and Pacific Economic Update of 06/10/2026 (VietNamNet 08/10/2026, page read 2026-11-20: 'projected to average 4.2% in 2026', https://vietnamnet.vn/en/wb-raises-vietnam-s-2026-growth-forecast-to-7-4-on-strong-ai-related-exports-2562825.html) — unchanged from the Viet Nam Economic Update, May 2026 (4.2 / 3.8 / 3.5). 2027 and 2028 stay on the May vintage: no October CPI figure for those years found. 'pub' and 'url' are the May document.",
+   "reaffirmed_2026": "2026-10-06"
   },
   {
    "inst": "ADB",
@@ -14905,6 +14931,15 @@
    "u": "https://vietnamplus.vn/bo-tai-chinh-giam-thue-xang-gia-dien-gop-phan-kiem-che-lam-phat-post1146092.vnp"
   },
   {
+   "m": "T11/26",
+   "dir": "down",
+   "t": "Giá xăng giảm 5 kỳ liên tiếp trong T11: kỳ 12/11 E10 RON95-III còn 19.845 đ/l (−1.311), kỳ 19/11 còn 19.100 đ/l (−745); E5 RON92 18.576 đ/l (−823), dầu diesel 26.347 đ/l (−475). Đây là giá tối đa do liên Bộ Công Thương – Tài chính công bố; giá niêm yết Petrolimex vùng 1 (tab Đời sống) thấp hơn vài đồng do làm tròn (E5 18.570). VnExpress: E10 thấp hơn 6.630 đ/l so với cuối T10, về ngang mức trước xung đột Trung Đông. Chưa có ước tính chính thức về tác động lên CPI T11 ngoài con số −0,5 điểm % của Bộ Tài chính (thuế TTĐB + giá điện).",
+   "te": "Petrol was cut in all five pricing periods so far in November: on 12 Nov E10 RON95-III fell to 19,845 VND/l (−1,311), on 19 Nov to 19,100 VND/l (−745); E5 RON92 18,576 VND/l (−823), diesel 26,347 VND/l (−475). These are the ceilings set by the Ministries of Industry and Trade and of Finance; Petrolimex zone-1 list prices (Daily Living tab) are a few dong lower after rounding (E5 18,570). VnExpress: E10 is 6,630 VND/l below end-October, back to the level just before the Middle East conflict. No official estimate of the November CPI effect beyond MoF's −0.5 pp (excise + electricity).",
+   "u": "https://tapchicongthuong.vn/ky-dieu-hanh-gia-xang-dau-ngay-19-11-2026--gia-xang-dau-tiep-tuc-giam-manh-567507.htm",
+   "u2": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-19-11-5146582.html",
+   "added": "2026-11-20"
+  },
+  {
    "m": "T11/26–T12/26",
    "dir": "down",
    "t": "Giá bán lẻ điện bình quân giảm 2% còn 2.159,9 đ/kWh từ 1/11/2026 (QĐ 1305/QĐ-EVN), lần giảm đầu tiên sau gần 20 năm, áp dụng đến hết 3/2027. Chỉ số điện của NSO trễ một tháng, nên một phần tác động có thể rơi vào T12.",
@@ -14970,9 +15005,10 @@
   {
    "m": "T1/27",
    "dir": "up",
-   "t": "Giảm 2% thuế GTGT hết hạn 31/12/2026 (8% → 10%) nếu không gia hạn; thuế BVMT xăng dầu 0 đ/l và thuế nhập khẩu xăng dầu 0% cũng đến 31/12/2026 (NQ 43/2026/NQ-CP). Chưa có văn bản gia hạn tính đến 6/11/2026.",
-   "te": "The 2pp VAT cut expires on 31 Dec 2026 (8% → 10%) unless extended; the VND0/l fuel environmental tax and 0% fuel import duty also end on 31 Dec 2026 (Res. 43/2026/NQ-CP). No extension found as of 6 Nov 2026.",
-   "u": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/nam-2027-con-duoc-giam-2-thue-gia-tri-gia-tang-khong-290351-231939.html"
+   "t": "Giảm 2% thuế GTGT hết hạn 31/12/2026 (8% → 10%) nếu không gia hạn; thuế BVMT xăng dầu 0 đ/l và thuế nhập khẩu xăng dầu 0% cũng đến 31/12/2026 (NQ 43/2026/NQ-CP). Chưa có văn bản gia hạn tính đến 20/11/2026; ngày 12/11 Bộ trưởng Tài chính cho biết Thủ tướng đang chỉ đạo Bộ nghiên cứu việc tiếp tục giảm 2% thuế GTGT (VTV).",
+   "te": "The 2pp VAT cut expires on 31 Dec 2026 (8% → 10%) unless extended; the VND0/l fuel environmental tax and 0% fuel import duty also end on 31 Dec 2026 (Res. 43/2026/NQ-CP). No extension found as of 20 Nov 2026; on 12 Nov the Finance Minister said the PM has asked the MoF to study continuing the 2pp VAT cut (VTV).",
+   "u": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/nam-2027-con-duoc-giam-2-thue-gia-tri-gia-tang-khong-290351-231939.html",
+   "u2": "https://vtv.vn/cham-hoan-thue-bo-truong-bo-tai-chinh-noi-loi-cua-ai-nguoi-ay-chiu-100261112124416014.htm"
   }
  ]
 }
