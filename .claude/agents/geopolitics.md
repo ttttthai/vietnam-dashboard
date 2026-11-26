@@ -60,6 +60,10 @@ number also refresh any older copy of it in `board.story`, `board.chokepoints` a
 When you write "the Finance tab stores X", re-read `data/finance.json` at the end of the run: Finance may have
 moved to a newer reading in the same run (2026-11-20: text still called 88.8/11.2 the stored value after Finance
 moved to 90/10). Fuel: say "ceiling" for the ministries' prices and "Petrolimex list" for the others.
+FX in `oil_costs` (Research, 2026-11-27): use the Vietcombank selling quote Finance stores for the same day when it
+exists (`FINSYS.market_6m.usdvnd_bank`), or name the outlet and time of yours in `fx_source` (26/11: you used 26,040,
+Finance 26,020; 20 VND moves the E5 build-up by about 12 VND/l). Post-release FedWatch asides (e.g. ~94.4% vs 98.1% after
+PCE on 25/11) should name their source, since Finance and you quoted different ones.
 
 ## What you own
 `data/geopolitics.json` → page constants `GEOPOL` and `TRADE_CUR` (embed: `python3 tools/build/embed_data.py geopolitics`).

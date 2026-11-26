@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-20",
+ "as_of": "2026-11-27",
  "built_by": "Research agent",
  "status": "PROPOSED — no routine has been created; the main session asks the user before creating any.",
  "cron_note": "cron_ict fields are minute hour day month weekday in Asia/Ho_Chi_Minh (use CRON_TZ=Asia/Ho_Chi_Minh). Minutes are off the hour to avoid :00 congestion.",
@@ -409,8 +409,8 @@
    "rule": "one-off check 2026-11-23 (after the 20–21/11 votes and the 23/11 reserve day); otherwise picked up by the 2026-11-26 weekly run",
    "window_days": 3,
    "priority": "high",
-   "status": "PROPOSED",
-   "reason": "Added 2026-11-20: the weekly run ends before the phase-2 votes (Land, Housing, RE Business, State Budget, Bidding, Investment, Electricity, tax amendments). 12 drafts in strategy_directives.json sit at 'Chờ thông qua'; Policy's tax and budget-law instruments and Investing's 21/11 event depend on the results. The existing 'policy after NA session' routine (2026-11-21 10:13) fires before the 21/11 afternoon votes."
+   "status": "closed 2026-11-27",
+   "reason": "Added 2026-11-20: the weekly run ends before the phase-2 votes (Land, Housing, RE Business, State Budget, Bidding, Investment, Electricity, tax amendments). 12 drafts in strategy_directives.json sit at 'Chờ thông qua'; Policy's tax and budget-law instruments and Investing's 21/11 event depend on the results. The existing 'policy after NA session' routine (2026-11-21 10:13) fires before the 21/11 afternoon votes. Closed 2026-11-27: results read in the weekly run; replaced by na-law-numbers-followup."
   },
   {
    "id": "living-daily",
@@ -426,6 +426,28 @@
    "window_days": 1,
    "priority": "medium",
    "reason": "Recorded 2026-11-20: Living had no series in the calendar. No new routine proposed; the note says which parts of the daily run can skip on which days."
+  },
+  {
+   "id": "na-law-numbers-followup",
+   "owner_agent": "Strategy (Policy for tax and budget laws, Investing for the Electricity Law)",
+   "series_ids": [
+    "na_sessions"
+   ],
+   "rule": "inside the weekly runs of 2026-12-03 and 2026-12-10 (no new routine)",
+   "window_days": 14,
+   "priority": "medium",
+   "reason": "Recorded 2026-11-27: 38 laws passed 20–21/11 but only the Land Law number (47/2026/QH16) is known; promulgation orders usually follow within 1–3 weeks. Effective dates (1/1, 1/3, 31/3, 1/6, 1/7/2027) are stored; numbers are not."
+  },
+  {
+   "id": "society-grdp-29nov-followup",
+   "owner_agent": "Society",
+   "series_ids": [
+    "nso_grdp"
+   ],
+   "rule": "one check 2026-11-30 or inside the 2026-12-03 weekly run",
+   "window_days": 3,
+   "priority": "medium",
+   "reason": "Recorded 2026-11-27: provincial Q4 and second full-year 2026 GRDP estimates fall on Sunday 29/11 (Decree 13/2026), after the Thursday run. Proposal only: the main session asks the user before creating any routine; otherwise picked up in the 03/12 weekly run."
   }
  ],
  "priority_watch_note": "2026-10-06: user standing task — FDI registered vs disbursed, remittances, tourism get special focus. Coverage: monthly via econ-monthly-nso (4th); HCMC remittances via priority-remit-hcmc (25th of quarter-start months); BoP via priority-bop-quarterly; news via research-weekly-audit. All routines are PAUSED (routines.json) until the repo is attached; these are proposals for the main session."

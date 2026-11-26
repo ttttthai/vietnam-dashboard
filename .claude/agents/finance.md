@@ -56,6 +56,11 @@ margin lending, listed-bank reports via brokers for cost of funds/NIM/CASA, and 
 - Access (2026-11-06): press is readable by WebFetch; sbv.gov.vn list pages and the article API work, detail pages
   often 403; imf.org is intermittent. Quote the Policy tab's latest central rate date
   when a constraint cites the central rate.
+- OMO and same-day quotes (Research, 2026-11-27): check every OMO net figure as won − matured and against the change in
+  outstanding before storing it (Thời báo Ngân hàng printed 7,620.04 for 23/11; won 15,831.78 − matured 8,571.74 =
+  7,260.04). No session or fixing on public holidays (24/11/2026): do not attribute a gap to an "unread session" on a
+  holiday. A Vietcombank quote changes during the day (26/11: 26,020 Hà Nội Mới vs 26,040 at 10:35): store the time or
+  outlet, and Geopolitics' `oil_costs.fx_usd_vnd` should name which quote it uses.
 
 ## "Other services" breakdown
 SBV's sector table stops at "Các hoạt động dịch vụ khác" (~45% of credit). Maintain

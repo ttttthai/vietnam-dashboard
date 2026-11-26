@@ -2,8 +2,9 @@
  "_meta": {
   "owner": "Economy agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "as_of": "2026-11-20",
-  "cpi_model_note": "CPI_BASKET (CPI groups: 2020 basket weights, y/y by month, sub-items) and the CPI projection inputs CPI_FC_SCEN, CPI_FC_TEMPLATE, CPI_FC_VAT_JAN27, CPI_FC_DRIVERS moved here from the page on 2026-10-10 (user decision recorded in data/research/animation_plan.md); the Economy agent owns and refreshes them."
+  "as_of": "2026-11-27",
+  "cpi_model_note": "CPI_BASKET (CPI groups: 2020 basket weights, y/y by month, sub-items) and the CPI projection inputs CPI_FC_SCEN, CPI_FC_TEMPLATE, CPI_FC_VAT_JAN27, CPI_FC_DRIVERS moved here from the page on 2026-10-10 (user decision recorded in data/research/animation_plan.md); the Economy agent owns and refreshes them.",
+  "weekly_2026_11_27": "Fuel ceilings of 26/11 (sixth November cut) in CPI_FC_DRIVERS[1]; VAT driver: no extension as of 27/11, NA session closed 21/11 without one; inv.ytd_latest_public_investment_mof.weekly_latest (19/11, 77.3%); IMF Article IV staff statement (9.2% / 8.9%) noted under projections gdp_growth_pct_imf.article_iv_nov2026 and CPI_FC_INST[0]. No NSO, MoF monthly, SBV BoP or forecast-vintage release fell in 20–27/11 (next 03/12)."
  },
  "ECONFLOW": {
   "gdp": {
@@ -4602,7 +4603,7 @@
     "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-10442489.html",
     "alt_url": "https://thoibaotaichinhvietnam.vn/thong-qua-du-toan-ngan-sach-2027-tong-chi-hon-4-trieu-ty-dong-206607.html",
     "verified": "press pages read 2026-11-13",
-    "column_status": "Not yet appended to budget.years/basis: the chapter-2 'what to watch' card reads plan_2027_draft as 'đề xuất, chưa biểu quyết' and Bu.deficit_pct_gdp[last] as the 2026 plan; append 2027 (basis 'plan': revenue 3,334,338; expenditure 4,073,935; development 1,755,679; recurrent 2,061,313; deficit 739,597; 4.5% GDP; other lines null) once the render reads plan_2027_resolution."
+    "column_status": "2027 plan adopted by the NA on 09/11/2026 (this block). Not yet appended to budget.years/basis because the page still reads the last column as the 2026 plan and labels plan_2027_draft as a proposal; render change requested 2026-11-13. When the render reads plan_2027_resolution, append 2027 (basis 'plan': revenue 3,334,338; expenditure 4,073,935; development 1,755,679; recurrent 2,061,313; deficit 739,597; 4.5% GDP; other lines null)."
    },
    "final_accounts_2025": {
     "period": "FY2025",
@@ -4751,7 +4752,30 @@
     "yoy_higher_pts": 19.7,
     "yoy_url": "https://bnews.vn/hop-bao-chinh-phu-thuong-ky-tap-trung-cac-giai-phap-cu-the-kha-thi-de-hoan-thanh-muc-tieu-nam-2026/443063.html",
     "pct_on_earlier_base_derived": 69.3,
-    "pct_on_earlier_base_method": "derived, not published: 708,567.4 / 1,022,607 (the base used up to 22/10)"
+    "pct_on_earlier_base_method": "derived, not published: 708,567.4 / 1,022,607 (the base used up to 22/10)",
+    "weekly_latest": {
+     "period": "to 19/11/2026",
+     "unit": "bn VND",
+     "disbursed": 748807.2,
+     "plan_pm": 968789.4,
+     "pct_of_pm_plan": 77.3,
+     "plan_pm_central": 319368.7,
+     "plan_pm_local": 649420.7,
+     "week_increment_12_to_19_11": 18800.8,
+     "prior_point": {
+      "period": "to 12/11/2026",
+      "disbursed": 730006.4,
+      "pct_of_pm_plan": 75.4,
+      "note": "this report gives 75.4%; the earlier 12/11 report (stored by Policy/Research) gave 75.3% on a 969,595.3 base"
+     },
+     "pct_excl_5pct_local_saving": 79.8,
+     "plan_excl_5pct_local_saving": 938114.1,
+     "pct_excl_note": "excludes the 5% of local-budget capital held back for the Lào Cai–Hà Nội–Hải Phòng railway",
+     "source": "MoF report of 26/11/2026 via Vietstock",
+     "url": "https://vietstock.vn/2026/11/giai-ngan-von-dau-tu-cong-dat-tren-77-ke-hoach-758-1518327.htm",
+     "verified": "press page read 2026-11-27 (MoF report number not given)",
+     "note": "Weekly context only; the chapter-4 headline stays on the month-end point above (31/10). Plan base moved again (955,867.4 at 31/10 → 969,595.3 at 12/11 → 968,789.4 at 19/11), so rates across dates are not strictly comparable. 748,807.2 / 968,789.4 = 77.29% (check)."
+    }
    }
   },
   "debt": {
@@ -5311,7 +5335,21 @@
        "note": "superseded; the row gdp_growth_pct_imf_jul2026 is kept with kind = superseded_forecast so the charts no longer draw it"
       }
      ],
-     "y2031": 5.7
+     "y2031": 5.7,
+     "article_iv_nov2026": {
+      "what": "IMF staff end-of-mission statement, 2026 Article IV (mission 3–13/11/2026, led by Martin Sommer)",
+      "growth_2026": 9.2,
+      "growth_2027": 8.9,
+      "inflation": "forecast to stay above the 4.5% target in both 2026 and 2027 (no number given); October CPI 5.1% y/y, Jan–Oct average slightly above target",
+      "policy": "price stability first; keep year-end credit growth around 15%, tighten if underlying inflation intensifies; more exchange-rate flexibility, rebuild reserves gradually; broadly neutral fiscal stance in 2027, phase out energy price support as planned; current account moved into deficit",
+      "status": "Staff statement, not a WEO vintage: the drawn IMF line stays WEO Oct-2026 (8.4 / 7.5) to match Finance FINSYS.projections. The next WEO (Apr-2027) will likely move toward these figures.",
+      "url": "https://vir.com.vn/imf-supports-vietnams-growth-outlook-after-review-165228.html",
+      "url_primary_unreachable": "https://www.imf.org/en/news/articles/2026/11/13/pr26361-vietnam-imf-staff-completes-2026-article-iv-mission",
+      "alt_url": "https://en.vietnamplus.vn/imf-sees-positive-growth-prospects-for-vietnam-urges-cautious-monetary-policy-post355397.vnp",
+      "verified": "press page read 2026-11-27 (VIR, 15/11/2026; numbers from one outlet; imf.org returned 404 to the fetch). VietnamPlus (13/11) confirms the mission and the monetary-policy message but gives no numbers.",
+      "pub": "2026-11-13",
+      "added": "2026-11-27"
+     }
     },
     "gdp_growth_pct_imf_jul2026": {
      "years": [
@@ -6550,7 +6588,7 @@
       "url": "https://technode.global/2026/10/13/global-economy-can-grow-3-1-in-2026-vietnam-malaysia-can-lead-southeast-asia/",
       "alt_url": "https://www.imf.org/en/news/articles/2025/09/15/pr-25296-vietnam-imf-executive-board-concludes-2025-article-iv-consultation",
       "alt_url_2": "https://www.elibrary.imf.org/view/journals/002/2024/306/article-A001-en.xml",
-      "verified": "search-excerpt verified 2026-10-13; no 2026 Article IV document for Vietnam found",
+      "verified": "search-excerpt verified 2026-10-13 (WEO Oct-2026 row). Later IMF item, not drawn: 2026 Article IV staff end-of-mission statement (mission 3–13/11/2026) projects 9.2% (2026) and 8.9% (2027), press-reported (VIR 15/11/2026, one outlet; imf.org page not reachable); stored in projections.series.gdp_growth_pct_imf.article_iv_nov2026. The full 2026 Article IV staff report is not yet published.",
       "quote_url": "https://www.imf.org/en/publications/cr/issues/2025/10/03/vietnam-2025-article-iv-consultation-press-release-staff-report-and-statement-by-the-570895",
       "url_canonical": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
       "alt_url_3": "https://thoibaonganhang.vn/vi-sao-imf-nang-manh-du-bao-tang-truong-viet-nam-188953.html",
@@ -12554,7 +12592,8 @@
     4.7,
     null,
     null
-   ]
+   ],
+   "article_iv_nov2026": "IMF Article IV staff statement (13/11/2026): inflation to stay above the 4.5% target in 2026 and 2027, no number given; consistent with WEO Oct-2026 4.7 / 4.9. Source: https://vir.com.vn/imf-supports-vietnams-growth-outlook-after-review-165228.html (press, one outlet)."
   },
   {
    "inst": "World Bank",
@@ -14933,11 +14972,14 @@
   {
    "m": "T11/26",
    "dir": "down",
-   "t": "Giá xăng giảm 5 kỳ liên tiếp trong T11: kỳ 12/11 E10 RON95-III còn 19.845 đ/l (−1.311), kỳ 19/11 còn 19.100 đ/l (−745); E5 RON92 18.576 đ/l (−823), dầu diesel 26.347 đ/l (−475). Đây là giá tối đa do liên Bộ Công Thương – Tài chính công bố; giá niêm yết Petrolimex vùng 1 (tab Đời sống) thấp hơn vài đồng do làm tròn (E5 18.570). VnExpress: E10 thấp hơn 6.630 đ/l so với cuối T10, về ngang mức trước xung đột Trung Đông. Chưa có ước tính chính thức về tác động lên CPI T11 ngoài con số −0,5 điểm % của Bộ Tài chính (thuế TTĐB + giá điện).",
-   "te": "Petrol was cut in all five pricing periods so far in November: on 12 Nov E10 RON95-III fell to 19,845 VND/l (−1,311), on 19 Nov to 19,100 VND/l (−745); E5 RON92 18,576 VND/l (−823), diesel 26,347 VND/l (−475). These are the ceilings set by the Ministries of Industry and Trade and of Finance; Petrolimex zone-1 list prices (Daily Living tab) are a few dong lower after rounding (E5 18,570). VnExpress: E10 is 6,630 VND/l below end-October, back to the level just before the Middle East conflict. No official estimate of the November CPI effect beyond MoF's −0.5 pp (excise + electricity).",
+   "t": "Giá xăng giảm 6 kỳ liên tiếp trong T11: kỳ 12/11 E10 RON95-III còn 19.845 đ/l (−1.311), kỳ 19/11 còn 19.100 đ/l (−745), kỳ 26/11 còn 19.056 đ/l (−44); E5 RON92 18.391 đ/l (−185 ngày 26/11), dầu diesel 24.965 đ/l (−1.382 ngày 26/11), mazut 17.570 đ/kg (−1.101). Quỹ bình ổn: trích lập 1.400 đ/l xăng sinh học, 500 đ/l diesel, không chi. Đây là giá tối đa do liên Bộ Công Thương – Tài chính công bố; giá niêm yết Petrolimex vùng 1 (tab Đời sống) thấp hơn vài đồng do làm tròn (26/11: E10 19.050, E5 18.390, diesel 24.960). VnExpress (26/11): E10 thấp hơn gần 6.700 đ/l và diesel gần 5.300 đ/l so với cuối T10, giá xăng về ngang mức ngay trước xung đột Trung Đông. Chưa có ước tính chính thức về tác động lên CPI T11 ngoài con số −0,5 điểm % của Bộ Tài chính (thuế TTĐB + giá điện).",
+   "te": "Petrol was cut in all six November pricing periods: on 12 Nov E10 RON95-III fell to 19,845 VND/l (−1,311), on 19 Nov to 19,100 (−745), on 26 Nov to 19,056 (−44); E5 RON92 18,391 VND/l (−185 on 26 Nov), diesel 24,965 VND/l (−1,382 on 26 Nov), fuel oil 17,570 VND/kg (−1,101). Stabilisation fund: 1,400 VND/l set aside on biofuel petrol, 500 on diesel, no drawdown. These are the ceilings set by the Ministries of Industry and Trade and of Finance; Petrolimex zone-1 list prices (Daily Living tab) are a few dong lower after rounding (26 Nov: E10 19,050, E5 18,390, diesel 24,960). VnExpress (26 Nov): E10 is nearly 6,700 VND/l and diesel nearly 5,300 below end-October, petrol back to the level just before the Middle East conflict. No official estimate of the November CPI effect beyond MoF's −0.5 pp (excise + electricity).",
    "u": "https://tapchicongthuong.vn/ky-dieu-hanh-gia-xang-dau-ngay-19-11-2026--gia-xang-dau-tiep-tuc-giam-manh-567507.htm",
    "u2": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-19-11-5146582.html",
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "u3": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-ngay-tu-15-gio-hom-nay-2611-185261126151709982.htm",
+   "u4": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-26-11-5149212.html",
+   "updated": "2026-11-27"
   },
   {
    "m": "T11/26–T12/26",
@@ -15005,10 +15047,13 @@
   {
    "m": "T1/27",
    "dir": "up",
-   "t": "Giảm 2% thuế GTGT hết hạn 31/12/2026 (8% → 10%) nếu không gia hạn; thuế BVMT xăng dầu 0 đ/l và thuế nhập khẩu xăng dầu 0% cũng đến 31/12/2026 (NQ 43/2026/NQ-CP). Chưa có văn bản gia hạn tính đến 20/11/2026; ngày 12/11 Bộ trưởng Tài chính cho biết Thủ tướng đang chỉ đạo Bộ nghiên cứu việc tiếp tục giảm 2% thuế GTGT (VTV).",
-   "te": "The 2pp VAT cut expires on 31 Dec 2026 (8% → 10%) unless extended; the VND0/l fuel environmental tax and 0% fuel import duty also end on 31 Dec 2026 (Res. 43/2026/NQ-CP). No extension found as of 20 Nov 2026; on 12 Nov the Finance Minister said the PM has asked the MoF to study continuing the 2pp VAT cut (VTV).",
+   "t": "Giảm 2% thuế GTGT hết hạn 31/12/2026 (8% → 10%) nếu không gia hạn; thuế BVMT xăng dầu 0 đ/l và thuế nhập khẩu xăng dầu 0% cũng đến 31/12/2026 (NQ 43/2026/NQ-CP). Chưa có văn bản gia hạn tính đến 27/11/2026; kỳ họp thứ 2 Quốc hội khóa XVI bế mạc 21/11 mà không có nghị quyết gia hạn (luật thuế sửa đổi thông qua 20/11 chỉ gồm thuế TNDN, thuế sử dụng đất phi nông nghiệp, thuế TNCN); ngày 12/11 Bộ trưởng Tài chính cho biết Thủ tướng đang chỉ đạo Bộ nghiên cứu việc tiếp tục giảm 2% thuế GTGT (VTV).",
+   "te": "The 2pp VAT cut expires on 31 Dec 2026 (8% → 10%) unless extended; the VND0/l fuel environmental tax and 0% fuel import duty also end on 31 Dec 2026 (Res. 43/2026/NQ-CP). No extension found as of 27 Nov 2026; the National Assembly's second session closed on 21 Nov without an extension resolution (the tax-law amendment passed on 20 Nov covers corporate income tax, non-agricultural land-use tax and personal income tax only); on 12 Nov the Finance Minister said the PM has asked the MoF to study continuing the 2pp VAT cut (VTV).",
    "u": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/nam-2027-con-duoc-giam-2-thue-gia-tri-gia-tang-khong-290351-231939.html",
-   "u2": "https://vtv.vn/cham-hoan-thue-bo-truong-bo-tai-chinh-noi-loi-cua-ai-nguoi-ay-chiu-100261112124416014.htm"
+   "u2": "https://vtv.vn/cham-hoan-thue-bo-truong-bo-tai-chinh-noi-loi-cua-ai-nguoi-ay-chiu-100261112124416014.htm",
+   "u3": "https://www.vietnamplus.vn/ky-hop-thu-hai-quoc-hoi-khoa-xvi-nhieu-chinh-sach-moi-cho-phat-trien-kinh-te-xa-hoi-post1149867.vnp",
+   "u4": "https://hanoionline.vn/hop-bao-be-mac-ky-hop-thu-2-quoc-hoi-khoa-xvi-246261121223610424.htm",
+   "updated": "2026-11-27"
   }
  ]
 }

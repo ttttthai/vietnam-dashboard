@@ -59,6 +59,10 @@ effective dates, chinhphu.vn / baochinhphu.vn (Nghị quyết, Nghị định, C
   (5) Budget final accounts can be approved at the autumn session (2025: 13 Nov 2026); tell Economy the same run.
 - Access (2026-11-06): press and luatvietnam.vn are readable by WebFetch; sbv.gov.vn list pages work, detail pages
   often 403. Use WebSearch when a page fails.
+- OMO tables (Research, 2026-11-27): recompute net = won − matured and outstanding = previous + net before storing;
+  the 23/11/2026 table in Thời báo Ngân hàng printed 7,620.04 for 7,260.04 (corrected). Finance stores the same
+  sessions: keep the same net figures in the stance, news titles and history. Session counts from the NA: "5 nghị quyết
+  quy phạm pháp luật" and "18 nghị quyết" are two measures (normative vs all); say which one you quote.
 
 ## Rules
 1. **Every move needs its document** (`doc`: số hiệu, e.g. "1123/QĐ-NHNN", "174/2025/QH15") and a URL;

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-20",
+ "as_of": "2026-11-27",
  "built_by": "Research agent",
  "timezone": "Asia/Ho_Chi_Minh",
  "note": "Rules learned from observed releases (evidence) and published calendars. confidence: high = rule documented + observed; medium = observed or documented only; low = inferred, verify next run.",
@@ -93,7 +93,7 @@
    "frequency": "quarterly",
    "release_rule": "Decree 13/2026/NĐ-CP, Art. 2(2): Q1 estimate 29 Mar; Q2/6M + first full-year estimate 29 Jun; Q3/9M estimate + Q2 preliminary 29 Sep; Q4 + second full-year estimate + Q3/9M preliminary 29 NOVEMBER of the reporting year; full-year preliminary 29 Sep of the next year; official 29 Sep two years after. Moves to the next working day only for a listed public holiday. Provinces also announce their own figures at their 3rd-of-month briefings.",
    "next_expected": [
-    "2026-11-29 (a Sunday: Q4 + second full-year 2026 estimate, Q3/9M preliminary; check 29-30/11)",
+    "2026-11-29 (Sunday: Q4 + second full-year 2026 provincial estimate; check 29/11–1/12; Nghệ An pre-announced ~10.6% on 26/11)",
     "2027-03-29",
     "2027-06-29",
     "2027-09-29 (2026 full-year preliminary)"
@@ -327,19 +327,27 @@
    "id": "imf_article_iv",
    "publisher": "IMF",
    "frequency": "annual (irregular)",
-   "release_rule": "Vietnam Article IV staff report: last CR 25/283 (Aug-2025); 2026 report not yet published as of 2026-10-05.",
+   "release_rule": "Vietnam Article IV: last CR 25/283 (Aug-2025). 2026 cycle observed: staff mission 3–13/11/2026 (Martin Sommer), end-of-mission statement 13/11 (growth 9.2% 2026, 8.9% 2027, reported by VIR and VietnamPlus; imf.org page 404 from here on 2026-11-27). Board conclusion and staff report follow some months after the mission; timing for this cycle not known (low confidence on the date).",
    "next_expected": [
-    "unknown — check monthly from Oct-2026"
+    "2027-01..03 (Board press release and staff report for the 2026 Article IV; check monthly)"
    ],
    "feeds": [
+    "econ.cpi_forecasts",
+    "econ.gdp_growth_quarterly",
     "fin.sbv_reserves"
    ],
    "evidence": [
     {
+     "observed": "2026-11-13",
+     "what": "End-of-mission staff statement, mission 3–13/11/2026: growth 9.2% (2026), 8.9% (2027); inflation above 4.5%",
+     "url": "https://vir.com.vn/imf-supports-vietnams-growth-outlook-after-review-165228.html",
+     "learned": "2026-11-27"
+    },
+    {
      "observed": "finance.json sbv.notes"
     }
    ],
-   "confidence": "low",
+   "confidence": "medium",
    "learned": "2026-10-06"
   },
   {
@@ -473,10 +481,9 @@
    "id": "sbv_credit_sector",
    "publisher": "SBV",
    "frequency": "monthly",
-   "release_rule": "Table \"Dư nợ tín dụng đối với nền kinh tế\" by sector: about 5-7 weeks after month-end (Aug-2026 table seen by 15/10), not the earlier ~2 months.",
+   "release_rule": "Table \"Dư nợ tín dụng đối với nền kinh tế\" by sector: about 5-7 weeks after month-end (Aug-2026 table seen by 15/10), not the earlier ~2 months. 2026-11-27: Sep-2026 tables still not out (window 10–20/11 missed); latest held Aug-2026. Lag now 12+ weeks.",
    "next_expected": [
-    "2026-11-10..20 (Sep-2026)",
-    "2026-12-10..20 (Oct-2026)"
+    "2026-11-28..2026-12-20 (Sep and possibly Oct-2026; overdue)"
    ],
    "feeds": [
     "fin.sectors"
@@ -499,10 +506,9 @@
    "id": "sbv_money_tables",
    "publisher": "SBV",
    "frequency": "monthly",
-   "release_rule": "M2 (\"Tổng phương tiện thanh toán\"), customer deposits, cash/M2: about 5-7 weeks after month-end (Aug-2026 seen by 15/10).",
+   "release_rule": "M2 (\"Tổng phương tiện thanh toán\"), customer deposits, cash/M2: about 5-7 weeks after month-end (Aug-2026 seen by 15/10). 2026-11-27: Sep-2026 tables still not out (window 10–20/11 missed); latest held Aug-2026. Lag now 12+ weeks.",
    "next_expected": [
-    "2026-11-10..20 (Sep-2026)",
-    "2026-12-10..20 (Oct-2026)"
+    "2026-11-28..2026-12-20 (Sep and possibly Oct-2026; overdue)"
    ],
    "feeds": [
     "fin.monthly_money",
@@ -560,7 +566,7 @@
    "id": "sbv_central_rate",
    "publisher": "SBV",
    "frequency": "daily",
-   "release_rule": "Central rate published every business morning.",
+   "release_rule": "Central rate published every business morning. No fixing on public holidays: 24/11/2026 had no fixing (Policy series) and, per Thời báo Ngân hàng 23/11 \"trước ngày nghỉ Văn hóa Việt Nam\", was a day off; treat as a holiday unless a 24/11 OMO result turns up. Policy holds the daily series; Finance market_6m takes the Friday fixing.",
    "next_expected": [
     "daily"
    ],
@@ -569,6 +575,12 @@
     "fin.why_market"
    ],
    "evidence": [
+    {
+     "observed": "2026-11-25",
+     "what": "record fixing 25,679 (25/11), 25,676 (26/11); no fixing 24/11 (holiday)",
+     "url": "https://thoibaonganhang.vn/sang-2611-ty-gia-trung-tam-giam-3-dong-191227.html",
+     "learned": "2026-11-27"
+    },
     {
      "observed": "2026-10-06 25,643 (policy.json)"
     },
@@ -760,9 +772,9 @@
    "id": "na_sessions",
    "publisher": "National Assembly",
    "frequency": "semiannual",
-   "release_rule": "Regular sessions: autumn (Oct–Nov) and spring/summer (May–June). 16th NA 2nd session: phase 1 17/10–13/11, phase 2 20–21/11, closes 21/11/2026 (agenda changed 05/11; phase 1 was to 14/11). Revised 2026-11-20: phase 1 closed 13/11 with 3 laws and 5 resolutions (Securities Law amendment 463/464, Metrology Law, a law amending 4 trade laws, 2025 final accounts). Phase-2 vote slots: 20/11 morning Law on Legal Documents; 20/11 afternoon Electricity, Investment, tax amendments; 21/11 morning Border, Land, RE Business, Housing, Data Security, Health; 21/11 afternoon State Budget, Bidding. Results appear in the press the same afternoon; the weekly run (Thu 23:59) ends before them.",
+   "release_rule": "Regular sessions: autumn (Oct–Nov) and spring/summer (May–June). 16th NA 2nd session: phase 1 17/10–13/11, phase 2 20–21/11, closes 21/11/2026 (agenda changed 05/11; phase 1 was to 14/11). Revised 2026-11-20: phase 1 closed 13/11 with 3 laws and 5 resolutions (Securities Law amendment 463/464, Metrology Law, a law amending 4 trade laws, 2025 final accounts). Phase-2 vote slots: 20/11 morning Law on Legal Documents; 20/11 afternoon Electricity, Investment, tax amendments; 21/11 morning Border, Land, RE Business, Housing, Data Security, Health; 21/11 afternoon State Budget, Bidding. Results appear in the press the same afternoon; the weekly run (Thu 23:59) ends before them. Revised 2026-11-27: the session closed 21/11 with 38 laws; resolution counts are quoted two ways — 5 normative resolutions (closing statement, Nông nghiệp và Môi trường) and 18 resolutions in total (LuatVietnam list). Law numbers (e.g. 47/2026/QH16 Land Law) and promulgation orders follow over the next 1–3 weeks.",
    "next_expected": [
-    "2026-11-20..21 (phase-2 votes; results NOT yet published at the 2026-11-20 run: follow-up check 2026-11-23, reserve day 23/11)",
+    "2026-11-28..2026-12-12 (promulgation orders and law numbers for the 38 laws)",
     "2027-05 (spring session)"
    ],
    "feeds": [
@@ -772,6 +784,12 @@
     "econ.budget_annual"
    ],
    "evidence": [
+    {
+     "observed": "2026-11-21",
+     "what": "Session closed 21/11: 38 laws, 5 normative resolutions (18 resolutions in total per LuatVietnam); results were in the press the same day",
+     "url": "https://nongnghiepmoitruong.vn/quoc-hoi-khoa-xvi-be-mac-ky-hop-thu-2-thong-qua-38-luat-va-5-nghi-quyet-d842620.html",
+     "learned": "2026-11-27"
+    },
     {
      "observed": "strategy_directives.json drafts[].draft.expected"
     },
@@ -1266,10 +1284,10 @@
    "id": "mof_public_investment",
    "publisher": "Ministry of Finance (Dept of Development Investment)",
    "frequency": "weekly (quick report) + monthly (report to Government)",
-   "release_rule": "Weekly quick-report letter (CV …/BTC-ĐTPT) covers disbursement to the previous Thursday-ish cut-off and reaches the press ~6–7 days after the cut-off (05/11 data: letter 18175 dated 11/11, press 11–12/11). Monthly report to the Government ~3 days after month end (31/10 data: 908/BC-BTC dated 03/11, briefing 04/11). The plan base can change between reports without explanation (1,022,607 → 955,867.4 → 964,354.3 bn in Oct–Nov 2026). Confirmed 2026-11-20: letter 18586/BTC-ĐTPT dated 17/11 for the 12/11 cut-off, press 18/11 (6 days). Base changed a third time (969,595.3 bn).",
+   "release_rule": "Weekly quick-report letter (CV …/BTC-ĐTPT) covers disbursement to the previous Thursday-ish cut-off and reaches the press ~6–7 days after the cut-off (05/11 data: letter 18175 dated 11/11, press 11–12/11). Monthly report to the Government ~3 days after month end (31/10 data: 908/BC-BTC dated 03/11, briefing 04/11). The plan base can change between reports without explanation (1,022,607 → 955,867.4 → 964,354.3 bn in Oct–Nov 2026). Confirmed 2026-11-20: letter 18586/BTC-ĐTPT dated 17/11 for the 12/11 cut-off, press 18/11 (6 days). Base changed a third time (969,595.3 bn). Confirmed 2026-11-27: letter 19128/BTC-ĐTPT dated 26/11 for the 19/11 cut-off, press 26/11 (7 days). Base changed a fourth time (968,789.4 bn; local plan −805.9, unexplained) and the new report restated the prior week (75.3% → 75.4%): always quote amounts and the base.",
    "next_expected": [
-    "2026-11-24..26 (to ~19/11)",
-    "2026-12-02..04 (to 30/11, monthly)"
+    "2026-12-02..04 (to 30/11, monthly report to Government)",
+    "2026-12-01..03 (weekly letter to ~26/11)"
    ],
    "feeds": [
     "inv.macro_context public_invest.latest_weekly",
@@ -1277,6 +1295,12 @@
     "econ.investment"
    ],
    "evidence": [
+    {
+     "observed": "2026-11-26",
+     "what": "Letter 19128/BTC-ĐTPT (26/11): 748,807.2 bn = 77.3% of 968,789.4 bn to 19/11; week +18,800.8 bn; 79.8% excl. railway reserve (938,114.1)",
+     "url": "https://thoibaotaichinhvietnam.vn/giai-ngan-von-dau-tu-cong-dat-77-3-tang-them-18-800-ty-dong-trong-mot-tuan-207564.html",
+     "learned": "2026-11-27"
+    },
     {
      "observed": "2026-11-18",
      "what": "Letter 18586/BTC-ĐTPT (17/11): 730,006.4 bn = 75.3% of 969,595.3 bn to 12/11; week +12,845.1 bn",
@@ -1392,10 +1416,10 @@
    "id": "fuel_price_period",
    "publisher": "MoIT–MoF (ceilings); Petrolimex (zone-1 and zone-2 list prices)",
    "frequency": "weekly",
-   "release_rule": "Adjustment every Thursday at 15:00 (12/11, 19/11 observed; five cuts since the start of November per VnExpress, so extra periods occur). The ministries publish ceilings (giá tối đa: E5 RON92 18,576 on 19/11); Petrolimex lists zone-1 prices rounded down to 10 dong (18,570). Living stores the Petrolimex list price, Economy and Geopolitics the ceiling. MOPS averages for the period come with the notice.",
+   "release_rule": "Adjustment every Thursday at 15:00 (12/11, 19/11 observed; five cuts since the start of November per VnExpress, so extra periods occur). The ministries publish ceilings (giá tối đa: E5 RON92 18,576 on 19/11); Petrolimex lists zone-1 prices rounded down to 10 dong (18,570). Living stores the Petrolimex list price, Economy and Geopolitics the ceiling. MOPS averages for the period come with the notice. 2026-11-27: sixth straight cut on 26/11 (ceilings E5 18,391, E10 19,056, diesel 24,965; Petrolimex list 18,390 / 19,050 / 24,960); fund set-aside raised to 1,400 VND/l petrol, so further cuts are partly absorbed by the fund.",
    "next_expected": [
-    "2026-11-26 15:00",
-    "2026-12-03 15:00"
+    "2026-12-03 15:00",
+    "2026-12-10 15:00"
    ],
    "feeds": [
     "liv.prices",
@@ -1403,6 +1427,12 @@
     "econ.cpi_forecasts (CPI_FC_DRIVERS)"
    ],
    "evidence": [
+    {
+     "observed": "2026-11-26",
+     "what": "15:00 adjustment: ceilings E5 18,391, E10 19,056, diesel 24,965, mazut 17,570/kg; Petrolimex E5 18,390, E10 19,050",
+     "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-26-11-2026.html",
+     "learned": "2026-11-27"
+    },
     {
      "observed": "2026-11-19",
      "what": "Ceilings E5 18,576, E10 RON95-III 19,100, diesel 26,347; Petrolimex 18,570 / 19,100 / 26,340",

@@ -1,5 +1,69 @@
 # Update plan
 
+As of 2026-11-27 (Research, weekly pre-approved run). Evidence: `consistency_report.md` (Z# this run). Dates: `release_calendar.json`. Jobs: `schedule.json` (proposals only; the main session asks the user). Older plans are kept below; their open decisions and P-# proposals stand unless closed here.
+
+## Priority watch (user standing task)
+| Rank | Series | Held | Latest published | Status | Next |
+|---|---|---|---|---|---|
+| 1 | FDI registered vs disbursed | 10M 54.85 / 24.08 bn (ratio 43.9%, derived) | same (NSO 03/11) | current. Context: Investment Law amendment passed 20/11 (effective 31/3/2027); USTR Section 301 proposal (25/11) is a risk for export FDI — watch adjustments and withdrawals in garments, footwear, furniture in the 03/12 release | **03/12/2026** (Economy) |
+| 2 | Remittances | HCMC 9M-2026 ~6.87 bn; national null | same | current; BoP Q3 not out | HCMC FY 15–25/01/2027 |
+| 3 | Tourism | 10M 19.54 m | same (NSO 03/11) | current; NA passed the special tourism-mechanism resolution 21/11 (Strategy holds it; Policy has not added it) | **03/12/2026** (Economy) |
+
+## Fixed this run (see CHANGES in the run report)
+Z2 Policy OMO 23/11 net 7,620.04 → 7,260.04 (note, stance, news title); Z3 Finance OMO gap note (24/11 was a holiday, not an unread session) and Policy repo-outstanding note; Z1 Geopolitics `oil_costs.fx_source` labelled against Finance's 26,020; Z8 Investing NA resolution-count note.
+
+## Waiting on a release
+1. **29/11 (Sunday)**: provincial GRDP Q4 + second full-year 2026 estimate (Society). Follow-up 30/11 proposed (`society-grdp-29nov-followup`) or the 03/12 run.
+2. **1–5/12**: SBV credit statement (replaces the one-source +13.26%); MoF 11M budget; MoF monthly public-investment report to 30/11 (2–4/12) and the weekly letter to ~26/11.
+3. **03/12**: NSO November report (CPI, FDI, tourism, trade); fuel period 15:00.
+4. **Early December**: promulgation orders and numbers for the 38 laws (`na-law-numbers-followup`, inside the 03/12 and 10/12 runs); OECD EO; SBV September tables (overdue since 20/11).
+5. **8–9/12**: FOMC (02:00 ICT 10/12). **Mid-December**: ADB ADO supplement; WDI December update; relief cliff on 31/12 (VAT 8%, fuel env tax, fuel duty, 50% fees).
+
+## Flags for the main session, Ed and the Narrator (not Research's files)
+1. **Re-embed** `policy`, `finance`, `geopolitics` (Research edited all three this run). `invest_macro` changed too (served by the API, no embed).
+2. **`data/narration.json`** (Narrator): overview scene 25 central rate 25,656 (18/11) → record 25,679 (25/11), 25,676 (26/11); overview scene 34 E5 ceiling 18,576 → 18,391 (Petrolimex 18,390), "fifth cut" → sixth, diesel → 24,965 ceiling; overview scene 38 Fed ≈90% (19/11) → 97.8% (25/11, before PCE). Check banks-film copies of the same numbers.
+3. **Page / Ed**: Economy asks for a 2027 column in `budget.years` (render change); Economy `column_status` still describes a card that calls the 2027 plan "đề xuất, chưa biểu quyết" though it passed 9/11. Proposal only.
+
+## Due by agent
+
+### Economy
+1. 03/12: NSO November report (CPI, FDI, tourism, trade, crops); MoF 11M; re-estimate `CPI_FC_SCEN`.
+2. Rewrite `ECONFLOW.projections.why_gap.forecasts[0].verified` ("no 2026 Article IV document found", 2026-10-13): the staff statement of 13/11 exists (Z11).
+3. Still open: 2027 revenue by source; BoP Q2 secondary income; labour export; VCCI PCI 2025.
+
+### Finance
+1. Replace the provisional 27/11 week (Friday fixing, VCB quote, VN-Index, ON for 26–27/11).
+2. SBV statement 1–5/12; September SBV tables (overdue); VBMA ~10/12.
+3. If a 24/11 OMO result or a holiday maturity explanation turns up, replace the "unexplained ≈6,272" note.
+
+### Policy
+1. Add 2027-01-01 = 5,700,000 to `regional_minimum_wage.series` (second week open, Z12).
+2. Law numbers for the tax amendment and the consolidated State Budget Law; 23/2026/QH16 effective 1/12; LDR 95% on 1/12.
+3. Tourism special-mechanism resolution (Z13): add if it carries tax or fee incentives; confirm the number.
+4. Relief extension check before 31/12 (run 15/12).
+
+### Investing
+1. MoF weekly and monthly points (to 26/11 and 30/11) with Policy in the same run; GAS dividend payment; Electricity Law number.
+
+### Society
+1. GRDP 29/11 for 34 provinces (watch provincial sum vs national; levels vs rates).
+
+### Strategy
+1. Law numbers and promulgation dates for the 12 newly adopted laws; Budget Law effective-date conflict (1/1 vs 1/3/2027); Investment Law vote count.
+
+### Geopolitics
+1. USTR notice / comment deadline; EU–Greer 30/11; OPEC+ 29/11; fuel 3/12; FOMC 9/12. 2. Use Finance's stored VCB quote for `oil_costs` FX next run, or label (rule added).
+
+### Living
+1. LPG 1/12; promotions end 1/12 (expect list-price jumps, not inflation); fuel 3/12; 2027 water tariffs; HCMC buses after 31/12.
+
+## Proposals (main session asks the user)
+- `society-grdp-29nov-followup` (one check 30/11) and `na-law-numbers-followup` (inside the weekly runs) added to `schedule.json`; `na-phase2-followup` closed. No routine created.
+
+---
+
+## Plan of 2026-11-20 (superseded 2026-11-27)
+
 As of 2026-11-20 (Research, weekly pre-approved run). Evidence: `consistency_report.md` (Y# this run). Dates: `release_calendar.json`. Jobs: `schedule.json` (proposals only; the main session asks the user). Older plans are kept below; their open decisions and P-# proposals stand unless closed here.
 
 ## Priority watch (user standing task)

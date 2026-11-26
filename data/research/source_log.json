@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-20",
+ "as_of": "2026-11-27",
  "built_by": "Research agent",
  "append_only": "Add new hosts and new observations with dates; never delete history — mark superseded entries.",
  "probe": {
@@ -262,11 +262,15 @@
    },
    "access_tips": "Blocked; search excerpts usually show \"Ngày hiệu lực\" and số hiệu.",
    "conflicts_seen": [],
-   "last_used": "2026-11-06",
+   "last_used": "2026-11-27",
    "observations": [
     {
      "date": "2026-10-11",
      "note": "NQ 306/NQ-CP (05/10/2025) six socio-economic regions for the 34 provinces confirmed via search excerpts (thuvienphapluat Q&A 138065840, luatvietnam article 104592); WebFetch getaddrinfo ENOTFOUND for thuvienphapluat.vn and luatvietnam.vn on 2026-10-11 — use search snippets."
+    },
+    {
+     "date": "2026-11-27",
+     "note": "List of 38 laws of the 2nd session (16th NA) read: numbered with vote dates 13–21/11; Postal Law moved to session 3; the 18-resolution list is a separate article. Law numbers appear only after promulgation."
     }
    ],
    "reachable_history": [
@@ -559,9 +563,13 @@
     {
      "date": "2026-11-13",
      "what": "Daily 'Điểm lại' recap gives the interbank overnight rate for the session of the recap day (9/11: 4.60%), not the previous session; Nguoi Quan Sat gives 4.4% (10/11) and 4.3% (11/11). Dates align; no conflict."
+    },
+    {
+     "date": "2026-11-27",
+     "note": "OMO 23/11 net 7,620.04 (TBNH) vs 7,260 (Người Quan Sát; arithmetic) — TBNH typo; Policy corrected 2026-11-27."
     }
    ],
-   "last_used": "2026-11-13",
+   "last_used": "2026-11-27",
    "reachable_history": [
     {
      "curl": false,
@@ -570,7 +578,13 @@
      "detail": "curl: CONNECT 403 from egress proxy"
     }
    ],
-   "access_tips_2026_11_06": "Daily central-rate articles on thoibaonganhang.vn are the fastest check."
+   "access_tips_2026_11_06": "Daily central-rate articles on thoibaonganhang.vn are the fastest check.",
+   "observations": [
+    {
+     "date": "2026-11-27",
+     "note": "OMO table of 23/11 printed net injection 7,620.04 bn while its own won (15,831.78) and matured (8,571.74) give 7,260.04, which also matches the change in outstanding; a digit transposition. Check the subtraction before storing any OMO net figure. Its 23/11 headline \"trước ngày nghỉ Văn hóa Việt Nam\" was the only evidence found that 24/11 was a day off. Weekly wrap (16–20/11) and daily \"Điểm lại thông tin kinh tế\" give the Friday central rate and ON rate — best for Finance market_6m and Policy."
+    }
+   ]
   },
   {
    "host": "thoibaotaichinhvietnam.vn / tapchikinhtetaichinh.vn",
@@ -588,7 +602,7 @@
    "conflicts_seen": [
     "Economy cited the budget infographic (206259) for disbursement; the figure is in 206473."
    ],
-   "last_used": "2026-11-06",
+   "last_used": "2026-11-27",
    "reachable_history": [
     {
      "curl": false,
@@ -597,7 +611,13 @@
      "detail": "curl: CONNECT 403 from egress proxy"
     }
    ],
-   "access_tips_2026_11_06": "Best press line for MoF: budget infographic and disbursement infographic are separate articles; cite the right one. Thời báo Tài chính is the MoF paper."
+   "access_tips_2026_11_06": "Best press line for MoF: budget infographic and disbursement infographic are separate articles; cite the right one. Thời báo Tài chính is the MoF paper.",
+   "observations": [
+    {
+     "date": "2026-11-27",
+     "note": "Search results for \"tỷ giá USD hôm nay (dd/mm)\" can return 2025 articles under a 2026 page header (27/11 page gave central 25,152, a 2025 level). Check the level, not the header date. The 19/11 public-investment article (letter 19128) is the best source for the MoF weekly point."
+    }
+   ]
   },
   {
    "host": "btgcp.gov.vn / danviet.vn",
@@ -751,11 +771,18 @@
    },
    "access_tips": "Land totals have vintages: 2023 statistics 33,133,831 ha (QĐ 3411/QĐ-BTNMT) vs 2024 inventory 33,214,437 ha. NQ 202 provincial areas sum to 331,351.7 km2 (matches the 2023 vintage).",
    "conflicts_seen": [
-    "2024 inventory total is ~793 km2 larger than the sum of NQ 202 provincial areas"
+    "2024 inventory total is ~793 km2 larger than the sum of NQ 202 provincial areas",
+    "2026-11-27: 5 normative resolutions vs 18 resolutions in total (LuatVietnam): two measures, not a conflict."
    ],
-   "last_used": "2026-10-11",
+   "last_used": "2026-11-27",
    "pages": [
     "https://nongnghiepmoitruong.vn/ca-nuoc-con-gan-955-nghin-ha-dat-chua-su-dung-d797116.html"
+   ],
+   "observations": [
+    {
+     "date": "2026-11-27",
+     "note": "NA closing report 21/11 quotes \"38 luật, 5 nghị quyết quy phạm pháp luật\" (normative only); year total 62 laws, 16 normative resolutions. Best for Strategy/Policy/Investing session counts."
+    }
    ]
   },
   {
@@ -820,7 +847,13 @@
    "conflicts_seen": [
     "VBMA 28/8/2026 central 25,611 vs TBTC 25,610"
    ],
-   "last_used": "2026-11-01"
+   "last_used": "2026-11-27",
+   "observations": [
+    {
+     "date": "2026-11-27",
+     "note": "Vietcombank page for 26/11/2026 read on 27/11 showed \"Đang cập nhật\" (no table). Intraday snapshots differ from press quotes (26,040 at 10:35 vs Hà Nội Mới 26,020): store the time with the quote."
+    }
+   ]
   },
   {
    "host": "vantagecore.substack.com",
@@ -1074,6 +1107,22 @@
     }
    ],
    "last_used": "2026-11-20"
+  },
+  {
+   "host": "vir.com.vn",
+   "publisher": "Vietnam Investment Review",
+   "what_it_holds": "English coverage of IMF/WB missions and FDI projects",
+   "best_for_agent": "Economy, Investing",
+   "reliability": "press",
+   "reachable_from_sandbox": {
+    "curl": null,
+    "webfetch": null,
+    "checked": "2026-11-27",
+    "detail": "used by Economy for the IMF Article IV statement (imf.org page 404)"
+   },
+   "access_tips": "Carried the IMF end-of-mission figures (9.2% / 8.9%) when the imf.org statement page returned 404; one outlet, pair with VietnamPlus.",
+   "conflicts_seen": [],
+   "last_used": "2026-11-27"
   }
  ],
  "probes": [
@@ -1094,6 +1143,12 @@
    "method": "WebFetch on two pages and three WebSearch queries (no curl probe)",
    "result": "WebFetch read nhandan.vn and vnexpress.net. WebSearch found no same-day NA vote result, no second outlet for credit +13.26%, and no large FDI registration this week. Agents report: MoIT fuel page still 404 (Economy used tapchicongthuong.vn); Petrolimex notice table unreadable (Living used baolamdong.vn); MoF original of letter 18586 not seen (Investing).",
    "agents_differ": "Economy did not find the Customs half-month trade release that Geopolitics read on tinnhanhchungkhoan.vn."
+  },
+  {
+   "date": "2026-11-27",
+   "method": "WebFetch on 5 pages and 3 WebSearch queries (no curl probe)",
+   "result": "Read: thoibaonganhang.vn (23/11 OMO), nongnghiepmoitruong.vn (NA close), luatvietnam.vn (law list); webgia.com 26/11 VCB page had no table; thoibaotaichinhvietnam.vn 27/11 page was a 2025 article. Search found no 26/11 VCB close and no confirmation of the 24/11 holiday beyond the TBNH headline. Agents report: imf.org Article IV page 404 (Economy); MoF letter 19128 original unseen (Investing, Policy); USTR notice / Federal Register not found (Geopolitics); Petrolimex table unreadable (Living); btgcp.gov.vn blocked (Society).",
+   "agents_differ": "VCB 26/11 sell 26,020 (Finance, Hà Nội Mới) vs 26,040 (Geopolitics, DN&TT); post-PCE FedWatch 98.1% (Finance, unread) vs ~94.4% at 16:01 UTC (Geopolitics)."
   }
  ]
 }

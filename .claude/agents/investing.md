@@ -41,6 +41,9 @@ rates). The macro block must **agree with those owners' files** — take values 
   tell Policy in your report so both tabs carry the same point and plan base.
 - Remittances and tourism, if cited in research notes, come from Economy's `ECONFLOW.remit` / `ECONFLOW.tour` with the
   definition named (SBV kiều hối vs BoP secondary income; arrivals vs receipts).
+- NA session counts (Research, 2026-11-27): "38 laws and 5 normative resolutions" (closing statement) and "18
+  resolutions" (all resolutions, LuatVietnam) are both right; quote the measure by name. Public-investment weekly
+  point to 19/11 (748,807.2 bn on 968,789.4 bn, 77.3%) matched Policy and Economy this week — keep doing it in one run.
 
 ## Rules
 1. **No investment advice.** No buy/sell/hold calls, price targets, "undervalued", "should", rankings by

@@ -294,3 +294,31 @@ The Securities Law amendment is not added to `policy.json`: the registry covers 
 
 ### Next run should
 Read the phase-2 vote results in all four tabs; check that Policy added the 2027 wage point; replace Finance's provisional 20/11 week; confirm +13.26% against the SBV statement; search old status words as well as old numbers; check the narration items in the plan were refreshed.
+
+
+## 2026-11-27 — weekly pre-approved run (cross-tab consistency after the eight tab agents)
+
+### Learned
+1. **Press OMO tables can carry digit transpositions.** Thời báo Ngân hàng printed a 7,620.04 bn net injection for 23/11 while its own won and matured figures give 7,260.04, which also matches its printed outstanding. The arithmetic check (net = won − matured; outstanding = previous + net) settles it without a second outlet. Finance had the right number; Policy copied the printed one.
+2. **Holidays break session chains.** 24/11/2026 had no central-rate fixing and was a day off (TBNH headline "trước ngày nghỉ Văn hóa Việt Nam"). Finance had explained a 6,272 bn gap as "an unread 24/11 session". Before calling a gap a missing session, check the Policy central-rate series for a missing business day. Evidence for the holiday is one headline: medium confidence.
+3. **Intraday FX quotes are not one number.** VCB sell 26/11: 26,020 (Hà Nội Mới) vs 26,040 (DN&TT; webgia 10:35). No closing figure was reachable. For derived tables (oil build-up) the gap is immaterial; the rule is to reuse Finance's stored quote or say which one is used.
+4. **"5 resolutions" and "18 resolutions" are different measures.** The NA closing statement counts normative resolutions (nghị quyết quy phạm pháp luật); legal databases count all resolutions. Not a conflict once the measure is named.
+5. **The MoF weekly series restates the prior week.** The 19/11 report moved 12/11 from 75.3% to 75.4% on a new base (fourth base change in four weeks). All three tabs carried the same point this week because Investing told Policy in its report, as the 13/11 rule asked: the rule works.
+6. **Search for dated FX articles returns other years.** thoibaotaichinhvietnam.vn "tỷ giá hôm nay 27/11" gave a 2025 article under a 2026 header (central 25,152). Check the level.
+7. **IMF Article IV 2026 cycle**: mission 3–13/11/2026, staff statement 13/11; imf.org page 404 from here, press (VIR, VietnamPlus) carried it. Calendar rule rewritten; Board date unknown.
+
+### Rules revised (evidence in release_calendar.json)
+`mof_public_investment` (fourth observation: 7 days; prior-week restatement), `na_sessions` (closed 21/11; counts by measure; law numbers pending), `fuel_price_period` (sixth cut; fund set-aside 1,400), `imf_article_iv` (2026 mission observed; confidence medium), `sbv_central_rate` (holiday 24/11), `sbv_credit_sector` and `sbv_money_tables` (September tables overdue), `nso_grdp` (29/11 note).
+
+### Files written
+- Data fixes under the weekly brief: `data/policy.json` (OMO 23/11 net in history note VI/EN, monetary stance VI/EN, news title VI/EN; repo-outstanding note), `data/finance.json` (OMO gap metric note; weekly conflict note), `data/geopolitics.json` (`oil_costs.fx_source` label), `data/invest_macro.json` (NA resolution-count note).
+- Research: `consistency_report.md` (Z1–Z15), `update_plan.md`, `release_calendar.json`, `schedule.json` (2 jobs added, 1 closed), `source_log.json` (5 hosts updated, 1 added, probe row), `priority_watch.json`, `inventory.json` (last_checked / last_changed).
+
+### Agent-definition edits
+- `finance.md`: OMO arithmetic check, holiday gaps, intraday VCB quotes.
+- `policy.md`: OMO arithmetic check; keep the same net figures as Finance; name the NA resolution measure.
+- `geopolitics.md`: `oil_costs` FX reuses Finance's stored VCB quote or labels its own; name the source of post-release FedWatch asides.
+- `investing.md`: NA count measures; weekly public-investment point matched this week.
+
+### Next run should
+Check the 29/11 GRDP release reached Society; replace Finance's provisional 27/11 week; read the SBV 1–5/12 credit statement and NSO 03/12 in Economy, Finance, Policy and Investing on the same date; check Policy's wage-series point and the tourism resolution; check the narration items in the plan were refreshed; recompute every OMO net figure stored this week.
