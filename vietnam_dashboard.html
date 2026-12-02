@@ -1753,6 +1753,15 @@ if (window.APP_LANG === 'en') window.I18N_START();
   .ds-val { font: 600 10px var(--font-ui); fill: #16181d; }
   .ds-card rect:hover, .ds-card circle:hover { opacity: .75; }
   .ds-note { margin: 2px 0 0; font: 13px/1.45 var(--font-ui); color: var(--text2); }
+  .ds-wide { grid-column: span 2; }
+  .ds-mt { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .ds-mt h4 { margin: 4px 0 4px; font: 600 12.5px var(--font-ui); color: var(--text); }
+  .ds-mt table { width: 100%; border-collapse: collapse; font: 12px/1.4 var(--font-ui); color: var(--text2); }
+  .ds-mt th { text-align: left; font-weight: 600; color: var(--text); border-bottom: 1px solid var(--border); padding: 4px 5px; }
+  .ds-mt td { border-bottom: 1px solid #eef0f4; padding: 4px 5px; vertical-align: top; }
+  .ds-mt td:first-child { white-space: nowrap; font-weight: 600; color: var(--text); }
+  .ds-mt .chg { color: #c0392b; font-weight: 600; }
+  @media (max-width: 900px) { .ds-wide { grid-column: 1 / -1; } .ds-mt { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { #dash-root { grid-template-columns: 1fr; } }
   .ds-upd { grid-column: 1 / -1; margin: 0; font: 12px var(--font-ui); color: var(--text2); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
   #ds-upd-btn { font: 600 12px var(--font-ui); color: #fff; background: #c0392b; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
@@ -5747,7 +5756,7 @@ function dsMonths(last, n) { const m = /T(\d+)\/(\d+)/.exec(last || ''); if (!m)
 function dsCards() {
   const C = [], O = (typeof ECON_OFFICIAL !== 'undefined' && ECON_OFFICIAL) || {}, yr0 = O.y0 || 2010;
   const yrs = n => Array.from({ length: n }, (_, i) => String(yr0 + i));
-  const add = (tab, tabName, title, fn) => { try { const r = fn(); if (r) C.push({ tab, tabName, title, svg: r[0], note: r[1], legend: r[2] || '' }); } catch (e) { console.warn('dashboard card', title, e); } };
+  const add = (tab, tabName, title, fn) => { try { const r = fn(); if (r) C.push({ tab, tabName, title, svg: r[0], note: r[1], legend: r[2] || '', wide: !!(r[3] && r[3].wide) }); } catch (e) { console.warn('dashboard card', title, e); } };
   const T = { social: stT('Xã hội', 'Society'), econ: stT('Kinh tế', 'Economy'), banks: stT('Hệ thống tài chính', 'Financial system'), invest: stT('Thị trường chứng khoán', 'Stock market') };
 
   // ── Politics (strategy_directives.json via /api/strategy, Strategy agent)
@@ -5869,6 +5878,36 @@ function dsCards() {
     return [fcGantt(rows, { w: DS_W, lw: 150, rh: 16, label: 'fiscal calendar' }),
       stT('Quốc hội quyết dự toán và tổng vay trước 10/11, Thủ tướng giao dự toán trước 20/11, HĐND quyết ngân sách địa phương trước 10/12, kế hoạch vay trả nợ được duyệt trước 31/12 (luật sửa đổi 2025).', 'The NA votes the budget and total borrowing by 10 November, the PM assigns it by 20 November, local councils decide budgets by 10 December, and the annual borrowing plan is approved by 31 December (2025 amended laws).'),
       stLegend(['budget', 'debt', 'invest'].map(t => ({ n: stT(FC_TRACK[t][1], FC_TRACK[t][2]), c: FC_TRACK[t][0] })))];
+  });
+  // Budget and borrowing deadlines under the 2025 laws, with what changed (checked by the Policy agent against Law 89/2025/QH15, Decree 73/2026,
+  // Law 141/2025/QH15 and Decree 84/2026; POLICY.fiscal_calendar holds the sources). c = 1 marks a deadline that changed.
+  add('banks', T.banks, stT('Mốc ngân sách và vay nợ của Chính phủ theo luật sửa đổi 2025', 'Budget and government borrowing deadlines under the 2025 amended laws'), () => {
+    const B = [
+      ['Trước 15/5', 'Before 15 May', 'Thủ tướng ra chỉ thị lập kế hoạch và dự toán năm sau; Bộ Tài chính hướng dẫn trong 10 ngày', 'PM issues the directive on next year\'s plan and budget; MoF guidance within 10 days', 'Mốc 15/5 giữ nguyên; hướng dẫn trước đây hạn 1/6', '15 May unchanged; guidance used to be due 1 June', 1],
+      ['Trước 10/7', 'Before 10 July', 'Bộ, ngành, tỉnh gửi dự toán cho Bộ Tài chính (Nghị định 73/2026)', 'Ministries and provinces send estimates to MoF (Decree 73/2026)', 'Trước là 20/7', 'Was 20 July', 1],
+      ['Trước 20/9', 'Before 20 Sep', 'Chính phủ trình Ủy ban Thường vụ Quốc hội', 'Government submits to the NA Standing Committee', 'Không đổi', 'Unchanged', 0],
+      ['20 ngày trước kỳ họp', '20 days before the session', 'Gửi báo cáo dự toán đến đại biểu Quốc hội', 'Budget reports sent to NA deputies', 'Không đổi', 'Unchanged', 0],
+      ['Trước 10/11', 'Before 10 Nov', 'Quốc hội quyết dự toán và phân bổ ngân sách trung ương', 'NA votes the budget and the central allocation', 'Trước là 15/11', 'Was 15 November', 1],
+      ['Trước 20/11', 'Before 20 Nov', 'Thủ tướng giao dự toán cho bộ, ngành, tỉnh', 'PM assigns the budget to ministries and provinces', 'Không đổi (dự thảo luật hợp nhất: 30/11 từ 2027)', 'Unchanged (integrated-law draft: 30 Nov from 2027)', 0],
+      ['Trước 10/12', 'Before 10 Dec', 'HĐND tỉnh quyết ngân sách địa phương; HĐND xã trong 10 ngày sau', 'Provincial councils decide local budgets; commune councils within 10 days', 'Không còn cấp huyện', 'No district tier any more', 1],
+      ['Trước 31/12', 'Before 31 Dec', 'Giao xong dự toán cho mọi đơn vị sử dụng ngân sách', 'All spending units have their budgets', 'Không đổi', 'Unchanged', 0],
+      ['Trong 12 tháng', 'Within 12 months', 'Quốc hội phê chuẩn quyết toán năm trước, tại kỳ họp cuối năm', 'NA approves last year\'s final accounts, at the year-end session', 'Trước là 18 tháng, kỳ họp giữa năm', 'Was 18 months, at the mid-year session', 1],
+    ];
+    const D = [
+      ['Trước 10/11', 'Before 10 Nov', 'Quốc hội quyết bội chi và tổng mức vay, trả nợ năm sau, cùng nghị quyết dự toán', 'NA sets next year\'s deficit and total borrowing and repayment, in the budget resolution', 'Trước là 15/11', 'Was 15 November', 1],
+      ['Trước 30/11', 'Before 30 Nov', 'Bộ Tài chính trình Thủ tướng kế hoạch vay, trả nợ công năm sau', 'MoF submits next year\'s borrowing and repayment plan to the PM', 'Mốc mới', 'New deadline', 1],
+      ['Trước 31/12', 'Before 31 Dec', 'Thủ tướng duyệt kế hoạch, gồm cả hạn mức cho vay lại và bảo lãnh Chính phủ', 'PM approves the plan, including on-lending and guarantee limits', 'Trước thường duyệt tháng 2–4 của chính năm đó (2026: QĐ 352, ngày 27/2)', 'Used to be approved in Feb–Apr of the year itself (2026: Decision 352, 27 Feb)', 1],
+      ['15 ngày làm việc sau', '15 working days later', 'Bộ Tài chính công bố kế hoạch (tiếng Việt và tiếng Anh)', 'MoF publishes the plan (Vietnamese and English)', 'Mốc mới', 'New deadline', 1],
+      ['Trước 31/12', 'Before 31 Dec', 'Kho bạc gửi lịch đấu thầu trái phiếu cả năm cho HNX; kế hoạch theo quý; đấu thầu hằng tuần (trái phiếu thứ Tư)', 'State Treasury sends the year\'s auction calendar to HNX; quarterly plans; weekly auctions (bonds on Wednesdays)', 'Không đổi', 'Unchanged', 0],
+      ['Đầu nhiệm kỳ', 'Start of each term', 'Quốc hội quyết kế hoạch vay, trả nợ công 5 năm và trần nợ (2026–2030: NQ 26/2026/QH16, 24/4/2026)', 'NA sets the 5-year borrowing plan and debt ceilings (2026–2030: Res. 26/2026/QH16, 24 Apr 2026)', 'Không đổi', 'Unchanged', 0],
+      ['Đã bỏ', 'Abolished', 'Chương trình quản lý nợ công 3 năm và kế hoạch tài chính – ngân sách 3 năm', '3-year public debt programme and 3-year fiscal plan', 'Bỏ theo Luật 141/2025/QH15 và Luật 89/2025/QH15', 'Repealed by Laws 141/2025/QH15 and 89/2025/QH15', 1],
+    ];
+    const tb = R => `<table><thead><tr><th>${stT('Mốc', 'Deadline')}</th><th>${stT('Việc diễn ra', 'What happens')}</th><th>${stT('So với luật cũ', 'vs the old law')}</th></tr></thead><tbody>${R.map(r => `<tr><td>${stT(r[0], r[1])}</td><td>${dsEsc(stT(r[2], r[3]))}</td><td${r[6] ? ' class="chg"' : ''}>${dsEsc(stT(r[4], r[5]))}</td></tr>`).join('')}</tbody></table>`;
+    const html = `<div class="ds-mt"><div><h4>${stT('Ngân sách · Luật 89/2025/QH15 (Điều 46, 72), Nghị định 73/2026', 'Budget · Law 89/2025/QH15 (Art. 46, 72), Decree 73/2026')}</h4>${tb(B)}</div><div><h4>${stT('Vay nợ · Luật 141/2025/QH15, Nghị định 84/2026 (từ 25/3/2026)', 'Borrowing · Law 141/2025/QH15, Decree 84/2026 (from 25 Mar 2026)')}</h4>${tb(D)}</div></div>`;
+    return [html,
+      stT('Hai thay đổi lớn: Quốc hội quyết dự toán và tổng mức vay sớm hơn 5 ngày (trước 10/11), và kế hoạch vay trả nợ hằng năm phải duyệt trước khi năm bắt đầu (trước 31/12) thay vì tháng 2–4. Nếu Quốc hội chưa thông qua dự toán, Chính phủ lập lại phần đó và trình theo thời gian Quốc hội quyết (Điều 50). Luật Ngân sách hợp nhất thông qua 21/11/2026 có thể đổi một số mốc từ năm ngân sách 2027.',
+        'Two big changes: the NA now votes the budget and total borrowing 5 days earlier (by 10 Nov), and the annual borrowing plan must be approved before the year starts (by 31 Dec) instead of in Feb–Apr. If the NA does not pass the budget, the Government redrafts that part and resubmits when the NA decides (Art. 50). The integrated Budget Law passed on 21 Nov 2026 may move some dates from budget year 2027.'),
+      '', { wide: true }];
   });
   add('econ', T.econ, stT('Bội chi ngân sách (% GDP)', 'Budget deficit (% of GDP)'), () => {
     const B = ECONFLOW.budget, v = B.deficit_pct_gdp, L = B.years.map((y, i) => y + (stDefBasis(i) === 'plan' ? stT(' (DT)', ' (plan)') : stDefBasis(i) === 'estimate' ? stT(' (ƯT)', ' (est.)') : '')), n = v.length - 1;
@@ -6252,7 +6291,7 @@ function renderLivingStory() {
 function renderDash() {
   const root = document.getElementById('dash-root'); if (!root) return;
   const cards = dsCards(), up = DS_LIVE.snap && DS_LIVE.snap.updated_at;
-  root.innerHTML = `<div class="ds-upd"><button type="button" id="ds-upd-btn" title="${stT('Lấy ngay giá thị trường mới nhất (VN-Index, tỷ giá, Vietcombank, giá cổ phiếu ngân hàng) và vẽ lại Dashboard', 'Fetch the latest market data now (VN-Index, exchange rates, Vietcombank, bank share prices) and redraw the Dashboard')}">↻ ${stT('Cập nhật ngay', 'Update now')}</button><span>${stT('Số liệu thị trường tự cập nhật lúc 06:00 hằng ngày', 'Market data updates automatically at 06:00 every day')}${up ? stT(' · lần gần nhất ', ' · last ') + fedDt(up, 1) : ''}.</span><span id="ds-upd-msg" aria-live="polite"></span></div>` + cards.map(c => `<figure class="ds-card"><figcaption class="ds-hd"><button type="button" class="ds-tab" data-go="${c.tab}">${dsEsc(c.tabName)} →</button><span class="ds-title">${dsEsc(c.title)}</span></figcaption>${c.legend}<div class="ds-chart">${c.svg}</div><p class="ds-note">${c.note}</p></figure>`).join('');
+  root.innerHTML = `<div class="ds-upd"><button type="button" id="ds-upd-btn" title="${stT('Lấy ngay giá thị trường mới nhất (VN-Index, tỷ giá, Vietcombank, giá cổ phiếu ngân hàng) và vẽ lại Dashboard', 'Fetch the latest market data now (VN-Index, exchange rates, Vietcombank, bank share prices) and redraw the Dashboard')}">↻ ${stT('Cập nhật ngay', 'Update now')}</button><span>${stT('Số liệu thị trường tự cập nhật lúc 06:00 hằng ngày', 'Market data updates automatically at 06:00 every day')}${up ? stT(' · lần gần nhất ', ' · last ') + fedDt(up, 1) : ''}.</span><span id="ds-upd-msg" aria-live="polite"></span></div>` + cards.map(c => `<figure class="ds-card${c.wide ? ' ds-wide' : ''}"><figcaption class="ds-hd"><button type="button" class="ds-tab" data-go="${c.tab}">${dsEsc(c.tabName)} →</button><span class="ds-title">${dsEsc(c.title)}</span></figcaption>${c.legend}<div class="ds-chart">${c.svg}</div><p class="ds-note">${c.note}</p></figure>`).join('');
   root.querySelectorAll('.ds-tab').forEach(b => b.addEventListener('click', () => { switchBottomTab(b.dataset.go); const s = document.getElementById('panel-' + b.dataset.go); if (s) s.scrollTop = 0; }));
   const ub = document.getElementById('ds-upd-btn'); if (ub) ub.addEventListener('click', dsUpdateNow);
   dsLiveLoad(() => { if (activeBottomTab === 'dash') renderDash(); });
