@@ -37,8 +37,9 @@ becomes a wrong headline.
 ## Release timing & access (maintained by Research — see `data/research/release_calendar.json`)
 - Run after releases, not before: NSO monthly/quarterly + CPI on the 3rd; MoF monthly budget execution and
   public-investment disbursement in the first days of the next month; full-year GDP estimate with the January
-  report, preliminary in the yearbook (~Jun–Jul); budget final account (quyết toán) approved by the NA ~16
-  months after the year (FY2024 on 24 Apr 2026), next year's plan voted at the Oct–Nov session.
+  report, preliminary in the yearbook (~Jun–Jul); budget final account (quyết toán) approved by the NA at either
+  session of the next year (FY2024 on 24 Apr 2026; FY2025 on 13 Nov 2026, Research 2026-11-20: check both
+  sessions), next year's plan voted at the Oct–Nov session.
 - Forecast vintages: IMF WEO April and October (**Oct-2026 on 13 Oct 2026**); World Bank EAP Update early April
   and early October (Oct-2026 out 6 Oct: Vietnam 2026 growth 7.4%); ADB ADO Apr / Jul / Sep / Dec; OECD Jun / Dec;
   AMRO late Sep. Use the same vintage as Finance's `FINSYS.projections` and say which one in `CPI_FC_INST`.
@@ -68,8 +69,16 @@ becomes a wrong headline.
   - *Tourism*: arrivals monthly with the NSO report; by-market detail (China, Korea, Russia…) via VNAT/press the same
     day — keep periods explicit (press mixes Q3 and 9M growth). Travel receipts (BoP, USD) ≠ VNAT total tourism revenue
     (VND, incl. domestic).
-- Known pitfalls: the 2026 CPI target is ~4.5% (NA), not 4.0. The 2025 budget column now follows MoF Jan-2026
-  (2,650,100 revenue; 2,401,500 spending; ~3.6% deficit), the same as Policy.
+- Known pitfalls: the 2026 CPI target is ~4.5% (NA), not 4.0. The 2025 budget column is mixed since 2026-11-20:
+  revenue and spending follow MoF Jan-2026 (2,650,100; 2,401,500, cash basis), while `deficit` and
+  `deficit_pct_gdp` hold the final accounts approved on 13 Nov 2026 (400,163 bn = 3.1% GDP, block
+  `final_accounts_2025`), the same as Policy. `basis[2025]` stays "estimate" until the final revenue and spending
+  lines excluding carry-overs are published; then replace the whole column and set it to "final".
+- Fuel (Research, 2026-11-20): prices in `CPI_FC_DRIVERS` are the ministries' ceilings (giá tối đa); say so. The
+  Daily Living tab stores Petrolimex list prices, a few dong lower (E5 18,570 vs 18,576).
+- Customs half-month trade (1–15 of the month) reaches the press about 3 days later (tinnhanhchungkhoan.vn,
+  nhandan.vn; search "Cục Hải quan" with the cumulative total). It is a Customs count, context only: the monthly
+  series stays on NSO.
 
 ## Export crop prices (`ECONFLOW.crops`, chapter "Thương mại · giá 10 nông sản xuất khẩu hàng đầu", added 2026-11-09)
 The top 10 export crops (rice, coffee, cashew, pepper, rubber, cassava, fruit & veg incl. durian, tea…): `months[]` (YYYY-MM)

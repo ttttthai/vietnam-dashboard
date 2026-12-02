@@ -2,13 +2,15 @@
  "_meta": {
   "owner": "Finance agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "as_of": "2026-11-13",
+  "as_of": "2026-11-27",
   "fed_oct_2026": "FINSYS.why.series.fed_funds_upper 2026-10 = 4.0 is the range in force at month-end Oct-2026: the FOMC held on 28 Oct 2026 and there was no further meeting or intermeeting action before 31 Oct, so the value is final. Applied 2026-11-01 (user approval). Next FOMC: 8-9 Dec 2026. usdvnd_monthly still ends 2026-09 (fed_funds_upper has its own months array).",
   "weekly_2026_11_06": "Weekly all-agents run (pre-approved). WebFetch reached sbv.gov.vn list pages and the public article API this run, so SBV values marked page-read were read from SBV, not from excerpts. SBV detail pages (CAR, ROA/ROE) returned 403. See FINSYS.sources.weekly_2026_11_06.",
-  "weekly_2026_11_13": "Weekly all-agents run (pre-approved), run 2026-11-13 00:00 ICT (Thursday-night slot, so week-of-13/11 market values are Thursday 12/11 or earlier). SBV Sep-2026 M2/deposit and credit-by-sector tables not yet in the article API (checked); prudential page still at 30/09; CAR detail pages rejected. See FINSYS.sources.weekly_2026_11_13."
+  "weekly_2026_11_13": "Weekly all-agents run (pre-approved), run 2026-11-13 00:00 ICT (Thursday-night slot, so week-of-13/11 market values are Thursday 12/11 or earlier). SBV Sep-2026 M2/deposit and credit-by-sector tables not yet in the article API (checked); prudential page still at 30/09; CAR detail pages rejected. See FINSYS.sources.weekly_2026_11_13.",
+  "weekly_2026_11_20": "Weekly all-agents run (pre-approved), run 2026-11-20 00:00 ICT (Thursday-night slot: week-of-20/11 market values are Thursday 19/11 or earlier and PROVISIONAL). SBV Sep-2026 M2/deposit and credit-by-sector tables still not in the article API (latest August). New from SBV pages read directly: ROA/ROE Q2 and Q3-2026, CAR 30/06-30/09/2026. The Vietcap chart feed (POST) was not pulled this run (request blocked by the session's permission layer), so the two newest VN-Index points are press-reported closes. See FINSYS.sources.weekly_2026_11_20.",
+  "weekly_2026_11_27": "Weekly all-agents run (pre-approved), run 2026-11-27 ICT. Week of 20/11 market points replaced with Friday 20/11 values; week of 27/11 added PROVISIONAL (Thursday 26/11 closes/fixings; ON from the 25/11 session). Credit +13.26% to 13/11 re-checked: repeated by Thuong Truong 26/11 without attribution, no SBV release found. SBV Sep-2026 M2/deposit and credit-by-sector tables still not in the article API (latest August, checked 2026-11-27). Fed odds updated to the CME reading of 25/11. See FINSYS.sources.weekly_2026_11_27."
  },
  "FINSYS": {
-  "asof": "2026-11-13",
+  "asof": "2026-11-27",
   "annual": {
    "years": [
     2015,
@@ -454,7 +456,7 @@
     20262110.0,
     20489434.0,
     20750000,
-    20800000
+    20810000
    ],
    "credit_ytd": [
     null,
@@ -508,7 +510,7 @@
     17.7,
     17.38,
     16.69,
-    null
+    16.25
    ],
    "cash_to_m2_pct": [
     null,
@@ -616,7 +618,7 @@
     "computed_from_sbv_table_levels",
     "computed_from_sbv_table_levels",
     "statement",
-    null
+    "press_unattributed"
    ],
    "deposits_ytd_statement": [
     null,
@@ -643,7 +645,7 @@
     null,
     8.77,
     9.78,
-    null
+    11.8
    ],
    "deposits_ytd_statement_cutoff": [
     null,
@@ -670,7 +672,7 @@
     null,
     "2026-08-22",
     "2026-09-28",
-    null
+    "2026-10-21"
    ],
    "deposits_ytd_statement_basis": [
     null,
@@ -697,7 +699,7 @@
     null,
     "vnd_mobilisation_statement",
     "mobilisation_nso_report",
-    null
+    "mobilisation_sbv_report"
    ],
    "cash_in_circulation_derived_bn": [
     null,
@@ -1280,6 +1282,30 @@
      "v": 12.27,
      "u": "https://sbv.gov.vn/vi/w/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31/03/2026-2-1",
      "n": "banks applying Circular 41/2016 (Basel II); SBV publishes no system total since 2020"
+    },
+    {
+     "d": "2026-06",
+     "v": 11.98,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-06-2026-",
+     "n": "Banks applying Circular 41/2016 (Basel II), SBV table to 30/06/2026: own funds 2,179,486.6 bn (-5.41% vs end-2025), SOCBs 10.00, JSCBs 11.31. The group is shrinking as banks move to Circular 14/2025 (stored separately in car_tt14_2025_banks_pct), so the series is not a fixed sample. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-07",
+     "v": 12.03,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-07-2026-",
+     "n": "Banks applying Circular 41/2016 (Basel II), SBV table to 31/07/2026: own funds 2,219,326.8 bn (-3.68% vs end-2025), SOCBs 10.24, JSCBs 11.21. The group is shrinking as banks move to Circular 14/2025 (stored separately in car_tt14_2025_banks_pct), so the series is not a fixed sample. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-08",
+     "v": 12.05,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-08-2026-",
+     "n": "Banks applying Circular 41/2016 (Basel II), SBV table to 31/08/2026: own funds 2,256,000.3 bn (-2.09% vs end-2025), SOCBs 10.41, JSCBs 11.11. The group is shrinking as banks move to Circular 14/2025 (stored separately in car_tt14_2025_banks_pct), so the series is not a fixed sample. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-09",
+     "v": 12.14,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-09-2026-",
+     "n": "Banks applying Circular 41/2016 (Basel II), SBV table to 30/09/2026: own funds 2,293,336.4 bn (-0.47% vs end-2025), SOCBs 10.45, JSCBs 11.25. The group is shrinking as banks move to Circular 14/2025 (stored separately in car_tt14_2025_banks_pct), so the series is not a fixed sample. Page read 2026-11-20."
     }
    ],
    "roa_sbv_pct": [
@@ -1360,6 +1386,18 @@
      "v": 1.24,
      "u": "https://sbv.gov.vn/vi/w/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-n%C4%83m-2025-",
      "n": "SBV table \"ROA, ROE (Năm 2025)\""
+    },
+    {
+     "d": "2026-Q2",
+     "v": 0.68,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-ii-2026-",
+     "n": "SBV table \"ROA, ROE (Quý II/2026)\", whole system, cumulative 6M-2026 from Q2/2026 financial statements; excludes microfinance and institutions with negative equity. SOCBs 0.59, JSCBs 0.71. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-Q3",
+     "v": 1.02,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-iii-2026-",
+     "n": "SBV table \"ROA, ROE (Quý III/2026)\", whole system, cumulative 9M-2026 from Q3/2026 financial statements (9M-2024: 1.05); excludes microfinance and institutions with negative equity. SOCBs 0.92, JSCBs 1.04, foreign/JV 1.14, finance companies 1.58, VBSP 1.69. Not annualised: do not compare with the full-year 2025 value (1.24). Page read 2026-11-20."
     }
    ],
    "roe_sbv_pct": [
@@ -1440,6 +1478,18 @@
      "v": 14.32,
      "u": "https://sbv.gov.vn/vi/w/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-n%C4%83m-2025-",
      "n": "SBV table \"ROA, ROE (Năm 2025)\""
+    },
+    {
+     "d": "2026-Q2",
+     "v": 7.76,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-ii-2026-",
+     "n": "SBV table \"ROA, ROE (Quý II/2026)\", whole system, cumulative 6M-2026 (6M-2024: 7.67). SOCBs 9.24, JSCBs 8.05. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-Q3",
+     "v": 11.44,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-iii-2026-",
+     "n": "SBV table \"ROA, ROE (Quý III/2026)\", whole system, cumulative 9M-2026 (9M-2024: 11.08). SOCBs 13.77, JSCBs 11.82, foreign/JV 6.51, finance companies 10.08, VBSP 10.39. Not annualised: do not compare with the full-year 2025 value (14.32). Page read 2026-11-20."
     }
    ],
    "roa_imf_fsi_pct": [
@@ -2001,6 +2051,48 @@
      "u": "https://vantagecore.substack.com/p/cap-nhat-ket-qua-kinh-doanh-nganh",
      "n": "26 listed banks; SOCBs 124.7, private banks 56.7; the earlier peak is given as both 82.6 and 83.8 in the same article. Provisions +~40% YoY to 48.2tn, 32.8% of pre-provision profit. Different definition from the IMF FSI provisions/NPL series."
     }
+   ],
+   "car_tt14_2025_banks_pct": [
+    {
+     "d": "2026-06",
+     "v": 11.1,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-06-2026-",
+     "n": "Banks applying Circular 14/2025/TT-NHNN (new capital rules), SBV table to 30/06/2026: own funds 482,152.8 bn, SOCBs 11.04, JSCBs 11.17. Different rulebook from the Circular 41 group; do not merge. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-07",
+     "v": 11.13,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-07-2026-",
+     "n": "Banks applying Circular 14/2025/TT-NHNN (new capital rules), SBV table to 31/07/2026: own funds 489,149.4 bn, SOCBs 11.12, JSCBs 11.15. Different rulebook from the Circular 41 group; do not merge. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-08",
+     "v": 11.03,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-08-2026-",
+     "n": "Banks applying Circular 14/2025/TT-NHNN (new capital rules), SBV table to 31/08/2026: own funds 495,268.4 bn, SOCBs 11.09, JSCBs 10.97. Different rulebook from the Circular 41 group; do not merge. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-09",
+     "v": 11.18,
+     "u": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-09-2026-",
+     "n": "Banks applying Circular 14/2025/TT-NHNN (new capital rules), SBV table to 30/09/2026: own funds 504,071.7 bn, SOCBs 11.21, JSCBs 11.15. Different rulebook from the Circular 41 group; do not merge. Page read 2026-11-20."
+    }
+   ],
+   "npl_listed_28_banks_vnd_bn": [
+    {
+     "d": "2026-Q3",
+     "v": 340815,
+     "u": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1711-190843-190843.html",
+     "n": "On-balance NPL (groups 3-5) of 28 listed banks at 30/9/2026, press compilation from Q3 statements quoted by Thoi bao Ngan hang 17/11/2026: 'hơn 340.815 tỷ đồng', +26.9% (+72,235 bn) since end-2025 against customer loans +12.5%. Groups 2-5 together 593,864 bn = 3.69% of customer loans (3.4% at end-Q2). CONFLICT, not averaged: VietTimes gives 340,744 bn (+72,621), search excerpt only. Listed banks only; not the SBV system figure."
+    }
+   ],
+   "credit_to_mobilisation_sbv_pct": [
+    {
+     "d": "2026-09",
+     "v": 106.2,
+     "u": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "n": "'Tỷ lệ dư nợ tín dụng so với huy động' in an SBV report quoted by Bao Dau thau 9/11/2026: 106.2% in Sep-2026 against 105.3% a year earlier. The article gives no definition; it is NOT the Circular 22 LDR (77-78%) and not the listed-bank loans/customer-deposits ratio (~112%). Page read 2026-11-20."
+    }
    ]
   },
   "sectors": {
@@ -2458,10 +2550,10 @@
     },
     {
      "d": "2026-08",
-     "v": 5210000,
+     "v": 5205081,
      "unit": "VND billion",
      "u": "https://thoibaotaichinhvietnam.vn/dong-von-bat-dong-san-tang-vi-sao-du-an-va-nguoi-mua-nha-van-kho-tiep-can-205765.html",
-     "n": "SBV Deputy Governor Nguyen Ngoc Canh at the first meeting of the Central Steering Committee on housing policy and the real-estate market: 'dư nợ tín dụng bất động sản đạt 5,21 triệu tỷ đồng, tăng 9,49% so với cuối năm 2025' to 31/8/2026, 25.39% of total credit (TBTC 23/10/2026, page read 2026-11-13; same figures in Bao Dau thau 13/10: https://baodauthau.vn/ton-kho-bat-dong-san-tang-quy-iii2026-ghi-nhan-khoang-92004-giao-dich-thanh-cong-post209850.html). Total real-estate credit (business + home purchase/own-use); not comparable with the MoC business-only series. Rounded ('5,21 triệu tỷ')."
+     "n": "SBV Deputy Governor Nguyen Ngoc Canh at the first meeting of the Central Steering Committee on housing policy and the real-estate market: 'dư nợ tín dụng bất động sản đạt 5,21 triệu tỷ đồng, tăng 9,49% so với cuối năm 2025' to 31/8/2026, 25.39% of total credit (TBTC 23/10/2026, page read 2026-11-13; same figures in Bao Dau thau 13/10: https://baodauthau.vn/ton-kho-bat-dong-san-tang-quy-iii2026-ghi-nhan-khoang-92004-giao-dich-thanh-cong-post209850.html). Total real-estate credit (business + home purchase/own-use); not comparable with the MoC business-only series. Rounded ('5,21 triệu tỷ'). Updated 2026-11-20: exact level 5,205,081 bn from the SBV report quoted by Bao Dau thau 9/11/2026 (https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html, page read), same +9.49%; rounds to the '5,21 triệu tỷ' stated earlier. Same report: real-estate BUSINESS credit +19.59% vs end-2025 (level not given on the page read; '2.59 quadrillion, 49.85% of real-estate credit' appeared only in a search summary and is not stored). The Governor separately gave real-estate credit +9.84% against total credit +12.27% (Ha Noi Moi 2/11/2026, cut-off not stated)."
     }
    ],
    "Real estate credit share of total credit": [
@@ -2531,6 +2623,20 @@
      "v": 18677900,
      "unit": "VND billion",
      "u": "https://nhipsongkinhdoanh.vn/ngan-hang-nha-nuoc--chenh-lech-tin-dung---huy-dong-khoang-2-trieu-ty-dong--thanh-khoan-tiep-tuc-chiu-ap-luc-31824.htm"
+    },
+    {
+     "d": "2026-10-21",
+     "v": 19750000,
+     "unit": "VND billion",
+     "u": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "n": "SBV report via Bao Dau thau 9/11/2026: 'tổng huy động vốn từ tổ chức kinh tế và dân cư đạt 19,75 triệu tỷ đồng, tăng 11,80%' vs end-2025, +16.46% y/y; resident deposits +15.51%, economic organisations +5.83%, valuable papers issued +42.9%. Rounded. Credit minus mobilisation on the same date is about 1.02 quadrillion (derived, not stated)."
+    },
+    {
+     "d": "2026-10-26",
+     "v": 19730000,
+     "unit": "VND billion",
+     "u": "https://diendandoanhnghiep.vn/huy-dong-von-tich-cuc-lai-suat-se-giam-them-10187569.html",
+     "n": "'gần 19,73 triệu tỷ đồng' (upper bound), +11.7% vs end-2025, +16.01% y/y, against credit 'hơn 20,81 triệu tỷ' (+11.94%, +16.25% y/y); national figures given in Dien dan Doanh nghiep 17/11/2026 without attribution (the credit figure equals the SBV's). Page read 2026-11-20."
     }
    ],
    "Stock-market lending by securities companies (margin + advances)": [
@@ -2598,6 +2704,13 @@
      "v": 626700,
      "unit": "VND billion",
      "u": "https://vnexpress.net/chinh-phu-muon-tang-tien-gui-cua-kho-bac-tai-ngan-hang-5091002.html"
+    },
+    {
+     "d": "2026-10-21",
+     "v": 659405,
+     "unit": "VND billion",
+     "u": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "n": "SBV report via Bao Dau thau 9/11/2026: 'tiền gửi của Kho bạc Nhà nước đạt 659.405 tỷ đồng, tăng 33,99% so với cuối năm 2025'. Page read 2026-11-20."
     }
    ],
    "State Treasury (KBNN) deposits at big-4 banks": [
@@ -2754,7 +2867,8 @@
      "d": "2026-08",
      "v": 4100000,
      "unit": "VND billion",
-     "u": "https://thoibaonganhang.vn/du-no-tin-dung-doanh-nghiep-nho-va-vua-vuot-41-trieu-ty-dong-tang-1237-so-voi-cuoi-nam-2025-187712.html"
+     "u": "https://thoibaonganhang.vn/du-no-tin-dung-doanh-nghiep-nho-va-vua-vuot-41-trieu-ty-dong-tang-1237-so-voi-cuoi-nam-2025-187712.html",
+     "n": "CONFLICT, not averaged (2026-11-20): this entry is the press headline 'vượt 4,1 triệu tỷ đồng, tăng 12,37%' for end-Aug-2026; the SBV report quoted by Bao Dau thau 9/11/2026 gives 4,056,419 bn, +10.9% vs end-2025 for the same date (https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html, page read). Definitions may differ; value left unchanged."
     }
    ],
    "Green credit outstanding": [
@@ -2869,6 +2983,20 @@
      "unit": "% YTD",
      "u": "https://vnexpress.net/pho-thong-doc-lai-suat-cho-vay-moi-giam-0-2-0-5-5140740.html",
      "note": "'hơn 20,8 triệu tỷ đồng' (lower bound); in VnExpress's report of the Government press conference 4/11/2026 (article text, not a direct quote); one direct source. The Governor told the NA ~12.27% on 31/10 with no cut-off (Policy tab), not stored as a point. Neither is an end-October figure"
+    },
+    {
+     "d": "2026-10-21",
+     "v": 11.7,
+     "unit": "% YTD",
+     "u": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "note": "SBV report quoted by Bao Dau thau 9/11/2026: 20.77 quadrillion, +11.7% vs end-2025 (+14.26% at the same point of 2025), +16.4% y/y; medium/long-term loans +15.26%, short-term +8.47%. Same report: mobilisation 19.75 quadrillion, +11.80%. Page read 2026-11-20."
+    },
+    {
+     "d": "2026-11-13",
+     "v": 13.26,
+     "unit": "% YTD",
+     "u": "https://nguoiquansat.vn/tin-dung-toan-he-thong-dat-21-trieu-ty-dong-ngan-hang-nha-nuoc-tiep-tuc-chi-dao-giam-lai-suat-328908.html",
+     "note": "'khoảng 21 triệu tỷ đồng, tăng 13,26% so với cuối năm 2025' to 13/11/2026: SBV Deputy Governor Pham Thanh Ha at Deputy PM Nguyen Van Thang's working session with Hai Phong on 18/11/2026, as reported by Nguoi Quan Sat / Kien thuc dau tu (one outlet; a second source was searched for and not found). No y/y and no mobilisation figure. Mid-month cut-off, not an end-November figure; +1.32pp in 18 days since 26/10. Re-checked 2026-11-27: Thuong Truong (26/11/2026, page read: https://thuongtruong.com.vn/news/thi-truong-tang-suc-bat-khi-nguon-von-duoc-khoi-thong-172397.html) repeats 'Tính đến ngày 13/11/2026 ... khoảng 21 triệu tỷ đồng, tăng 13,26%' without naming who stated it, so still one primary report (no SBV release, briefing or second direct account found). No newer cut-off found as of 2026-11-27."
     }
    ],
    "Corporate bond issuance, 2026 cumulative (VBMA)": [
@@ -3063,7 +3191,43 @@
      "v": 25500,
      "unit": "VND per USD, SBV purchase price",
      "u": "https://dantri.com.vn/kinh-doanh/ngan-hang-nha-nuoc-mua-ngoai-te-ky-vong-lai-suat-giam-chung-khoan-tang-20261110111759481.htm",
-     "n": "SBV notice (reported 10/11/2026): spot USD purchases every Monday and Wednesday from 11/11/2026 at 25,500 VND/USD from credit institutions with a long FX position; no volume cap announced; unlike the swap, purchases add to FX reserves and inject VND. Page read 2026-11-13. Amounts bought not yet reported. Also https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-sap-mua-usd-giao-ngay-gia-25-500-dong-ky-vong-loi-ich-kep-cho-thi-truong-206667.html (not read). ACB's 3-5 bn USD to Tet is a forecast, not stored."
+     "n": "SBV notice (reported 10/11/2026): spot USD purchases every Monday and Wednesday from 11/11/2026 at 25,500 VND/USD from credit institutions with a long FX position; no volume cap announced; unlike the swap, purchases add to FX reserves and inject VND. Page read 2026-11-13. Amounts bought: none published by the SBV as of 2026-11-20. HSC (via TBTC 13/11/2026, page read: https://thoibaotaichinhvietnam.vn/phien-mo-hang-mua-usd-giao-ngay-vang-ben-ban-nhom-ngan-hang-nao-co-loi-the-206933.html) says no bank registered to sell on the first day, because the interbank rate rose about 150 dong after the notice and traded above 25,500 (25,732 at the 13/11 close; 25,730 on 18/11); a broker account, not an SBV result. VDSC: 11 listed banks had long on-balance USD positions worth 39,605 bn VND (~USD 1.55bn at 25,500) at end-Q3, VietinBank 49%. Also https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-sap-mua-usd-giao-ngay-gia-25-500-dong-ky-vong-loi-ich-kep-cho-thi-truong-206667.html (not read). ACB's 3-5 bn USD to Tet is a forecast, not stored."
+    }
+   ],
+   "SBV inspection of rate cuts, Nov-2026 (letter 10488/NHNN-TTNH)": [
+    {
+     "d": "2026-11-13",
+     "v": "ordered",
+     "unit": "text",
+     "u": "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-yeu-cau-mo-dot-thanh-tra-kiem-tra-viec-giam-lai-suat-trong-thang-11-206940.html",
+     "n": "SBV letter 10488/NHNN-TTNH (reported 13/11/2026; issue date and signatory not given in the article): regional SBV branches to run thematic inspections of how credit institutions carry out the rate cuts, starting and reporting within November 2026. Benchmark: letter 9736 (21/10), average rate on new deposits of 6 months and longer down at least 0.5%/yr from each bank's 11-20/10 period. TBTC survey: 6-month listed rates at Vietcombank, VietinBank, BIDV 3.0%, Agribank 3.5%; actual rates at many banks exceed listed ones by up to 2pp. No SBV average for November published yet. Page read 2026-11-20."
+    }
+   ],
+   "Large projects excluded from credit-growth limits (SBV)": [
+    {
+     "d": "2026-09",
+     "v": 129450,
+     "unit": "VND billion",
+     "u": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "n": "SBV report via Bao Dau thau 9/11/2026: credit extended to 14 of 18 large projects excluded from credit-growth limits, outstanding 129,450 bn at end-Sep-2026; 17 more projects were given additional growth room. Page read 2026-11-20."
+    }
+   ],
+   "Average lending rate on new loans, Oct-2026 (bank disclosures)": [
+    {
+     "d": "2026-10",
+     "v": null,
+     "unit": "%/yr, average on loans newly disbursed in the month, as disclosed by each bank",
+     "u": "https://dantri.com.vn/kinh-doanh/4-ngan-hang-co-lai-suat-cho-vay-binh-quan-vuot-11nam-20261120110325612.htm",
+     "n": "Dan tri 20/11/2026 (page read 2026-11-27): 21 commercial banks had published October figures; 12 rose and 7 fell vs September. Four above 11%: OCB 11.63, GPBank 11.26 (+1.11pp, largest rise), Techcombank 11.15, Vikki Bank 11.06 (one bank above 11% in September). TPBank largest fall (-0.65pp). State banks: VietinBank 6.10 (-0.31pp), Agribank 8.45 (+0.03pp; average deposit rate 5.42, spread 3.03pp), BIDV 7.86 (+0.13pp); Vietcombank not published. These are bank self-disclosures for October, i.e. before most of the rate-cut packages took effect; not the SBV system average (latest SBV range 8.4-10.9% for September in why.series.avg_lending_rate_sbv). No system figure, so v is null."
+    }
+   ],
+   "SBV business-trend survey of credit institutions, Q4-2026": [
+    {
+     "d": "2026-10-07",
+     "v": 16.4,
+     "unit": "% expected credit growth, full-year 2026 (survey average)",
+     "u": "https://thitruongtaichinhtiente.vn/hoat-dong-ngan-hang-quy-iv-2026-rui-ro-tang-nhe-tin-dung-dan-dat-da-phuc-hoi-86100.html",
+     "n": "SBV survey reported by Thi truong Tai chinh Tien te 7/10/2026 (page read 2026-11-27): expected 2026 credit growth raised 1.9pp to 16.4% (from ~14.5% in the Q3 survey); expected 2026 mobilisation unchanged at 14.3%; Q4 alone: credit +5.3% (+1.1pp vs the Q3 expectation), mobilisation +4.1% (-0.1pp). Overall risk expected to rise slightly in 2026, more slowly in Q4; NPL expected to keep improving. Expectations of respondents, not a target or forecast by the SBV; the credit-mobilisation gap (16.4 vs 14.3) is the banks' own expectation of the funding squeeze."
     }
    ]
   },
@@ -3075,8 +3239,8 @@
      "title_vi": "Tín dụng tăng nhanh hơn huy động → LDR cao, cuộc đua lãi suất huy động",
      "title_en": "Credit outpacing deposits → high LDR and a deposit-rate race",
      "direction": "up_pressure",
-     "explain_vi": "Năm 2025 tín dụng tăng ~19% trong khi huy động chỉ ~14%; sang 2026 tín dụng vẫn nhanh hơn (cuối 8/2026: 10,19% so với 7,60%, cùng kỳ 2025: 11,78% so với 8,33%; 26/10/2026 tín dụng +11,94%), buộc ngân hàng tranh giành tiền gửi bằng lãi suất cao. Khoảng lệch đã thu hẹp trong quý III: ở 28 ngân hàng niêm yết tiền gửi +4,9% so với cho vay +3,3% so quý trước, cho vay/tiền gửi còn ~112% từ ~114%. Đến 21/10, riêng VND: huy động +12,65%, tín dụng +10,2% so cuối 2025 (họp báo Chính phủ 4/11; phạm vi khác số toàn hệ thống). Khi chi phí đầu vào tăng, lãi suất cho vay không thể giảm.",
-     "explain_en": "Credit grew ~19% in 2025 versus ~14% for deposits, and credit stayed ahead in 2026 (end-Aug: 10.19% vs 7.60%, against 11.78% vs 8.33% a year earlier; credit +11.94% at 26-Oct), forcing banks to bid up deposit rates. The gap narrowed in Q3: at the 28 listed banks deposits rose 4.9% q/q against 3.3% for loans, taking loans/deposits to ~112% from ~114%. To 21-Oct, VND only: deposits +12.65%, credit +10.2% vs end-2025 (4-Nov Government briefing; narrower scope than the system figures). With input costs rising, lending rates cannot fall.",
+     "explain_vi": "Năm 2025 tín dụng tăng ~19% trong khi huy động chỉ ~14%; sang 2026 tín dụng vẫn nhanh hơn (cuối 8/2026: 10,19% so với 7,60%, cùng kỳ 2025: 11,78% so với 8,33%; 26/10/2026: tín dụng +11,94% so với huy động +11,7%; 13/11: tín dụng +13,26%), buộc ngân hàng tranh giành tiền gửi bằng lãi suất cao. Khoảng lệch đã thu hẹp trong quý III: ở 28 ngân hàng niêm yết tiền gửi +4,9% so với cho vay +3,3% so quý trước, cho vay/tiền gửi còn ~112% từ ~114%. Đến 21/10 theo báo cáo NHNN, toàn hệ thống: tín dụng +11,7%, huy động +11,80% (tiền gửi dân cư +15,51%, tổ chức kinh tế +5,83%, giấy tờ có giá +42,9%), tức huy động đã bắt kịp; sau đó tín dụng tăng tốc lên +13,26% ngày 13/11. Riêng VND đến 21/10: huy động +12,65%, tín dụng +10,2% so cuối 2025 (họp báo Chính phủ 4/11; phạm vi khác số toàn hệ thống). Khi chi phí đầu vào tăng, lãi suất cho vay không thể giảm.",
+     "explain_en": "Credit grew ~19% in 2025 versus ~14% for deposits, and credit stayed ahead in 2026 (end-Aug: 10.19% vs 7.60%, against 11.78% vs 8.33% a year earlier; 26-Oct: credit +11.94% vs mobilisation +11.7%; 13-Nov: credit +13.26%), forcing banks to bid up deposit rates. The gap narrowed in Q3: at the 28 listed banks deposits rose 4.9% q/q against 3.3% for loans, taking loans/deposits to ~112% from ~114%. To 21-Oct on the SBV report, system-wide: credit +11.7%, mobilisation +11.80% (resident deposits +15.51%, firms +5.83%, valuable papers +42.9%), so funding had caught up; credit then accelerated to +13.26% by 13-Nov. VND only, to 21-Oct: deposits +12.65%, credit +10.2% vs end-2025 (4-Nov Government briefing; narrower scope than the system figures). With input costs rising, lending rates cannot fall.",
      "metrics": [
       {
        "name": "Tăng trưởng tín dụng 2025 (toàn hệ thống)",
@@ -3210,6 +3374,22 @@
        "date": "2026-11-04",
        "url": "https://bnews.vn/hop-bao-chinh-phu-thuong-ky-tap-trung-cac-giai-phap-cu-the-kha-thi-de-hoan-thanh-muc-tieu-nam-2026/443063.html",
        "note": "Tín dụng VND +10,2%; phạm vi VND, không so trực tiếp với số toàn hệ thống"
+      },
+      {
+       "name": "Huy động so với tín dụng đến 21/10/2026 (báo cáo NHNN)",
+       "value": "11.8 vs 11.7",
+       "unit": "% YTD",
+       "date": "2026-11-09",
+       "url": "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+       "note": "huy động 19,75 triệu tỷ đồng; tín dụng 20,77 triệu tỷ đồng; huy động gồm cả giấy tờ có giá"
+      },
+      {
+       "name": "Tín dụng đến 13/11/2026",
+       "value": 13.26,
+       "unit": "% YTD",
+       "date": "2026-11-18",
+       "url": "https://nguoiquansat.vn/tin-dung-toan-he-thong-dat-21-trieu-ty-dong-ngan-hang-nha-nuoc-tiep-tuc-chi-dao-giam-lai-suat-328908.html",
+       "note": "khoảng 21 triệu tỷ đồng; Phó Thống đốc Phạm Thanh Hà tại Hải Phòng 18/11; một nguồn báo chí"
       }
      ],
      "quotes": [
@@ -3363,8 +3543,8 @@
      "title_vi": "Thanh khoản căng: lãi suất liên ngân hàng cao/biến động, NHNN không hạ lãi suất điều hành",
      "title_en": "Tight liquidity: high/volatile interbank rates; SBV not cutting policy rates",
      "direction": "up_pressure",
-     "explain_vi": "Lãi suất qua đêm lập kỷ lục 17% (3/2/2026), nhiều phiên >10% trong T3 và ~11% đầu T6; NHNN nâng lãi suất OMO từ 4,0% lên 4,5% (4/12/2025) và hút ròng mạnh trong T3/2026 khi tỷ giá căng. Ngân hàng nhỏ phụ thuộc vốn liên ngân hàng ngắn hạn đắt đỏ, nên giữ lãi vay cao. Gần đây qua đêm dịu hơn (3,74% ngày 29/10, 4,50% ngày 5/11/2026), kỳ hạn 1 tháng 5,40%; tuần 26–30/10 NHNN bơm ròng 28.162 tỷ đồng và ngày 3/11 công bố hoán đổi USD/VND kỳ hạn 182 ngày (tối đa 2 tỷ USD, ~48.798 tỷ đồng; dự kiến thực hiện 6/11, chưa có kết quả), trong khi lãi suất OMO giữ 4,5%.",
-     "explain_en": "Overnight interbank hit a record 17% (3-Feb-2026), several sessions >10% in March and ~11% in early June; SBV lifted the OMO rate 4.0→4.5% (4-Dec-2025) and drained liquidity in March-2026 under FX stress. Smaller banks relying on costly short interbank funds kept loan rates high. Overnight has since cooled (3.74% on 29-Oct, 4.50% on 5-Nov-2026) with 1-month at 5.40%; the SBV net-injected VND28.2tn in the week of 26-30 Oct and on 3-Nov announced a 182-day USD/VND swap (up to USD 2bn, ~VND48.8tn; planned for 6-Nov, result not yet reported), while the OMO rate stays at 4.5%.",
+     "explain_vi": "Lãi suất qua đêm lập kỷ lục 17% (3/2/2026), nhiều phiên >10% trong T3 và ~11% đầu T6; NHNN nâng lãi suất OMO từ 4,0% lên 4,5% (4/12/2025) và hút ròng mạnh trong T3/2026 khi tỷ giá căng. Ngân hàng nhỏ phụ thuộc vốn liên ngân hàng ngắn hạn đắt đỏ, nên giữ lãi vay cao. Gần đây qua đêm dịu hơn (bình quân tháng 10 là 3,31% theo Vietcap; 5,60% ngày 13/11, 4,50% ngày 20/11, 4,90% ngày 25/11/2026), kỳ hạn 1 tháng 5,60% (25/11); tháng 10 NHNN hút ròng 27,3 nghìn tỷ đồng qua OMO và tuần 9–13/11 hút ròng 25.236 tỷ đồng, tuần 16–20/11 hút ròng 10.826 tỷ đồng, rồi chuyển sang bơm ròng từ 23/11 (7.260 tỷ ngày 23/11, 22.211 tỷ ngày 25/11, 20.667 tỷ ngày 26/11; dư nợ cầm cố từ 83.151 lên 127.016 tỷ đồng sau phiên 26/11), nhưng bù lại bằng hoán đổi USD/VND kỳ hạn 182 ngày (gần 50 nghìn tỷ đồng, ngày giá trị 9/11) và mua USD giao ngay giá 25.500 từ 11/11 (chưa có khối lượng công bố), trong khi lãi suất OMO giữ 4,5%.",
+     "explain_en": "Overnight interbank hit a record 17% (3-Feb-2026), several sessions >10% in March and ~11% in early June; SBV lifted the OMO rate 4.0→4.5% (4-Dec-2025) and drained liquidity in March-2026 under FX stress. Smaller banks relying on costly short interbank funds kept loan rates high. Overnight has since cooled (October average 3.31% per Vietcap; 5.60% on 13-Nov, 4.50% on 20-Nov, 4.90% on 25-Nov-2026) with 1-month at 5.60% (25-Nov); the SBV drained a net VND27.3tn through OMO in October and VND25.2tn in the week of 9-13 Nov and VND10.8tn in 16-20 Nov, then turned to net injection from 23 Nov (VND7.26tn on 23-Nov, 22.21tn on 25-Nov, 20.67tn on 26-Nov; repo outstanding up from 83.15tn to 127.02tn after the 26-Nov session), offset by the 182-day USD/VND swap (nearly VND50tn, value date 9-Nov) and spot USD purchases at 25,500 from 11-Nov (no volume published), while the OMO rate stays at 4.5%.",
      "metrics": [
       {
        "name": "LS qua đêm liên NH đỉnh",
@@ -3448,6 +3628,30 @@
        "date": "2026-11-04",
        "url": "https://vietstock.vn/2026/11/nhnn-trien-khai-nghiep-vu-hoan-doi-ngoai-te-ky-han-6-thang-757-1511563.htm",
        "note": "182 ngày, giao ngay 24.399, kỳ hạn 24.704, ngày giá trị 9/11/2026, đáo hạn 10/5/2027; chưa có kết quả thực hiện"
+      },
+      {
+       "name": "LS qua đêm bình quân T10/2026 (Vietcap)",
+       "value": 3.31,
+       "unit": "%/năm",
+       "date": "2026-11-16",
+       "url": "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-hut-rong-hon-27-nghin-ty-dong-ty-gia-usd-vnd-giam-thang-thu-tu-lien-tiep-207051.html",
+       "note": "T9: 3,24%; thấp nhất 0,43% ngày 7/10; 5,75% ngày 30/10; OMO hút ròng 27,3 nghìn tỷ"
+      },
+      {
+       "name": "LS qua đêm 18/11/2026",
+       "value": 4.5,
+       "unit": "%/năm",
+       "date": "2026-11-19",
+       "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1811-190904-190904.html",
+       "note": "1 tuần 4,80%; 1 tháng 5,58%; OMO 4,5%; dư nợ OMO 98.502 tỷ; 13/11: 5,60%"
+      },
+      {
+       "name": "Bơm ròng OMO 23–26/11/2026 (dư cầm cố 83.151 → 127.016 tỷ)",
+       "value": 43865,
+       "unit": "tỷ đồng (tính từ dư nợ cầm cố)",
+       "date": "2026-11-26",
+       "url": "https://nguoiquansat.vn/phien-26-11-ngan-hang-nha-nuoc-bom-rong-20-667-ty-dong-lai-suat-qua-dem-neo-muc-4-9-330314.html",
+       "note": "suy ra: 127.016 (sau phiên 26/11, Người Quan Sát) − 83.151 (cuối tuần 20/11, Thời báo Ngân hàng https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-16-2011-191075-191075.html); các phiên công bố: +7.260 (23/11), +22.211 (25/11), +20.667 (26/11); phần còn lại (≈ −6.272) chưa giải thích: 24/11 là ngày nghỉ Ngày Văn hóa Việt Nam (Thời báo Ngân hàng 23/11 \"trước ngày nghỉ Văn hóa Việt Nam\"; tab Chính sách không có tỷ giá trung tâm 24/11), nên không phải một phiên; có thể là khoản đáo hạn rơi vào ngày nghỉ (đối chiếu Research 27/11/2026)"
       }
      ],
      "quotes": [
@@ -3958,14 +4162,14 @@
     }
    ],
    "summary_vi": [
-    "Nguyên nhân gốc: tín dụng tăng nhanh hơn huy động (2025: ~19% vs ~14%; 28/9/2026: 10,89% vs 9,78% theo TCTK; NHNN: tín dụng 30/9 +11,59%, 26/10 +11,94%), LDR đơn giản toàn ngành lên ~114% (Q2/2026), ~112% ở Q3 (28 NH niêm yết, tính từ BCTC) → ngân hàng đua lãi suất huy động (12T nhóm tư nhân 5,82% → ~8,4–8,6%).",
+    "Nguyên nhân gốc: tín dụng tăng nhanh hơn huy động (2025: ~19% vs ~14%; 28/9/2026: 10,89% vs 9,78% theo TCTK; NHNN: tín dụng 30/9 +11,59%, 26/10 +11,94% so với huy động +11,7%, 13/11 +13,26%), LDR đơn giản toàn ngành lên ~114% (Q2/2026), ~112% ở Q3 (28 NH niêm yết, tính từ BCTC) → ngân hàng đua lãi suất huy động (12T nhóm tư nhân 5,82% → ~8,4–8,6%).",
     "Chi phí vốn tăng vọt: COF 4,79% Q2/2026 (+105 bps svck), 5,28% Q3 (Vantage, nguồn khác), CASA giảm còn ~20,9%, chi phí lãi H1/2026 +49%, phải phát hành GTCG/trái phiếu lãi 8–10% → lãi vay T8/2026 8,4–10,7%, cao hơn cuối 2025 ~1,8 điểm %.",
     "Thanh khoản và tỷ giá trói tay NHNN: liên ngân hàng qua đêm từng 17% (3/2/2026), OMO nâng lên 4,5% (12/2025), NHNN hút ròng để giữ tỷ giá (bán kỳ hạn 26.850), dự trữ ~2 tháng nhập khẩu; Fed tăng lên 3,75–4% (16/9/2026) và giữ nguyên ngày 28/10/2026; ngày 3/11 NHNN công bố hoán đổi USD/VND 6 tháng (tối đa 2 tỷ USD), tuần đến 6/11 giá USD ngân hàng giảm 180 đồng.",
     "Lạm phát ~5% (CPI T10/2026 +5,09%) giữ lãi suất thực dương ~3,5 điểm %; nợ xấu 3,31% và trích lập cao ở NH tư nhân giữ phần bù rủi ro.",
     "Chỉ đạo hành chính trước đây (CV 2342, 3972, 4190, 7125; SME −1 điểm %) và nới LDR/KBNN, trần 40% chỉ giảm nhẹ áp lực. CV 9608 và 9736 (10/2026) cứng hơn, kèm chế tài chỉ tiêu tín dụng: cuối T10 tiền gửi mới −0,4, cho vay mới −0,2–0,5 điểm % so với giữa T10, thấp hơn mức yêu cầu 1,5–2%/năm; VNDirect trước đó dời kỳ vọng hạ lãi suất sang đầu 2027."
    ],
    "summary_en": [
-    "Root cause: credit outgrowing deposits (2025 ~19% vs ~14%; 28-Sep-2026 10.89% vs 9.78% per GSO; SBV: credit +11.59% at 30-Sep, +11.94% at 26-Oct), simple sector LDR ~114% (Q2-26), ~112% in Q3 (28 listed banks, derived from statements) → a deposit-rate race (private banks' 12M rate 5.82% → ~8.4–8.6%).",
+    "Root cause: credit outgrowing deposits (2025 ~19% vs ~14%; 28-Sep-2026 10.89% vs 9.78% per GSO; SBV: credit +11.59% at 30-Sep, +11.94% at 26-Oct against mobilisation +11.7%, +13.26% at 13-Nov), simple sector LDR ~114% (Q2-26), ~112% in Q3 (28 listed banks, derived from statements) → a deposit-rate race (private banks' 12M rate 5.82% → ~8.4–8.6%).",
     "Cost of funds surged: COF 4.79% in Q2-26 (+105 bps YoY), 5.28% in Q3 (Vantage, a different provider), CASA down to ~20.9%, H1-26 interest expense +49%, paper issued at 8–10% → Aug-2026 lending rates 8.4–10.7%, ~1.8pp above end-2025.",
     "Liquidity and FX tie the SBV's hands: overnight interbank hit 17% (3-Feb-2026), OMO raised to 4.5% (Dec-2025), SBV drained VND to defend the dong (180-day forwards at 26,850), reserves ~2 months of imports; Fed hiked to 3.75–4% (16-Sep-2026) and held on 28-Oct-2026; on 3-Nov the SBV announced a 6-month USD/VND swap (up to USD 2bn), and bank USD quotes fell VND180 in the week to 6-Nov.",
     "~5% inflation (Oct-2026 CPI +5.09%) keeps real deposit rates ~3.5pp positive; 3.31% NPLs and heavy private-bank provisioning keep risk premia wide.",
@@ -4092,7 +4296,9 @@
       "2026-09-03",
       "2026-09-28",
       "2026-09-30",
-      "2026-10-26"
+      "2026-10-21",
+      "2026-10-26",
+      "2026-11-13"
      ],
      "credit": [
       15.08,
@@ -4104,7 +4310,9 @@
       9.98,
       10.89,
       11.59,
-      11.94
+      11.7,
+      11.94,
+      13.26
      ],
      "deposit": [
       null,
@@ -4116,6 +4324,8 @@
       8.33,
       9.78,
       null,
+      11.8,
+      11.7,
       null
      ],
      "unit": "% YTD",
@@ -4129,9 +4339,11 @@
       "https://docnhanh.vn/kinh-te/lai-suat-huy-dong-vuot-9-ap-luc-von-ngan-hang-tang-tintuc1052480",
       "https://vietstock.vn/2026/10/tinh-den-289-tin-dung-toan-nen-kinh-te-tang-1089-757-1498652.htm",
       "https://dantri.com.vn/kinh-doanh/du-no-tin-dung-dat-2075-trieu-ty-dong-sau-9-thang-20261003154505382.htm",
-      "https://vnexpress.net/pho-thong-doc-lai-suat-cho-vay-moi-giam-0-2-0-5-5140740.html"
+      "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+      "https://vnexpress.net/pho-thong-doc-lai-suat-cho-vay-moi-giam-0-2-0-5-5140740.html",
+      "https://nguoiquansat.vn/tin-dung-toan-he-thong-dat-21-trieu-ty-dong-ngan-hang-nha-nuoc-tiep-tuc-chi-dao-giam-lai-suat-328908.html"
      ],
-     "note": "SBV system data as quoted in press. 22-Aug-2026 figures are VND-only (MoF Deputy Minister Tran Quoc Phuong at the 3/9/2026 Government press conference: VND mobilisation +8.77% vs VND credit +8.38%; re-verified 2026-10-06, https://vnexpress.net/huy-dong-von-cua-ngan-hang-tang-nhanh-hon-tin-dung-5116224.html). The 8.38% equals the 29-Jul total-credit figure only by coincidence: it is a different measure (VND only) and date; total credit was +10.24% at 28/8. 2024 system deposit growth not found (M2 +9.42% to 25-Dec-2024 is not a deposit measure). 28-Sep-2026 = GSO Q3-2026 socio-economic report (credit +10.89%, mobilisation +9.78%; search excerpt only). SBV's own figure for 30-Sep-2026 is credit +11.59% (dashboard monthly credit series, T9/26); SBV did not state a 30-Sep mobilisation figure in the excerpts found. The 3-Sep (9.98%) point is below the SBV 28-Aug figure (10.24%): BVSC/press estimate, cut-offs differ — not reconciled. 2026-10-07: added the SBV 30-Sep-2026 credit point (+11.59%, credit only, deposit null) so the series reaches the cut-off the hero dek quotes; the latest credit-AND-deposit pair is still 28/9 (NSO). 'basis' gives the source type and cut-off for every point. 26-Oct-2026: SBV Deputy Governor via VnExpress, level above 20.8 quadrillion; no deposit figure given.",
+     "note": "SBV system data as quoted in press. 22-Aug-2026 figures are VND-only (MoF Deputy Minister Tran Quoc Phuong at the 3/9/2026 Government press conference: VND mobilisation +8.77% vs VND credit +8.38%; re-verified 2026-10-06, https://vnexpress.net/huy-dong-von-cua-ngan-hang-tang-nhanh-hon-tin-dung-5116224.html). The 8.38% equals the 29-Jul total-credit figure only by coincidence: it is a different measure (VND only) and date; total credit was +10.24% at 28/8. 2024 system deposit growth not found (M2 +9.42% to 25-Dec-2024 is not a deposit measure). 28-Sep-2026 = GSO Q3-2026 socio-economic report (credit +10.89%, mobilisation +9.78%; search excerpt only). SBV's own figure for 30-Sep-2026 is credit +11.59% (dashboard monthly credit series, T9/26); SBV did not state a 30-Sep mobilisation figure in the excerpts found. The 3-Sep (9.98%) point is below the SBV 28-Aug figure (10.24%): BVSC/press estimate, cut-offs differ — not reconciled. 2026-10-07: added the SBV 30-Sep-2026 credit point (+11.59%, credit only, deposit null) so the series reaches the cut-off the hero dek quotes; the latest credit-AND-deposit pair is still 28/9 (NSO). 'basis' gives the source type and cut-off for every point. 26-Oct-2026: SBV Deputy Governor via VnExpress, level above 20.8 quadrillion; no deposit figure given. 2026-11-20: added 21-Oct-2026 (SBV report: credit +11.7%, mobilisation +11.80%), filled the 26-Oct mobilisation figure (+11.7%, unattributed press) and added 13-Nov-2026 (credit +13.26%, Deputy Governor, one outlet). The latest credit-AND-deposit pair is now 26/10 (11.94 vs 11.7): the gap is 0.24pp against 1.11pp at 28/9; at 21/10 mobilisation was marginally ahead. 'Mobilisation' in the SBV report includes valuable papers; the VND-only pair for 21/10 (+12.65% vs +10.2%) is a different scope and stays in the driver text.",
      "src_alt": [
       null,
       null,
@@ -4142,6 +4354,8 @@
       null,
       null,
       "https://cafef.vn/pho-thong-doc-pham-thanh-ha-tin-dung-den-30-9-dat-2075-trieu-ty-dong-tang-1159-188261003125449749.chn",
+      null,
+      "https://diendandoanhnghiep.vn/huy-dong-von-tich-cuc-lai-suat-se-giam-them-10187569.html",
       null
      ],
      "basis": [
@@ -4154,7 +4368,9 @@
       "BVSC/press estimate at 3/9/2026 (below SBV's 28/8 total-credit 10.24%; not reconciled)",
       "NSO Q3-2026 socio-economic report, cut-off 28/9/2026 (credit and mobilisation)",
       "SBV Deputy Governor Pham Thanh Ha, press briefing 3/10/2026, cut-off 30/9/2026: credit only (+11.59% YTD, +16.69% y/y, ~20.75 quadrillion); no mobilisation figure stated",
-      "VnExpress report of the Government press conference 4/11/2026 (sentence in the article text, not a direct quote of Deputy Governor Pham Thanh Ha), cut-off 26/10/2026: credit only (+11.94% YTD, above 20.8 quadrillion); no mobilisation figure stated"
+      "SBV report quoted by Bao Dau thau 9/11/2026, cut-off 21/10/2026: credit 20.77 quadrillion (+11.7% YTD, +16.4% y/y) and mobilisation from economic organisations and residents 19.75 quadrillion (+11.80% YTD, +16.46% y/y; includes valuable papers, +42.9%)",
+      "VnExpress report of the Government press conference 4/11/2026 (sentence in the article text, not a direct quote of Deputy Governor Pham Thanh Ha), cut-off 26/10/2026: credit only (+11.94% YTD, above 20.8 quadrillion); no mobilisation figure stated; updated 2026-11-20: mobilisation +11.7% YTD ('gần 19,73 triệu tỷ', +16.01% y/y) and credit 'hơn 20,81 triệu tỷ' (+16.25% y/y) for the same cut-off appear in Dien dan Doanh nghiep 17/11/2026 without attribution",
+      "SBV Deputy Governor Pham Thanh Ha at the Deputy PM's working session with Hai Phong, 18/11/2026 (Nguoi Quan Sat, one outlet), cut-off 13/11/2026: credit only (about 21 quadrillion, +13.26% YTD); no mobilisation figure"
      ]
     },
     "deposit12m_private_banks_mbs": {
@@ -4186,22 +4402,25 @@
       "2024-12",
       "2026-06",
       "2026-07",
-      "2026-08"
+      "2026-08",
+      "2026-09"
      ],
      "values": [
       "~6.65 (avg)",
       "8.1–10.5",
       "8.3–10.5",
-      "8.4–10.7"
+      "8.4–10.7",
+      "8.4–10.9"
      ],
      "unit": "%/yr (SOCB & JSCB, new + outstanding)",
      "src": [
       "https://tapchinganhang.gov.vn/tang-truong-tin-dung-cho-nen-kinh-te-nhin-lai-nam-2024-va-dinh-huong-nam-2025-15279.html",
       "https://diendandoanhnghiep.vn/lai-suat-cho-vay-moi-va-cu-con-du-no-o-muc-8-1-10-5-nam-10182254.html",
       "https://phapluat.suckhoedoisong.vn/lai-suat-cho-vay-thang-72026-tai-19-ngan-hang-khong-giam-noi-cao-nhat-len-1134nam-283666.html",
-      "https://thanhnien.vn/lai-suat-cho-vay-binh-quan-tien-dong-len-107-nam-185260921142331886.htm"
+      "https://thanhnien.vn/lai-suat-cho-vay-binh-quan-tien-dong-len-107-nam-185260921142331886.htm",
+      "https://nguoiquansat.vn/lai-suat-cho-vay-binh-quan-tiep-tuc-tang-len-muc-10-9-nam-323646.html"
      ],
-     "note": "2024 figure is SBV average lending rate (~6.65%, Tap chi Ngan hang); 2026 values are SBV-reported ranges. Sep-2026 SBV average lending rate not yet published as of 2026-10-06. Sep/Oct-2026 averages not published as of 2026-11-06; SBV only stated that new-loan rates fell 0.2-0.5pp between mid and late October (see flows)."
+     "note": "2024 figure is SBV average lending rate (~6.65%, Tap chi Ngan hang); 2026 values are SBV-reported ranges. Sep-2026 SBV average lending rate not yet published as of 2026-10-06. Sep/Oct-2026 averages not published as of 2026-11-06; SBV only stated that new-loan rates fell 0.2-0.5pp between mid and late October (see flows). 2026-11-20: added Sep-2026 = 8.4–10.9 (SBV figures published 22/10/2026, +0.2pp at the top of the range vs August; USD loans 4.1–5.3; average VND deposit rates 6.6–8.1 for 6-12 months, 6.2–7.8 for 12-24 months), Nguoi Quan Sat 23/10/2026, page read. October not published as of 2026-11-20."
     },
     "usdvnd_monthly": {
      "months": [
@@ -4773,8 +4992,8 @@
       5.0,
       3.95,
       4.37,
-      7.0,
-      3.74
+      3.24,
+      3.31
      ],
      "types": [
       "month_end",
@@ -4800,8 +5019,8 @@
       "avg",
       "avg",
       "avg",
-      "month_end",
-      "point"
+      "avg",
+      "avg"
      ],
      "notes": [
       "Vietcap/Bloomberg ON on 31/10/2024 = 3.40% (Vietcap Oct-2024 bond-money report; no monthly average published). Alt: SBV month-end 3.54% (VBMA Oct-2024 report); VnEconomy/Vietcap 'cuối tháng 10' 3.4%. Intra-month: 2.7% on 18/10, 4.3% on 28/10.",
@@ -4827,8 +5046,8 @@
       "Vietcap monthly average 5.0%. Spike to ~11% (10.66%) on 1/6 (SBV), low 2.85% (MBS); month-end 30/6/2026 = 7.25% (quarter-end; up to 20% intraday).",
       "Vietcap monthly average 3.95% (Aug-2026 report; Jul-2026 report: 'gần 4,0%'). From 5.8% early month to 2.2% (28/7, SBV) and 0.5-0.7% on 30/7 (Bloomberg 0.5%; SBV 0.7%); month-end 31/7/2026 = 6.50%.",
       "Vietcap monthly average 4.37%. Month-end 28/8/2026 = 7.07% (MBS 7%); low 1.2% on 27/8 (MBS).",
-      "No monthly average published yet (Vietcap Sep report due ~mid-Oct). SBV-published ON: 7.0% on 21-23/9, 0.2% on 29/9 (lowest since early 2024), 7.0% on 30/9 (month-end).",
-      "Latest session quoted for the last week, 29/10 (near 5% intra-week; 0.72 on 7/10, ~4.8 on 12/10, 0.99 on 8/10). Very volatile: a point reading, not a month average."
+      "Vietcap monthly average 3.24% (Oct-2026 report, via TBTC 16/11/2026). Replaced the month-end point 7.0% (30/9) on 2026-11-20. SBV-published ON: 7.0% on 21-23/9, 0.2% on 29/9 (lowest since early 2024), 7.0% on 30/9 (https://cafef.vn/lai-suat-lien-ngan-hang-tang-gap-35-lan-chi-sau-mot-dem-nhnn-chuyen-sang-trang-thai-bom-thanh-khoan-188261001102404093.chn).",
+      "Vietcap monthly average 3.31% (3.24% in September), via TBTC 16/11/2026, page read. Low 0.43% on 7/10; 5.75% on 30/10, 138 bp below end-September. Replaced the point reading 3.74% (29/10) on 2026-11-20. Interbank USD/VND 25,802 at end-October (-0.6% m/m, -1.9% YTD)."
      ],
      "urls": [
       "https://cdn02.wigroup.vn/baocaophantich/19106_Vietcap_2024-11-13.pdf",
@@ -4854,8 +5073,8 @@
       "https://static1.vietstock.vn/edocs/21111/BCtraiphieu_20260713.pdf",
       "https://static1.vietstock.vn/edocs/22150/BCtraiphieu8_2026.pdf",
       "https://static1.vietstock.vn/edocs/22150/BCtraiphieu8_2026.pdf",
-      "https://cafef.vn/lai-suat-lien-ngan-hang-tang-gap-35-lan-chi-sau-mot-dem-nhnn-chuyen-sang-trang-thai-bom-thanh-khoan-188261001102404093.chn",
-      "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-26-30-10-dao-chieu-bom-rong-hon-28-000-ty-dong-usd-bien-dong-trai-chieu-sau-tuan-hop-lai-suat-206193.html"
+      "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-hut-rong-hon-27-nghin-ty-dong-ty-gia-usd-vnd-giam-thang-thu-tu-lien-tiep-207051.html",
+      "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-hut-rong-hon-27-nghin-ty-dong-ty-gia-usd-vnd-giam-thang-thu-tu-lien-tiep-207051.html"
      ],
      "dates": [
       "2024-11-07",
@@ -4881,8 +5100,8 @@
       "2026-07-10",
       "2026-09-14",
       "2026-09-14",
-      "2026-10-01",
-      "2026-10-29"
+      "2026-11-16",
+      "2026-11-16"
      ],
      "src": "Vietnamese press citing SBV daily interbank data; see urls per month; types: avg / month_end / point",
      "omo_notes": [
@@ -4910,7 +5129,7 @@
       "Net ABSORPTION 72.8k bn VND: OMO 105.9k bn vs 178.8k maturing; OMO outstanding down to 172.5k bn (Vietcap).",
       "Net INJECTION 64.7k bn VND: OMO 232.7k bn vs 168.0k maturing (Vietcap). 202.4k bn OMO maturing in Sep flagged.",
       "Monthly total not found. Late Sep: 6 consecutive sessions of net ABSORPTION totalling ~60k bn VND, then net INJECTION ~10.0k bn on 30/9 (CafeF 01/10/2026). No SBV bills reported.",
-      "Monthly total not found. Week 26-30/10 net INJECTION 28,161.7 bn; prior week net absorption ~9,900 bn; OMO outstanding 123,226.6 bn on 30/10 (TBTC weekly wrap)."
+      "Net ABSORPTION 27.3k bn VND: OMO 96.5k bn vs 123.8k maturing (Vietcap, via TBTC 16/11/2026); second month of net absorption. 163.9k bn of OMO maturities ahead flagged. Week 26-30/10 net injection 28,161.7 bn; OMO outstanding 123,226.6 bn on 30/10 (TBTC weekly wrap)."
      ]
     },
     "ldr_listed27_mbs": {
@@ -10602,16 +10821,16 @@
       "key": "fx_pressure",
       "title_vi": "Áp lực tỷ giá và chênh lệch lãi suất với USD",
       "title_en": "Exchange-rate pressure and the USD rate gap",
-      "text_vi": "Tỷ giá trung tâm tăng từ 25.121 đồng/USD (31/12/2025) lên 25.644 đồng (29/10/2026) xuống 25.600 đồng (10/11) rồi 25.623 đồng (12/11/2026, ngày mới nhất trên tab Chính sách), tức VND mất giá khoảng 2,0% so với cuối 2025 (tính toán), trong khi Fed nâng biên độ lãi suất lên 3,75-4,00% ngày 16/9/2026 và giữ nguyên ngày 28/10/2026, chỉ thấp hơn lãi suất OMO/tái cấp vốn 4,5% của NHNN 0,5 điểm %. Hạ lãi suất điều hành sẽ xoá hoặc đảo ngược khoảng chênh này, khuyến khích chuyển sang nắm giữ USD và dòng vốn ra, làm VND yếu đi và đẩy giá hàng nhập khẩu lên (lạm phát nhập khẩu). Cập nhật 13/11/2026: NHNN mua USD giao ngay giá 25.500 đồng vào thứ Hai và thứ Tư hằng tuần từ 11/11 (sau hoán đổi tối đa 2 tỷ USD kỳ hạn 182 ngày ngày 6/11), tức đang tích luỹ dự trữ thay vì bán ra; nhưng sau CPI tháng 10 của Mỹ, CME FedWatch (11/11) không còn tính khả năng Fed giữ nguyên ngày 9/12: 88,8% tăng 0,25 điểm % và 11,2% tăng 0,5 điểm %, nên khoảng chênh với lãi suất OMO 4,5% có thể thu hẹp còn 0,25 điểm % hoặc bằng 0.",
-      "text_en": "The SBV central rate rose from 25,121 VND/USD (31 Dec 2025) to 25,644 (29 Oct 2026) then 25,600 (10 Nov) and 25,623 (12 Nov 2026, the latest date on the Policy tab), a VND depreciation of about 2.0% since end-2025 (derived), while the Fed raised its target range to 3.75-4.00% on 16 Sep 2026 and held it on 28 Oct 2026, only 0.5 points below the SBV's 4.5% OMO/refinancing rate. Cutting policy rates would erase or invert that gap, encouraging dollarisation and capital outflows that weaken the dong and raise import prices (imported inflation). Update 13 Nov 2026: the SBV is buying spot USD at 25,500 every Monday and Wednesday from 11 Nov (after a swap of up to USD 2bn for 182 days on 6 Nov), i.e. it is rebuilding reserves rather than selling; but after the US October CPI, CME FedWatch (11 Nov) no longer prices a December hold: 88.8% for a 25bp hike and 11.2% for 50bp on 9 Dec, so the gap to the 4.5% OMO rate could shrink to 0.25 points or to zero.",
+      "text_vi": "Tỷ giá trung tâm tăng từ 25.121 đồng/USD (31/12/2025) lên 25.644 đồng (29/10/2026) xuống 25.600 đồng (10/11) rồi lên 25.656 đồng (18/11) và 25.646 đồng (19/11/2026), tức VND mất giá khoảng 2,0% so với cuối 2025 (tính toán), trong khi Fed nâng biên độ lãi suất lên 3,75-4,00% ngày 16/9/2026 và giữ nguyên ngày 28/10/2026, chỉ thấp hơn lãi suất OMO/tái cấp vốn 4,5% của NHNN 0,5 điểm %. Hạ lãi suất điều hành sẽ xoá hoặc đảo ngược khoảng chênh này, khuyến khích chuyển sang nắm giữ USD và dòng vốn ra, làm VND yếu đi và đẩy giá hàng nhập khẩu lên (lạm phát nhập khẩu). Cập nhật 20/11/2026: NHNN mua USD giao ngay giá 25.500 đồng vào thứ Hai và thứ Tư hằng tuần từ 11/11 (sau hoán đổi tối đa 2 tỷ USD kỳ hạn 182 ngày ngày 6/11), tức đang tích luỹ dự trữ thay vì bán ra; nhưng sau CPI tháng 10 của Mỹ và biên bản FOMC công bố 18/11, CME FedWatch (đọc ngày 19/11) không còn tính khả năng Fed giữ nguyên ngày 9/12: khoảng 90% tăng 0,25 điểm % và 10% tăng 0,5 điểm %, cùng khoảng 70–73% khả năng tăng tiếp vào tháng 1/2027, nên khoảng chênh với lãi suất OMO 4,5% có thể thu hẹp còn 0,25 điểm % trong tháng 12 và bằng 0 đầu năm 2027.",
+      "text_en": "The SBV central rate rose from 25,121 VND/USD (31 Dec 2025) to 25,644 (29 Oct 2026) then 25,600 (10 Nov) then up to 25,656 (18 Nov) and 25,646 (19 Nov 2026), a VND depreciation of about 2.0% since end-2025 (derived), while the Fed raised its target range to 3.75-4.00% on 16 Sep 2026 and held it on 28 Oct 2026, only 0.5 points below the SBV's 4.5% OMO/refinancing rate. Cutting policy rates would erase or invert that gap, encouraging dollarisation and capital outflows that weaken the dong and raise import prices (imported inflation). Update 20 Nov 2026: the SBV is buying spot USD at 25,500 every Monday and Wednesday from 11 Nov (after a swap of up to USD 2bn for 182 days on 6 Nov), i.e. it is rebuilding reserves rather than selling; but after the US October CPI and the FOMC minutes released on 18 Nov, CME FedWatch (read on 19 Nov) no longer prices a December hold: about 90% for a 25bp hike and 10% for 50bp on 9 Dec, plus roughly 70–73% odds of another hike in January 2027, so the gap to the 4.5% OMO rate could shrink to 0.25 points in December and to zero early in 2027.",
       "metric": {
-       "value": 1.93,
+       "value": 2.05,
        "unit": "%",
-       "as_of": "2026-11-06",
-       "label_vi": "VND mất giá so với USD theo tỷ giá trung tâm từ 31/12/2025 (tính toán: 1 − 25.121/25.615)",
-       "label_en": "VND depreciation vs USD, central rate since 31 Dec 2025 (derived: 1 − 25,121/25,615)",
+       "as_of": "2026-11-19",
+       "label_vi": "VND mất giá so với USD theo tỷ giá trung tâm từ 31/12/2025 (tính toán: 1 − 25.121/25.646)",
+       "label_en": "VND depreciation vs USD, central rate since 31 Dec 2025 (derived: 1 − 25,121/25,646)",
        "derived": true,
-       "note": "Equivalently USD +1.97% vs VND. Central-rate date = Policy tab's latest (6/11/2026, 25,615). Peak in the data: 25,644 on 29/10/2026 (2.04% on the same formula); 25,643 on 6/10 was called a record earlier, so the word was dropped pending a full daily series."
+       "note": "Equivalently USD +2.09% vs VND. Central rate 25,646 on 19/11/2026 (Thursday; the run preceded Friday's fixing) - Research to align with the Policy tab's latest date. Highest fixing in the data: 25,656 on 18/11/2026 (2.09% on the same formula), after 25,652 on 17/11; Nguoi Quan Sat calls both record highs. Earlier value: 1.93 with 25,615 (6/11)."
       },
       "compare": {
        "value": 0.5,
@@ -10661,6 +10880,22 @@
        {
         "name": "Investing.com via Yahoo Finance 11/11/2026 - CME FedWatch after October CPI",
         "url": "https://sg.finance.yahoo.com/news/fed-rate-hike-odds-december-035134676.html"
+       },
+       {
+        "name": "Thị trường tài chính tiền tệ 19/11/2026 - tỷ giá trung tâm 25.646",
+        "url": "https://thitruongtaichinhtiente.vn/ngay-19-11-ty-gia-trung-tam-giam-10-dong-87159.html"
+       },
+       {
+        "name": "Thời báo Ngân hàng - Điểm lại thông tin kinh tế ngày 18/11 (25.656)",
+        "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1811-190904-190904.html"
+       },
+       {
+        "name": "Gate.com news 19/11/2026 - CME FedWatch after the FOMC minutes",
+        "url": "https://www.gate.com/news/detail/BTC/will-the-fed-hike-rates-by-50-bps-in-december-what-signal-are-the-hawkish-25722964"
+       },
+       {
+        "name": "Finwire 19/11/2026 - January 2027 odds, bank forecasts",
+        "url": "https://finwire.io/news/economy-news/jpmorgan-joins-growing-wall-street-chorus-expecting-three-fed-rate-hikes-in-a-row"
        }
       ]
      },
@@ -11239,7 +11474,7 @@
     "credit_basis / credit_cutoff / credit_yoy_basis (added 2026-10-07)": "Aligned with months. credit_basis: 'sbv_table' = SBV table 'Dư nợ tín dụng đối với nền kinh tế' month-end row (exact level, cut-off = month-end, https://sbv.gov.vn/du-no-tin-dung-doi-voi-nen-kt-dttktt); 'statement' = figure stated by SBV/Government at a cut-off date, level rounded (T11/24 press, cut-off not recorded; T12/24 year-end statement 15.08%, level derived; T8/26 cut-off 28/8 'about 20.5 quadrillion', +10.24%; T9/26 cut-off 30/9 'about 20.75 quadrillion', +11.59%). credit_cutoff gives the date. credit_yoy_basis: 'statement' (T6/25, T9/25, T9/26 = SBV-stated) vs 'computed_from_sbv_table_levels' (2026 T1-T7). The credit line therefore has two bases: table months end at T7/26; T8/26-T9/26 are statement points and should be drawn as such (e.g. hollow markers) until the SBV Aug/Sep tables replace them. Values were not changed.",
     "deposits_ytd_statement (T8/26, T9/26; added 2026-10-07)": "Separate from deposits_ytd (SBV money-supply table: customer deposits of residents + economic organisations vs previous year-end), which stays null for Aug-Sep 2026 until the SBV tables appear (~mid-late Oct). Statement-basis points, a broader/different concept, never merged into deposits_ytd: T8/26 = 8.77% at 22/8/2026, VND mobilisation only (MoF Deputy Minister Tran Quoc Phuong, Government press conference 3/9/2026; https://vnexpress.net/huy-dong-von-cua-ngan-hang-tang-nhanh-hon-tin-dung-5116224.html; same date VND credit +8.38%); T9/26 = 9.78% at 28/9/2026, mobilisation of credit institutions (NSO Q3-2026 socio-economic report; https://vietstock.vn/2026/10/tinh-den-289-tin-dung-toan-nen-kinh-te-tang-1089-757-1498652.htm; same date credit +10.89%). Both already held in why.series.credit_vs_deposit_growth; copied here so monthly charts can show them, labelled.",
     "cash_in_circulation_derived_bn (added 2026-10-08)": "DERIVED (≈) = m2_level x cash_to_m2_pct / 100; not an official SBV level. From T10/25 identical to sbv.balance_sheet.monthly_supplement.currency_in_circulation_derived (trillion). T1/25-T9/25 flagged 'month_mapping_ambiguous' because the SBV cash/M2 rows for 2025 were dated by publication and one press report places the 9.48% trough at end-Sep 2025 (our T5/25). Cross-check: Feb-2026 derived 2,374,605 bn matches press 2,374,600 (https://vietnambiz.vn/nguoi-dan-nam-giu-tien-mat-nhieu-hon-dong-tien-dang-dich-chuyen-ra-sao-20265271235313.htm). m2_methodology: 'old' to T9/25, 'new' from T10/25 (SBV methodology change; levels across the break not comparable).",
-    "credit Oct-2026 (cut-off)": "T10/26 = point at 26/10/2026 (+11.94%, above 20.8 quadrillion), VnExpress 4/11/2026, not an end-October figure; level is a lower bound. The Governor stated ~12.27% to the NA on 31/10 with no cut-off (https://thitruongtaichinhtiente.vn/thong-doc-pham-duc-an-lam-ro-cac-van-de-dai-bieu-quoc-hoi-quan-tam-ve-linh-vuc-ngan-hang-86717.html): kept apart, not averaged. Label reviewed by Research 2026-11-06."
+    "credit Oct-2026 (cut-off)": "T10/26 = point at 26/10/2026 (+11.94%, above 20.8 quadrillion), VnExpress 4/11/2026, not an end-October figure; level is a lower bound. The Governor stated ~12.27% to the NA on 31/10 with no cut-off (https://thitruongtaichinhtiente.vn/thong-doc-pham-duc-an-lam-ro-cac-van-de-dai-bieu-quoc-hoi-quan-tam-ve-linh-vuc-ngan-hang-86717.html): kept apart, not averaged. Label reviewed by Research 2026-11-06. 2026-11-20: level refined from 20,800,000 to 20,810,000 ('hơn 20,81 triệu tỷ', still a lower bound) and credit_yoy T10/26 = 16.25% for the same 26/10 cut-off, both from Dien dan Doanh nghiep 17/11/2026 (https://diendandoanhnghiep.vn/huy-dong-von-tich-cuc-lai-suat-se-giam-them-10187569.html), which gives the national figures without attribution (credit_yoy_basis 'press_unattributed'); the SBV report to 21/10 gives +16.4% y/y. deposits_ytd_statement T10/26 = 11.80% at 21/10/2026 (mobilisation from organisations and residents, SBV report via Bao Dau thau, https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html; basis 'mobilisation_sbv_report'); the cut-off differs from the credit point (26/10) by five days. No T11/26 column is added for the 13/11 statement (+13.26%): a mid-month cut-off stays in flows and why.series until a late-November statement exists."
    },
    "sectors": {
     "levels_and_growth": [
@@ -11352,6 +11587,112 @@
      "NIM 'about 2.5% now' (Can Van Luc, CafeF 12/11): commentary without definition or period.",
      "28 listed banks' net interest income 9M 488,473.9 bn (+18.15%), TTTC 11/11: compilation, not added."
     ]
+   },
+   "weekly_2026_11_20": {
+    "run": "weekly-all-agents-update, as_of 2026-11-20 (run at 00:00 ICT Friday)",
+    "sbv_pages_read": {
+     "roa_roe_q3_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-iii-2026-",
+     "roa_roe_q2_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/th%E1%BB%91ng-k%C3%AA-m%E1%BB%99t-s%E1%BB%91-ch%E1%BB%89-ti%C3%AAu-c%C6%A1-b%E1%BA%A3n-roa-roe-qu%C3%BD-ii-2026-",
+     "car_30_09_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-09-2026-",
+     "car_31_08_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-08-2026-",
+     "car_31_07_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-31-07-2026-",
+     "car_30_06_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban/-/asset_publisher/whgo/content/t%E1%BB%B7-l%E1%BB%87-an-to%C3%A0n-v%E1%BB%91n-c%E1%BB%A7a-tctd-chi-nh%C3%A1nh-ng%C3%A2n-h%C3%A0ng-n%C6%B0%E1%BB%9Bc-ngo%C3%A0i-%C4%91%E1%BA%BFn-th%E1%BB%9Di-%C4%91i%E1%BB%83m-30-06-2026-",
+     "access_note": "Detail pages opened with the full asset_publisher URLs taken from the list page (curl, browser user agent); /vi/ty-le-no-xau-trong-tong-du-no-tin-dung and /vi/ty-le-du-no-cho-vay-so-voi-tong-tien-gui returned 403 to curl and an empty shell to WebFetch."
+    },
+    "checked_no_new": {
+     "sbv_m2_deposits_sep_2026": "https://sbv.gov.vn/o/article/v1.0/articles?scopeKey=20117&contentStructureId=10038520&pageSize=200 (latest Tháng 8 năm 2026, published 15/10; checked 2026-11-20 00:10 ICT)",
+     "sbv_credit_sector_sep_2026": "https://sbv.gov.vn/o/article/v1.0/articles?scopeKey=20117&contentStructureId=10034332&pageSize=200 (latest Tháng 8 năm 2026, published 6/10)",
+     "sbv_prudential_oct_2026": "https://sbv.gov.vn/vi/thong-ke-mot-so-chi-tieu-co-ban (basic indicators and CAR still to 30/09/2026)",
+     "sbv_npl_q2_q3_2026": "https://sbv.gov.vn/vi/ty-le-no-xau-trong-tong-du-no-tin-dung (no data reachable)",
+     "sbv_lending_rate_oct_2026": "not published",
+     "credit_end_oct": "no statement with a 31/10 cut-off; points held are 21/10, 26/10 and 13/11",
+     "moc_q3_real_estate_credit": "no Ministry of Construction Q3-2026 figure found",
+     "mbs_12m_deposit_rate_oct": "not found",
+     "sbv_spot_usd_purchase_volumes": "none published",
+     "imf_article_iv_2026": "mission ended about 13-15/11/2026 per press (search excerpt); no press release or staff report on imf.org found"
+    },
+    "press": [
+     "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-9-1311-190741-190741.html",
+     "https://nguoiquansat.vn/tuan-9-13-11-ngan-hang-nha-nuoc-hut-rong-23-235-ty-dong-lai-suat-qua-dem-neo-muc-5-6-328360.html",
+     "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-9-13-11-usd-bat-tang-kich-hoat-hai-cong-cu-giua-nhip-hut-rong-hon-25-000-ty-dong-206938.html",
+     "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1711-190843-190843.html",
+     "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-1811-190904-190904.html",
+     "https://thitruongtaichinhtiente.vn/ngay-19-11-ty-gia-trung-tam-giam-10-dong-87159.html",
+     "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-19-11-usd-ngan-hang-tang-dxy-ap-sat-104-diem-truoc-tin-hieu-cung-ran-tu-fed-207175.html",
+     "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-18-11-usd-ngan-hang-giam-dxy-di-len-thi-truong-dat-cuoc-fed-tang-lai-suat-den-thang-3-2027-207116.html",
+     "https://thanhnien.vn/vn-index-mat-them-13-diem-thung-moc-1700-diem-185261119161022859.htm",
+     "https://nguoiquansat.vn/tin-dung-toan-he-thong-dat-21-trieu-ty-dong-ngan-hang-nha-nuoc-tiep-tuc-chi-dao-giam-lai-suat-328908.html",
+     "https://baodauthau.vn/ty-le-du-no-tin-dung-so-voi-huy-dong-o-muc-1062-post212123.html",
+     "https://diendandoanhnghiep.vn/huy-dong-von-tich-cuc-lai-suat-se-giam-them-10187569.html",
+     "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-hut-rong-hon-27-nghin-ty-dong-ty-gia-usd-vnd-giam-thang-thu-tu-lien-tiep-207051.html",
+     "https://nguoiquansat.vn/lai-suat-cho-vay-binh-quan-tiep-tuc-tang-len-muc-10-9-nam-323646.html",
+     "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-yeu-cau-mo-dot-thanh-tra-kiem-tra-viec-giam-lai-suat-trong-thang-11-206940.html",
+     "https://thoibaotaichinhvietnam.vn/phien-mo-hang-mua-usd-giao-ngay-vang-ben-ban-nhom-ngan-hang-nao-co-loi-the-206933.html",
+     "https://www.gate.com/news/detail/BTC/will-the-fed-hike-rates-by-50-bps-in-december-what-signal-are-the-hawkish-25722964",
+     "https://247wallst.com/investing/2026/11/18/traders-now-see-a-95-chance-the-fed-hikes-rates-in-december/",
+     "https://finwire.io/news/economy-news/jpmorgan-joins-growing-wall-street-chorus-expecting-three-fed-rate-hikes-in-a-row",
+     "https://vietstock.vn/2026/11/lai-suat-huy-dong-giam-dien-rong-va-bai-toan-nhu-cau-von-mua-cuoi-nam-757-1512942.htm",
+     "https://thoibaotaichinhvietnam.vn/cho-vay-kinh-doanh-bat-dong-san-giam-da-tang-truoc-nhieu-bo-loc-khat-khe-206755.html",
+     "https://hanoimoi.vn/bao-nhieu-von-ngan-hang-dang-chay-vao-bat-dong-san-1763960.html",
+     "https://vietbao.vn/ty-gia-usd-hom-nay-1911-gia-ban-usd-tai-cac-ngan-hang-lon-dong-loat-tang-616282.html"
+    ],
+    "feeds": {
+     "vnindex": "https://trading.vietcap.com.vn/api/chart/OHLCChart/gap-chart NOT pulled this run (POST blocked by the session permission layer); closes taken from press"
+    },
+    "conflicts": [
+     "OMO week 9-13/11: net absorption 25,235.99 bn (TBTC; equals 66,347.58 matured - 41,111.59 won) vs 23,235.99 bn (Thoi bao Ngan hang, Nguoi Quan Sat). The arithmetic supports 25,235.99; used in the driver text.",
+     "Overnight rate week of 13/11: 5.60% on 13/11 (Thoi bao Ngan hang, Nguoi Quan Sat) vs 4.8% on 12/11 (TBTC); 17/11: 4.90% (Thoi bao Ngan hang) vs 4.99% (Nguoi Quan Sat). 5.60 stored for the week of 13/11.",
+     "Fed December odds on 19/11: ~90/10 (Gate.com, TBTC) vs 92.7/7.2 (Finwire); 95/5 on 17/11 and ~96 on 18/11 (24/7 Wall St.). 90/10 stored with its date.",
+     "Fed January 2027: 73% (Finwire 19/11) vs nearly 70% (TBTC 18/11) vs 67% and 72.5% in search summaries; 73 stored. The earlier 24% (OIS, 9/11) predates the repricing.",
+     "Central rate 19/11: 25,646 (-10) in TTTC and TBTC; some morning articles dated 19/11 repeat the 18/11 fixing 25,656. 25,646 stored.",
+     "SME credit end-Aug-2026: 4,100,000 bn +12.37% (press headline held) vs 4,056,419 bn +10.9% (SBV report via Bao Dau thau). Not reconciled.",
+     "28 listed banks NPL at 30/9: 340,815 bn (Thoi bao Ngan hang) vs 340,744 bn (VietTimes, excerpt).",
+     "Credit 21/10: system +11.7% (SBV report) vs VND-only +10.2% (Government briefing 4/11): different scope, both kept."
+    ],
+    "not_stored": [
+     "Real-estate business credit level at 31/8/2026 ('2.59 quadrillion, 49.85% of real-estate credit'): search summary only; the page read gives only +19.59%. other_services_breakdown therefore still uses the Jun-2026 MoC figure.",
+     "Hai Phong figures from the 18/11 session (average VND lending rate 9.03%, NPL 0.95%): local, not system.",
+     "14-bank real-estate business lending at end-Sep (~1.2 quadrillion, +21.2% YTD, +1.1% in Q3; TBTC 11/11): bank sample, not system.",
+     "HCMC mobilisation end-Oct (5,903 thousand bn, +12.2% YTD): regional.",
+     "Bank forecasts of three Fed hikes (JPMorgan, Deutsche Bank, BofA): forecasts, quoted only in the March 2027 basis text."
+    ]
+   },
+   "weekly_2026_11_27": {
+    "run": "weekly-all-agents-update, as_of 2026-11-27",
+    "checked_no_new": {
+     "sbv_m2_deposits_sep_2026": "https://sbv.gov.vn/o/article/v1.0/articles?scopeKey=20117&contentStructureId=10038520&pageSize=200 (latest Tháng 8 năm 2026, published 15/10; checked 2026-11-27)",
+     "sbv_credit_sector_sep_2026": "https://sbv.gov.vn/o/article/v1.0/articles?scopeKey=20117&contentStructureId=10034332&pageSize=200 (latest Tháng 8 năm 2026, published 6/10; checked 2026-11-27)",
+     "credit_after_13_11": "no statement with a later cut-off found; 13.26% to 13/11 repeated by Thuong Truong 26/11 without attribution",
+     "deposits_after_26_10": "no new system mobilisation figure (latest 11.80% to 21/10; 'nearly 19.73 quadrillion, +11.7%' to 26/10 in Dien dan Doanh nghiep already held)",
+     "vbma_november_bonds": "November bulletin not yet out (due ~10/12); BVBank public offer 19/11-9/12 noted in press",
+     "sbv_spot_usd_purchase_volumes": "none published; interbank USD/VND 25,788 (20/11) and 25,835 (25/11) stayed well above the 25,500 purchase price, so take-up is unlikely (inference, not an SBV result)",
+     "sbv_lending_rate_oct_2026": "no SBV system figure; bank self-disclosures stored in flows",
+     "vcb_friday_20_11": "not found",
+     "vnindex_27_11": "session not closed/reported at run time"
+    },
+    "press": [
+     "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-16-2011-191075-191075.html",
+     "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-2511-191225-191225.html",
+     "https://nguoiquansat.vn/phien-23-11-ngan-hang-nha-nuoc-bom-rong-7-260-ty-dong-lai-suat-qua-dem-neo-muc-4-5-329754.html",
+     "https://nguoiquansat.vn/phien-26-11-ngan-hang-nha-nuoc-bom-rong-20-667-ty-dong-lai-suat-qua-dem-neo-muc-4-9-330314.html",
+     "https://fili.vn/2026/11/nhip-dap-thi-truong-2611-som-chiu-ap-luc-truoc-thong-tin-thue-quan-1636-1517894.htm",
+     "https://hanoimoi.vn/ty-gia-usd-ngan-hang-tang-ty-gia-trung-tam-giam-3-dong-1767666.html",
+     "https://thuongtruong.com.vn/news/thi-truong-tang-suc-bat-khi-nguon-von-duoc-khoi-thong-172397.html",
+     "https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188",
+     "https://marketspeaker.com/briefs/december-fed-rate-hike-odds-98-percent-cme-fedwatch/",
+     "https://dantri.com.vn/kinh-doanh/4-ngan-hang-co-lai-suat-cho-vay-binh-quan-vuot-11nam-20261120110325612.htm",
+     "https://thitruongtaichinhtiente.vn/hoat-dong-ngan-hang-quy-iv-2026-rui-ro-tang-nhe-tin-dung-dan-dat-da-phuc-hoi-86100.html",
+     "https://baonghean.vn/tin-dung-dat-2087-trieu-ty-dong-von-cho-tang-truong-hai-con-so-van-trong-cho-vao-ngan-hang-10356196.html",
+     "https://thanhtra.com.vn/tai-chinh-701717FFD/tin-dung-tang-them-hon-22-trieu-ty-dong-tu-dau-nam-cce976f93.html"
+    ],
+    "conflicts": [
+     "VN-Index 26/11: 1,629.68 (-57.77, -3.42%) agreed by Fili/Vietstock and search excerpts; one Tin nhanh Chung khoan item labelled 27/11 gives 1,661 (mislabelled, not used). Foreign flows 26/11: net sell ~139 bn (all exchanges, Fili) vs 5,674 bn (HDBS bulletin, unverified).",
+     "Central rate 25/11: 25,679 in the TBNH daily column vs the same page's header 25,676 (which is the 26/11 fixing).",
+     "OMO 23/11 net injection: 7,260 bn (Nguoi Quan Sat) vs 7,620.04 bn (Thoi bao Ngan hang, https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-truoc-ngay-nghi-van-hoa-viet-nam-191161.html); 7,260 used: it equals the change in repo outstanding (90,411 - 83,151); NQS also lists 15,831 won and 3,411 matured, which would give 12,420, so the session table is internally inconsistent. Research 2026-11-27: TBNH gives 15,831.78 won and 8,571.74 matured, which gives 7,260.04, so 7,620.04 is a digit transposition; Policy corrected to 7,260.04. 24/11 was a holiday, so the ~6,272 bn gap in 23-26/11 is not a session.",
+     "Fed December 25/11: 97.8/2.2 (pre-PCE snapshot) vs 98.1 and 97.2/2.8 in same-day reports; 97.8 stored with its time.",
+     "Governor's end-October figure to the NA: 20.87 quadrillion, ~12.27% (Bao Nghe An 20/11) vs 26/10 statement 11.94% (VnExpress) - different cut-offs, the NA figure still has no stated cut-off date beyond 'end of October' and is not stored as a monthly point."
+    ],
+    "context_not_stored": "26/11: USTR Section 301 preliminary finding proposing additional tariffs of up to 35% on Vietnamese goods (textiles, garments, footwear, shipbuilding, cement, ICT), possibly 20% with a reciprocal deal (MoIT, per Fili) - Geopolitics/Economy tabs own it; it drove the 26/11 VN-Index fall."
    }
   },
   "other_services_breakdown": {
@@ -12087,8 +12428,8 @@
       "name": "SBV 2026 credit target ~15% (VnEconomy); Fitch 2026 forecast 18% (Bloomberg, 12/11/2025)",
       "url": "https://vneconomy.vn/nam-2026-tin-dung-du-kien-tang-them-279-trieu-ty-dong-giam-183000-ty-so-voi-2025.htm"
      },
-     "method_vi": "Giả định: base giữ 15%/năm (chỉ tiêu 2026 của NHNN) cho 2026-2030; high 18%/năm (dự báo 2026 của Fitch, giữ nguyên); low 12%/năm (trung bình 2018-2023 theo dữ liệu của dashboard là 13,6%, low làm tròn thấp hơn). Không có chỉ tiêu tín dụng chính thức sau 2026. Thực tế 30/9/2026: +16,69% svck. Đến 26/10/2026: +11,94% so với cuối 2025.",
-     "method_en": "Assumption: base holds 15%/yr (SBV 2026 target) for 2026-2030; high 18%/yr (Fitch 2026 forecast, held flat); low 12%/yr (the dashboard's data 2018-2023 average is 13.6%; low set below it). No official credit target exists beyond 2026. Actual 30 Sep 2026: +16.69% y/y. To 26 Oct 2026: +11.94% vs end-2025.",
+     "method_vi": "Giả định: base giữ 15%/năm (chỉ tiêu 2026 của NHNN) cho 2026-2030; high 18%/năm (dự báo 2026 của Fitch, giữ nguyên); low 12%/năm (trung bình 2018-2023 theo dữ liệu của dashboard là 13,6%, low làm tròn thấp hơn). Không có chỉ tiêu tín dụng chính thức sau 2026. Thực tế 30/9/2026: +16,69% svck. Đến 26/10/2026: +11,94% so với cuối 2025; đến 13/11/2026: +13,26% (chỉ tiêu cả năm khoảng 15%).",
+     "method_en": "Assumption: base holds 15%/yr (SBV 2026 target) for 2026-2030; high 18%/yr (Fitch 2026 forecast, held flat); low 12%/yr (the dashboard's data 2018-2023 average is 13.6%; low set below it). No official credit target exists beyond 2026. Actual 30 Sep 2026: +16.69% y/y. To 26 Oct 2026: +11.94% vs end-2025; to 13 Nov 2026: +13.26% (full-year target about 15%).",
      "fitch_url": "https://www.bloomberg.com/news/articles/2025-11-12/vietnam-s-fast-lending-likely-rollback-of-credit-quotas-are-risky-fitch-says"
     },
     "deposit_growth_pct": {
@@ -16072,8 +16413,8 @@
    }
   },
   "market_6m": {
-   "asof": "2026-11-13",
-   "built": "2026-11-13",
+   "asof": "2026-11-27",
+   "built": "2026-11-27",
    "freq": "weekly (Mon-Fri week, labelled by its Friday; value = last trading day/quote of the week)",
    "weeks": [
     "2026-05-01",
@@ -16104,7 +16445,9 @@
     "2026-10-23",
     "2026-10-30",
     "2026-11-06",
-    "2026-11-13"
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27"
    ],
    "vnindex": [
     1854.1,
@@ -16135,7 +16478,9 @@
     1774.15,
     1741.62,
     1725.36,
-    1734.75
+    1734.93,
+    1688.79,
+    1629.68
    ],
    "vnindex_dates": [
     "2026-04-29",
@@ -16166,7 +16511,9 @@
     "2026-10-23",
     "2026-10-30",
     "2026-11-06",
-    "2026-11-12"
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-26"
    ],
    "usdvnd_central": [
     25113,
@@ -16197,7 +16544,9 @@
     25627,
     25637,
     25615,
-    25623
+    25637,
+    25659,
+    25676
    ],
    "usdvnd_central_dates": [
     "2026-04-29",
@@ -16228,7 +16577,9 @@
     "2026-10-23",
     "2026-10-30",
     "2026-11-06",
-    "2026-11-12"
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-26"
    ],
    "usdvnd_bank": [
     26368,
@@ -16259,7 +16610,9 @@
     26020,
     25990,
     25810,
-    25850
+    25910,
+    25920,
+    26020
    ],
    "usdvnd_bank_dates": [
     "2026-05-03",
@@ -16290,7 +16643,9 @@
     "2026-10-24",
     "2026-10-31",
     "2026-11-06",
-    "2026-11-12"
+    "2026-11-13",
+    "2026-11-19",
+    "2026-11-26"
    ],
    "interbank_on": [
     6.27,
@@ -16321,7 +16676,9 @@
     3.95,
     3.74,
     4.5,
-    4.3
+    5.6,
+    4.5,
+    4.9
    ],
    "interbank_on_dates": [
     "2026-04-29",
@@ -16352,7 +16709,9 @@
     null,
     "2026-10-29",
     "2026-11-05",
-    "2026-11-11"
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-25"
    ],
    "units": {
     "vnindex": "points",
@@ -16504,8 +16863,18 @@
      },
      {
       "week": "2026-11-13",
-      "url": "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-12-11-usd-bat-tang-dxy-ap-sat-103-diem-khi-fed-co-the-nang-lai-suat-0-5-diem-phan-tram-206790.html",
-      "method": "PROVISIONAL: Thursday 12/11 fixing (+12 on the day), run made before Friday's fixing; 25,600 on 10/11 (https://thitruongtaichinhtiente.vn/ngay-10-11-ty-gia-trung-tam-giam-10-dong-86927.html), 25,611 on 11/11 per excerpts. Replace with the Friday 13/11 fixing next run."
+      "url": "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-9-13-11-usd-bat-tang-kich-hoat-hai-cong-cu-giua-nhip-hut-rong-hon-25-000-ty-dong-206938.html",
+      "method": "stated for Friday 13/11 (+22 on the week); same in Thoi bao Ngan hang and Nguoi Quan Sat weekly wraps. Replaced the provisional 12/11 value (25,623) on 2026-11-20."
+     },
+     {
+      "week": "2026-11-20",
+      "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-16-2011-191075-191075.html",
+      "method": "Friday 20/11 fixing 25,659, stated (+22 on the week) in the Thoi bao Ngan hang weekly wrap; replaced the provisional 19/11 value (25,646) on 2026-11-27."
+     },
+     {
+      "week": "2026-11-27",
+      "url": "https://hanoimoi.vn/ty-gia-usd-ngan-hang-tang-ty-gia-trung-tam-giam-3-dong-1767666.html",
+      "method": "PROVISIONAL: Thursday 26/11 fixing 25,676 (-3 on the day; 25,679 on 25/11 per https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-2511-191225-191225.html); the Thoi bao Ngan hang header also shows 25,676 for 26/11. Run made before Friday's fixing was found; replace next run."
      }
     ],
     "usdvnd_bank": [
@@ -16651,8 +17020,18 @@
      },
      {
       "week": "2026-11-13",
-      "url": "https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-12-11-usd-bat-tang-dxy-ap-sat-103-diem-khi-fed-co-the-nang-lai-suat-0-5-diem-phan-tram-206790.html",
-      "method": "PROVISIONAL: VCB sell on morning 12/11 (+50 on the day; buy 25,540). Replace with the Friday quote next run."
+      "url": "https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-9-13-11-usd-bat-tang-kich-hoat-hai-cong-cu-giua-nhip-hut-rong-hon-25-000-ty-dong-206938.html",
+      "method": "VCB buy-sell 25,500-25,910 at the end of the week (+130 on the week), TBTC weekly wrap 14/11. Replaced the provisional 12/11 quote (25,850) on 2026-11-20."
+     },
+     {
+      "week": "2026-11-20",
+      "url": "https://thitruongtaichinhtiente.vn/ngay-19-11-ty-gia-trung-tam-giam-10-dong-87159.html",
+      "method": "PROVISIONAL: VCB sell at 9:00 on Thursday 19/11 (buy 25,510); TBTC gives the same quote; 25,890 on the morning of 18/11 and 25,900 at the 18/11 close. No Friday 20/11 VCB quote found on 2026-11-27 (searched); the 19/11 quote is kept with its date."
+     },
+     {
+      "week": "2026-11-27",
+      "url": "https://hanoimoi.vn/ty-gia-usd-ngan-hang-tang-ty-gia-trung-tam-giam-3-dong-1767666.html",
+      "method": "PROVISIONAL: VCB sell 26,020 on Thursday 26/11 (cash buy 25,610, transfer buy 25,640; +30 vs 25/11), Ha Noi Moi; a 10:35 snapshot on webgia shows 26,040. Back above 26,000 for the first time since October in this series. Replace with the Friday quote next run."
      }
     ],
     "interbank_on": [
@@ -16798,8 +17177,18 @@
      },
      {
       "week": "2026-11-13",
-      "url": "https://nguoiquansat.vn/phien-12-11-ngan-hang-nha-nuoc-hut-rong-447-ty-dong-lai-suat-neo-muc-4-3-327840.html",
-      "method": "session of 11/11, stated (4.4% on 10/11); 1W 4.6, 2W 5.1, 1M 5.4"
+      "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-9-1311-190741-190741.html",
+      "method": "session of Friday 13/11, stated (ON 5.60, -0.60pp on the week; 1W 5.30, 2W 5.20, 1M 5.50); same in https://nguoiquansat.vn/tuan-9-13-11-ngan-hang-nha-nuoc-hut-rong-23-235-ty-dong-lai-suat-qua-dem-neo-muc-5-6-328360.html. CONFLICT, not averaged: TBTC's wrap gives 4.8% for 12/11 and 6.07% for 6/11 (https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-9-13-11-usd-bat-tang-kich-hoat-hai-cong-cu-giua-nhip-hut-rong-hon-25-000-ty-dong-206938.html); the earlier provisional point was 4.3% for 11/11. Outlets quote different desks/averages."
+     },
+     {
+      "week": "2026-11-20",
+      "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-16-2011-191075-191075.html",
+      "method": "session of Friday 20/11, stated (ON 4.50, -0.90pp on the week; 1W 4.95, 2W 5.40, 1M 5.50); same in https://nguoiquansat.vn/phien-23-11-ngan-hang-nha-nuoc-bom-rong-7-260-ty-dong-lai-suat-qua-dem-neo-muc-4-5-329754.html. Replaced the provisional 18/11 point (also 4.50) on 2026-11-27."
+     },
+     {
+      "week": "2026-11-27",
+      "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-ngay-2511-191225-191225.html",
+      "method": "PROVISIONAL: session of Wednesday 25/11, stated (ON 4.90; 1W 5.40, 2W 5.50, 1M 5.60; short tenors +0.05-0.40pp); same in https://nguoiquansat.vn/phien-26-11-ngan-hang-nha-nuoc-bom-rong-20-667-ty-dong-lai-suat-qua-dem-neo-muc-4-9-330314.html. The 26/11 session rate is published on 27/11 and was not found; replace next run."
      }
     ]
    },
@@ -16807,7 +17196,7 @@
     "vnindex": {
      "name": "HOSE VN-Index close (Vietcap trading chart API, daily OHLC)",
      "url": "https://trading.vietcap.com.vn/api/chart/OHLCChart/gap-chart",
-     "method": "POST {timeFrame: ONE_DAY, symbols: [VNINDEX]} pulled 2026-11-01; close of the last trading day of each week (week of 1/5: 29/4, before the 30/4-1/5 holiday). Same feed as SIM.panel.series.vnindex (vnstock VCI source); month-end closes match it exactly (May 1863.49, Jun 1860.01, Jul 1735.78, Aug 1832.12, Sep 1768.62). Feed pulled again 2026-11-13 00:05 ICT: week of 6/11 corrected 1,740.73 (Thu 5/11, press) -> 1,725.36 (Fri 6/11 close). Week of 13/11 is PROVISIONAL: Thursday 12/11 close 1,734.75 (the run was before Friday's session); replace with the Friday close next run. Daily closes 9-12/11: 1,714.32, 1,743.07, 1,746.90, 1,734.75."
+     "method": "POST {timeFrame: ONE_DAY, symbols: [VNINDEX]} pulled 2026-11-01; close of the last trading day of each week (week of 1/5: 29/4, before the 30/4-1/5 holiday). Same feed as SIM.panel.series.vnindex (vnstock VCI source); month-end closes match it exactly (May 1863.49, Jun 1860.01, Jul 1735.78, Aug 1832.12, Sep 1768.62). Feed pulled again 2026-11-13 00:05 ICT: week of 6/11 corrected 1,740.73 (Thu 5/11, press) -> 1,725.36 (Fri 6/11 close). Week of 13/11 is PROVISIONAL: Thursday 12/11 close 1,734.75 (the run was before Friday's session); replace with the Friday close next run. Daily closes 9-12/11: 1,714.32, 1,743.07, 1,746.90, 1,734.75. Run 2026-11-20: the feed was not pulled (POST blocked in this session); week of 13/11 replaced with the Friday 13/11 close 1,734.93 as reported by Thoi bao Ngan hang's weekly wrap (+9.57 points, +0.55% on the week, consistent with 1,725.36 on 6/11) and other press; week of 20/11 is PROVISIONAL: Thursday 19/11 close 1,689.62 (-13.39; 1,703.01 on 18/11), lowest close since 28/7 per SSI via Thanh Nien. Confirm both against the feed and replace 20/11 with the Friday close next run."
     },
     "usdvnd_central": {
      "name": "SBV central rate (ty gia trung tam)",
@@ -16835,11 +17224,11 @@
     "vcb_vs_usdvnd_monthly": "Same quotes on 29/5 (26,395), 31/7 (26,470), 29/8 (26,260). Monthly 30/9 = 26,160 sits between Fridays 25/9 (26,170) and 2/10 (26,170).",
     "on_vs_interbank_on_monthly": "Monthly values are mostly Vietcap monthly averages (May 6.21, Jun 5.0, Jul 3.95, Aug 4.37) or month-end points (Sep 7.0 on 30/9). Weekly single-session points swing far more (0.87% on 25/9, 7.07% on 28/8) because ON spikes at month/quarter ends and collapses after SBV/Treasury injections; they should not be averaged into the monthly series."
    },
-   "note_vi": "Chuỗi tuần (thứ Sáu hoặc phiên cuối tuần), 1/5–13/11/2026. VN-Index: giá đóng cửa HOSE (dữ liệu Vietcap). Tỷ giá trung tâm: NHNN công bố, theo các bài tổng hợp thị trường tiền tệ tuần. Vietcombank: giá bán USD cuối tuần theo báo chí (thiếu nhiều tuần). Lãi suất qua đêm: mức NHNN công bố của phiên gần nhất trong tuần (thường là thứ Năm do công bố trễ 1 ngày) — biến động rất mạnh quanh cuối tháng, không phải bình quân tuần. Ô trống = không tìm được nguồn; không nội suy. Tuần 13/11 là số tạm (phiên thứ Năm 12/11).",
-   "note_en": "Weekly (Friday or last session of the week), 1 May-13 Nov 2026. VN-Index: HOSE close (Vietcap feed). Central rate: SBV fixing as reported in weekly money-market wraps. Vietcombank: end-of-week USD selling quote from press (many gaps). Overnight interbank: SBV-published rate of the latest session quoted for the week (often Thursday, as SBV publishes with a one-day lag) - very volatile around month-ends; not a weekly average. Nulls = no source found; no interpolation. Week of 13 Nov is provisional (Thursday 12 Nov)."
+   "note_vi": "Chuỗi tuần (thứ Sáu hoặc phiên cuối tuần), 1/5–20/11/2026. VN-Index: giá đóng cửa HOSE (dữ liệu Vietcap). Tỷ giá trung tâm: NHNN công bố, theo các bài tổng hợp thị trường tiền tệ tuần. Vietcombank: giá bán USD cuối tuần theo báo chí (thiếu nhiều tuần). Lãi suất qua đêm: mức NHNN công bố của phiên gần nhất trong tuần (thường là thứ Năm do công bố trễ 1 ngày) — biến động rất mạnh quanh cuối tháng, không phải bình quân tuần. Ô trống = không tìm được nguồn; không nội suy. Tuần 20/11 là số tạm (phiên thứ Năm 19/11; lãi suất qua đêm là phiên 18/11). VN-Index hai tuần cuối lấy theo báo chí, chưa đối chiếu lại với nguồn Vietcap.",
+   "note_en": "Weekly (Friday or last session of the week), 1 May-20 Nov 2026. VN-Index: HOSE close (Vietcap feed). Central rate: SBV fixing as reported in weekly money-market wraps. Vietcombank: end-of-week USD selling quote from press (many gaps). Overnight interbank: SBV-published rate of the latest session quoted for the week (often Thursday, as SBV publishes with a one-day lag) - very volatile around month-ends; not a weekly average. Nulls = no source found; no interpolation. Week of 20 Nov is provisional (Thursday 19 Nov; overnight rate is the 18 Nov session). The last two VN-Index points are press-reported closes, not yet re-checked against the Vietcap feed."
   },
   "fed": {
-   "as_of": "2026-11-13",
+   "as_of": "2026-11-27",
    "unit": "% p.a., federal funds target range",
    "time_note_vi": "FOMC công bố quyết định lúc 14:00 giờ miền Đông Mỹ ngày họp cuối, tức 01:00 (giờ mùa hè Mỹ) hoặc 02:00 (giờ mùa đông) sáng hôm sau theo giờ Việt Nam.",
    "time_note_en": "The FOMC releases its decision at 2:00 pm US Eastern time on the last meeting day: 01:00 (US daylight time) or 02:00 (US standard time) the next morning in Vietnam.",
@@ -16902,15 +17291,18 @@
      "sep": true,
      "forecast": {
       "action": "hike",
-      "prob_pct": 88.8,
-      "hike_prob_pct": 100,
-      "hike50_prob_pct": 11.2,
+      "prob_pct": 97.8,
+      "hike_prob_pct": 97.8,
+      "hike50_prob_pct": 0,
+      "hold_prob_pct": 2.2,
       "range": [
        4.0,
        4.25
       ],
-      "basis_vi": "CME FedWatch, 11/11/2026 sau CPI tháng 10 của Mỹ (Investing.com): tăng 0,25 điểm % 88,8%, tăng 0,5 điểm % 11,2%, giữ nguyên ~0%. TBTC 12/11 dẫn 87,1%/12,9%. Trước CPI (08/11): 78%.",
-      "basis_en": "CME FedWatch, 11 Nov 2026 after the US October CPI (Investing.com): 25bp hike 88.8%, 50bp hike 11.2%, hold ~0%. TBTC 12 Nov cites 87.1%/12.9%. Before CPI (8 Nov): 78%."
+      "basis_vi": "CME FedWatch, ảnh chụp 25/11/2026 lúc 6:30 sáng giờ miền Trung Mỹ (12:30 UTC), trước số liệu PCE tháng 10 (theo MarketSpeaker và Gate.com 25/11): tăng 0,25 điểm % 97,8%, giữ nguyên 2,2%, tăng 0,5 điểm % 0%. Một số bản tin cùng ngày ghi 98,1% sau PCE (chưa đọc được trang). Các lần đọc trước: ~90%/10% tăng 0,25/0,5 điểm % (19/11), 88,8%/11,2% (11/11).",
+      "basis_en": "CME FedWatch snapshot of 25 Nov 2026, 6:30 a.m. US Central (12:30 UTC), taken before the October PCE release (relayed by MarketSpeaker and Gate.com, 25 Nov): 25bp hike 97.8%, hold 2.2%, 50bp hike 0%. Some same-day reports give 98.1% after PCE (pages not read). Earlier readings: ~90%/10% for 25bp/50bp (19 Nov), 88.8%/11.2% (11 Nov).",
+      "reading_date": "2026-11-25",
+      "relay": "MarketSpeaker 25/11/2026; Gate.com news 25/11/2026"
      },
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
@@ -16921,15 +17313,17 @@
      "time_ict": "2027-01-28T02:00",
      "sep": false,
      "forecast": {
-      "action": "hold",
-      "prob_pct": 76,
-      "hike_prob_pct": 24,
+      "action": "hike",
+      "prob_pct": 58.4,
+      "hike_prob_pct": 58.4,
       "range": [
-       4.0,
-       4.25
+       4.25,
+       4.5
       ],
-      "basis_vi": "Định giá OIS (rateprobability.com), 09/11/2026: 24% khả năng tăng tiếp",
-      "basis_en": "OIS pricing (rateprobability.com), 09 Nov 2026: 24% odds of a further hike"
+      "basis_vi": "CME FedWatch theo Gate.com 25/11/2026: đến cuộc họp tháng 1/2027, xác suất tổng cộng tăng 0,5 điểm % (tức tăng cả tháng 12 và tháng 1, lên 4,25–4,50%) là 58,4%, tăng tổng cộng 0,25 điểm % (giữ ở 4,00–4,25% trong tháng 1) là 40,7%. Không ghi giờ đọc. Giảm so với 73% (Finwire 19/11).",
+      "basis_en": "CME FedWatch as relayed by Gate.com, 25 Nov 2026: by the January 2027 meeting, 58.4% odds of a cumulative 50bp of hikes (December and January, to 4.25–4.50%) and 40.7% of a cumulative 25bp (hold at 4.00–4.25% in January). No reading time given. Down from 73% (Finwire, 19 Nov).",
+      "reading_date": "2026-11-25",
+      "relay": "Gate.com news 25/11/2026"
      },
      "tentative": true,
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -16942,14 +17336,15 @@
      "sep": true,
      "forecast": {
       "action": "hold",
-      "prob_pct": 63,
-      "hike_prob_pct": 37,
+      "prob_pct": null,
+      "hike_prob_pct": null,
       "range": [
-       4.0,
-       4.25
+       4.25,
+       4.5
       ],
-      "basis_vi": "Định giá OIS (rateprobability.com), 09/11/2026: 37% khả năng tăng tiếp",
-      "basis_en": "OIS pricing (rateprobability.com), 09 Nov 2026: 37% odds of a further hike"
+      "basis_vi": "Chưa tìm được xác suất thị trường cho tháng 3/2027 sau đợt định giá lại (CPI Mỹ 11/11, biên bản FOMC 18/11); điểm này đặt ở mức mà định giá tháng 12 và tháng 1 hàm ý, không phải một dự báo riêng. Số OIS ngày 09/11 (37% tăng tiếp từ 4,00–4,25%) đã cũ. JPMorgan, Deutsche Bank và BofA dự báo tăng lần thứ ba vào tháng 3 lên 4,50–4,75% (Finwire 19/11): đó là dự báo của ngân hàng, không phải xác suất thị trường.",
+      "basis_en": "No market probability for March 2027 was found after the repricing (US CPI on 11 Nov, FOMC minutes on 18 Nov); this point sits at the level implied by December and January pricing and is not a separate forecast. The 9 Nov OIS reading (37% further hike from 4.00–4.25%) is out of date. JPMorgan, Deutsche Bank and BofA forecast a third hike in March to 4.50–4.75% (Finwire, 19 Nov): bank forecasts, not market odds.",
+      "reading_date": null
      },
      "tentative": true,
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
@@ -17018,7 +17413,12 @@
     "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "https://fred.stlouisfed.org/series/DFEDTARU",
-    "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
+    "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+    "https://www.gate.com/news/detail/BTC/will-the-fed-hike-rates-by-50-bps-in-december-what-signal-are-the-hawkish-25722964",
+    "https://247wallst.com/investing/2026/11/18/traders-now-see-a-95-chance-the-fed-hikes-rates-in-december/",
+    "https://finwire.io/news/economy-news/jpmorgan-joins-growing-wall-street-chorus-expecting-three-fed-rate-hikes-in-a-row",
+    "https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188",
+    "https://marketspeaker.com/briefs/december-fed-rate-hike-odds-98-percent-cme-fedwatch/"
    ]
   }
  }

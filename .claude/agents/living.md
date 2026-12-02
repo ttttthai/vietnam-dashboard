@@ -25,6 +25,12 @@ dearest (red) city per item, and shows `where · date · src` on hover — so ev
 | Weekly | Market prices (pork, vegetables, fish), eating out, clothing, personal care, LPG cylinder | Re-check a rotating subset |
 | Monthly / on decision | Electricity (EVN tariff), water (each city's tariff decision), internet and mobile plans, bus fares, parking, rent, preschool fees, public hospital fees | Check for a new decision or plan change; don't re-collect |
 
+Timing notes (Research, 2026-11-20; `data/research/release_calendar.json` series `fuel_price_period`, `lpg_monthly`,
+`retail_shelf_prices`, `numbeo_crowd`, `utility_tariffs`): fuel is new only after the Thursday 15:00 notice; LPG on
+the 1st; Numbeo once a week is enough and small samples jump (flag, do not read as a price move). Fuel here is the
+Petrolimex zone-1 list price; the ministries' ceiling can be a few dong higher (E5 18,576 vs 18,570): keep the
+label. A promotion ending is a return to list price: say so in the note.
+
 When a price changes: append the old value to `history` ({date: YYYY-MM-DD of the old price, city, value}),
 write the new value with its date, `where` and `src`, and bump `LIVING.as_of` and `_meta.as_of`.
 

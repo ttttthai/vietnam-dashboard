@@ -2,7 +2,7 @@
  "_meta": {
   "owner": "Society agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "qc": "QC/freshness run 2026-10-06; 2026-10-07 added tfr_2025 (6 provinces, excerpt-verified) and null *_2025 vital-rate keys per audit S03/S04; GRDP 9M-2026 for Điện Biên, Quảng Trị, Huế, Gia Lai rechecked - still not published as 9-month figures (null). Data status as of 7 Oct 2026.; 2026-10-09 (animation history, user request): POP_SERIES.age_sex single years 2017-2030, POP_SERIES.un_annual (31 Dec), POP_SERIES.nat_series 2017-2025 + POP_SERIES.targets, SOC_GRDP.*_series 2018-2025, WORLD_RANK.*.history / history_wpp / history_imf / history_wdi; 2026-10-10 (user request): SOC_GRDP 2018-2019 per capita for the 23 merged provinces and 2018-2019/2021-2023 GRDP levels + population for all 34 (old-63 sum, NSO tables via GitHub mirror); WORLD_RANK.*.history_wb (WDI 2017-latest) for 11 demographic/size indicators; 2026-10-14 (scheduled IMF WEO Oct-2026 refresh, approved 'imf: ok' 2026-10-10): WORLD_RANK.g_*.history_imf NOT refreshed - Oct-2026 database unreachable (imf.org blocked, no mirror); April-2026 values/ranks kept, vintage + refresh_status added; g_growth Oct-2026 press figures (8.4/7.5) logged as unverified, not used; 2026-11-06 (weekly run): nso.gov.vn, pxweb, api.worldbank.org and imf.org readable from this run. SOC_PROV_DATA *_2025 filled for all 34 from the NSO survey book; growth_9m complete for 34; POP_SERIES.gso moved to the NSO 2024-2074 projection (old kept in gso_2019); WORLD_RANK area/density to 2024; history_imf to WEO October 2026; WDI update of 2026-10-08 checked for all 15 indicators, no other Vietnam value or rank changed. PL.V03.01/02 last updated 18/08/2026 with 2024 Sơ bộ and 2025 Ước tính: Decree 13/2026 date for 2025 Sơ bộ (29/9/2026) not reflected in PX, values kept; 2026-11-06 (Narrator request): POP_SERIES.gso.long adds 2055, 2059, 2060, 2065, 2070, 2074 for all three scenarios; age_sex note updated to the NSO 2024-2074 projection; 2026-11-13 (weekly run, check-only outcome): WDI lastupdated 2026-11-11 (off-cycle) checked for all 15 WORLD_RANK indicators, no Vietnam value or rank changed (ranks recomputed among 217 WB economies, aggregates excluded); PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính, last updated 18/08/2026; no provincial 10M GRDP or new NSO population release; growth_9m 2026 unchanged; next due 29/11/2026 (Q4 + second full-year 2026 GRDP estimate)",
+  "qc": "QC/freshness run 2026-10-06; 2026-10-07 added tfr_2025 (6 provinces, excerpt-verified) and null *_2025 vital-rate keys per audit S03/S04; GRDP 9M-2026 for Điện Biên, Quảng Trị, Huế, Gia Lai rechecked - still not published as 9-month figures (null). Data status as of 7 Oct 2026.; 2026-10-09 (animation history, user request): POP_SERIES.age_sex single years 2017-2030, POP_SERIES.un_annual (31 Dec), POP_SERIES.nat_series 2017-2025 + POP_SERIES.targets, SOC_GRDP.*_series 2018-2025, WORLD_RANK.*.history / history_wpp / history_imf / history_wdi; 2026-10-10 (user request): SOC_GRDP 2018-2019 per capita for the 23 merged provinces and 2018-2019/2021-2023 GRDP levels + population for all 34 (old-63 sum, NSO tables via GitHub mirror); WORLD_RANK.*.history_wb (WDI 2017-latest) for 11 demographic/size indicators; 2026-10-14 (scheduled IMF WEO Oct-2026 refresh, approved 'imf: ok' 2026-10-10): WORLD_RANK.g_*.history_imf NOT refreshed - Oct-2026 database unreachable (imf.org blocked, no mirror); April-2026 values/ranks kept, vintage + refresh_status added; g_growth Oct-2026 press figures (8.4/7.5) logged as unverified, not used; 2026-11-06 (weekly run): nso.gov.vn, pxweb, api.worldbank.org and imf.org readable from this run. SOC_PROV_DATA *_2025 filled for all 34 from the NSO survey book; growth_9m complete for 34; POP_SERIES.gso moved to the NSO 2024-2074 projection (old kept in gso_2019); WORLD_RANK area/density to 2024; history_imf to WEO October 2026; WDI update of 2026-10-08 checked for all 15 indicators, no other Vietnam value or rank changed. PL.V03.01/02 last updated 18/08/2026 with 2024 Sơ bộ and 2025 Ước tính: Decree 13/2026 date for 2025 Sơ bộ (29/9/2026) not reflected in PX, values kept; 2026-11-06 (Narrator request): POP_SERIES.gso.long adds 2055, 2059, 2060, 2065, 2070, 2074 for all three scenarios; age_sex note updated to the NSO 2024-2074 projection; 2026-11-13 (weekly run, check-only outcome): WDI lastupdated 2026-11-11 (off-cycle) checked for all 15 WORLD_RANK indicators, no Vietnam value or rank changed (ranks recomputed among 217 WB economies, aggregates excluded); PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính, last updated 18/08/2026; no provincial 10M GRDP or new NSO population release; growth_9m 2026 unchanged; next due 29/11/2026 (Q4 + second full-year 2026 GRDP estimate); 2026-11-20 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính and V02.02 still 2025 Sơ bộ; no provincial 10M GRDP or full-year 2026 estimate yet (due 29/11/2026). Added POP_SERIES.crvs from NSO's civil-registration report published 12/11/2026 (TFR 2025 1.66, SRB 110.1, CBR 11.5, CDR 5.5 on the registration basis; supplementary, official survey figures unchanged); 2026-11-27 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read one per call, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính (last updated 18/08/2026), V02.02 still 2025 Sơ bộ (20/08/2026); no NSO population release; Nghệ An People's Committee press estimate of full-year 2026 GRDP growth ~10.6% (26/11, congdankhuyenhoc.vn) not stored - pre-release local estimate, NSO Q4/full-year provincial figures due 29/11/2026",
   "sources": {
    "POP_SERIES.actual": "NSO PX V02.02 average population (2025 = Sơ bộ) https://pxweb.nso.gov.vn/pxweb/vi/D%c3%a2n%20s%e1%bb%91%20v%c3%a0%20lao%20%c4%91%e1%bb%99ng/D%c3%a2n%20s%e1%bb%91%20v%c3%a0%20lao%20%c4%91%e1%bb%99ng/V02.02.px/",
    "POP_SERIES.nat": "NSO PX V02.02/V02.08/V02.11/V02.15/V02.24, reference year 2024 (population change survey 1/4/2024)",
@@ -22,9 +22,10 @@
    "WORLD_RANK.*.history*": "pop: WDI via datahub GitHub mirror; tfr/life_exp/srb: UN WPP 2024 ranked over the 217 WB economies; g_*: IMF WEO October 2026 (DataMapper API, pulled 2026-11-06; april2026_ref keeps the previous vintage) (+ g_gdp WDI April-2026 mirror 2017-2023). density/urban: gap.",
    "SOC_GRDP.series_old63": "2018-2019 per capita for the 23 merged provinces (series_basis 'old63_sum') and grdp_bn_series / pop_avg_thousand_series 2018, 2019, 2021-2023 for all 34 (level_basis): for each of the 63 old provinces GRDP (bn VND, current prices) = NSO E03.12 GRDP per capita (mill. VND; 2018-2023 official) x NSO E02.03-07 average population (thous.), summed over the old provinces in series_old63_members (merger list = HC_KEY_MAP / NAME_FRAG_MAP in the page); per capita = summed GRDP / summed population. Source tables: NSO PX E03.12 and E02.03-07 (English PX; https://www.nso.gov.vn/en/px-web?pxid=E0312 , pxid=E0203-07), read from the GitHub mirror QuocAnhHo/Vietnam-socioeconomic-statistics (snapshot collected Sept 2026, values checked against source cells by the mirror) https://raw.githubusercontent.com/QuocAnhHo/Vietnam-socioeconomic-statistics/main/data/by_table/E0312.csv ; https://raw.githubusercontent.com/QuocAnhHo/Vietnam-socioeconomic-statistics/main/data/by_table/E0203-07.csv ; E03.12 values equal the NSO Vietnamese PX V03.12 cache (tools/build/grdp/o_V03.12.json, updated 2026-08-15) to 2 dp. Validation: the same method reproduces NSO's own 34-province per capita (PL.V03.02) for 2020-2025 within 0.01 mill. VND for all 34 and the 34-unit average population exactly; the 11 unmerged provinces' 2018-2019 values are identical. Cross-check, sum of 63 old-province GRDP vs NSO GDP (current prices, ECONFLOW.gdp.GDP): 2018 7,028,190 vs 7,009,042 bn (+0.27%); 2019 7,711,469 vs 7,707,200 bn (+0.06%); 2020 8,030,636 vs 8,044,386 bn (-0.17%); 2021 8,521,564 vs 8,487,476 bn (+0.40%); 2022 9,665,253 vs 9,621,372 bn (+0.46%); 2023 10,287,121 vs 10,319,059 bn (-0.31%); 2024 11,394,534 vs 11,510,329 bn (-1.01%); 2025 12,780,572 vs 12,847,571 bn (-0.52%). Growth 2018-2019 for merged provinces left null (needs constant-price levels; not interpolated).",
    "WORLD_RANK.history_wb": "Demographic/size rank timelines 2017-latest: World Bank WDI via GitHub mirrors (api.worldbank.org is blocked from the sandbox): Open Numbers ddf--open_numbers--world_development_indicators (created 2026-05-06; to 2024, area/density to 2023), datahub population.csv for SP.POP.TOTL (to 2025); 2025 points for urban/age65/dependency = held now (WDI API July 2026). Universe = the 217 WB economies used by now/prev; Puerto Rico and US Virgin Islands (missing from the Open Numbers mirror) placed from UN WPP 2024 / WDI values as described per indicator. All 22 held now/prev ranks reproduced. GDP indicators: history_imf (IMF WEO October 2026, 2017-2030, 2026+ projections, from 2026-11-06). Area and density 2024 points from the WDI API (update of 2026-10-08).",
-   "POP_SERIES.gso_2019": "PROJECTION, superseded. GSO/UNFPA Dự báo dân số Việt Nam 2019-2069 (Nov 2020), Biểu A.1, A.3 https://vietnam.unfpa.org/sites/default/files/pub-pdf/sach_dan_so_va_du_bao_dan_so_a4_vn_2106.pdf"
+   "POP_SERIES.gso_2019": "PROJECTION, superseded. GSO/UNFPA Dự báo dân số Việt Nam 2019-2069 (Nov 2020), Biểu A.1, A.3 https://vietnam.unfpa.org/sites/default/files/pub-pdf/sach_dan_so_va_du_bao_dan_so_a4_vn_2106.pdf",
+   "POP_SERIES.crvs": "SUPPLEMENTARY, registration basis. NSO, Báo cáo quốc gia về đăng ký và thống kê hộ tịch năm 2025 (published 12/11/2026) https://www.nso.gov.vn/wp-content/uploads/2026/11/BCQG-ve-DK-va-thong-ke-ho-tich-1.pdf ; https://www.nso.gov.vn/?p=62951 . Incomplete coverage (births 83.9%, deaths 91.4% in 2025); does not replace the survey-based official figures."
   },
-  "as_of": "2026-11-13"
+  "as_of": "2026-11-27"
  },
  "SOC_PROV_DATA": {
   "Tuyên Quang": {
@@ -2401,6 +2402,225 @@
     "65+": 18.81
    },
    "source": "PROJECTION, superseded. GSO/UNFPA Dự báo dân số Việt Nam 2019-2069 (Nov 2020), Biểu A.1, A.3 https://vietnam.unfpa.org/sites/default/files/pub-pdf/sach_dan_so_va_du_bao_dan_so_a4_vn_2106.pdf"
+  },
+  "crvs": {
+   "label": "Civil-registration (hộ tịch) vital statistics - SUPPLEMENTARY, not the official series",
+   "basis": "Computed by NSO from the Ministry of Justice electronic civil registration database. Registration is incomplete (births 83.9%, deaths 91.4% of survey-estimated events in 2025), so TFR/CBR/CDR are biased low; NSO states these figures can differ from, and do not replace, the official sample-survey figures (POP_SERIES.nat / nat_latest: TFR 2025 = 1.93). Do not mix into nat_series.",
+   "published": "2026-11-12",
+   "year": 2025,
+   "tfr": {
+    "2021": null,
+    "2022": 1.62,
+    "2023": 1.86,
+    "2024": 1.84,
+    "2025": 1.66
+   },
+   "cbr": {
+    "2021": 13.9,
+    "2022": null,
+    "2023": null,
+    "2024": null,
+    "2025": 11.5
+   },
+   "cdr": {
+    "2021": 5.6,
+    "2022": 6.1,
+    "2023": 5.3,
+    "2024": 5.4,
+    "2025": 5.5
+   },
+   "srb": {
+    "2021": 109.5,
+    "2022": 109.5,
+    "2023": 109.7,
+    "2024": 110.7,
+    "2025": 110.1
+   },
+   "birth_reg_completeness_pct": {
+    "2021": 88.2,
+    "2022": 79.9,
+    "2023": 94.8,
+    "2024": 96.6,
+    "2025": 83.9
+   },
+   "death_reg_completeness_pct": {
+    "2025": 91.4
+   },
+   "births_registered_2025": 1172300,
+   "deaths_registered_2025": 566649,
+   "region_2025": {
+    "Trung du và miền núi phía Bắc": {
+     "cbr": 12.2,
+     "tfr": 1.97
+    },
+    "Đồng bằng sông Hồng": {
+     "cbr": 11.5,
+     "tfr": 1.78
+    },
+    "Bắc Trung Bộ": {
+     "cbr": 13.0,
+     "tfr": 2.0
+    },
+    "Duyên hải Nam Trung Bộ và Tây Nguyên": {
+     "cbr": 12.9,
+     "tfr": 1.87
+    },
+    "Đông Nam Bộ": {
+     "cbr": 10.5,
+     "tfr": 1.25
+    },
+    "Đồng bằng sông Cửu Long": {
+     "cbr": 9.4,
+     "tfr": 1.48
+    }
+   },
+   "prov_2025": {
+    "Tuyên Quang": {
+     "cbr": 12.8,
+     "tfr": 2.07
+    },
+    "Cao Bằng": {
+     "cbr": 10.7,
+     "tfr": 1.83
+    },
+    "Lai Châu": {
+     "cbr": 15.1,
+     "tfr": 1.95
+    },
+    "Lào Cai": {
+     "cbr": 12.7,
+     "tfr": 1.94
+    },
+    "Thái Nguyên": {
+     "cbr": 10.9,
+     "tfr": 1.79
+    },
+    "Điện Biên": {
+     "cbr": 17.5,
+     "tfr": 2.5
+    },
+    "Lạng Sơn": {
+     "cbr": 8.5,
+     "tfr": 1.56
+    },
+    "Sơn La": {
+     "cbr": 13.4,
+     "tfr": 2.09
+    },
+    "Phú Thọ": {
+     "cbr": 11.5,
+     "tfr": 1.96
+    },
+    "Bắc Ninh": {
+     "cbr": 10.1,
+     "tfr": 1.35
+    },
+    "Quảng Ninh": {
+     "cbr": 12.1,
+     "tfr": 1.88
+    },
+    "Hà Nội": {
+     "cbr": 14.9,
+     "tfr": 2.1
+    },
+    "Hải Phòng": {
+     "cbr": 9.4,
+     "tfr": 1.58
+    },
+    "Hưng Yên": {
+     "cbr": 9.8,
+     "tfr": 1.79
+    },
+    "Ninh Bình": {
+     "cbr": 8.4,
+     "tfr": 1.76
+    },
+    "Thanh Hóa": {
+     "cbr": 11.6,
+     "tfr": 1.99
+    },
+    "Nghệ An": {
+     "cbr": 14.6,
+     "tfr": 2.09
+    },
+    "Hà Tĩnh": {
+     "cbr": 11.5,
+     "tfr": 1.95
+    },
+    "Quảng Trị": {
+     "cbr": 12.8,
+     "tfr": 1.97
+    },
+    "Huế": {
+     "cbr": 14.7,
+     "tfr": 2.04
+    },
+    "Đà Nẵng": {
+     "cbr": 13.0,
+     "tfr": 1.69
+    },
+    "Quảng Ngãi": {
+     "cbr": 11.5,
+     "tfr": 1.7
+    },
+    "Gia Lai": {
+     "cbr": 13.7,
+     "tfr": 2.08
+    },
+    "Đắk Lắk": {
+     "cbr": 14.9,
+     "tfr": 2.34
+    },
+    "Khánh Hòa": {
+     "cbr": 13.5,
+     "tfr": 1.86
+    },
+    "Lâm Đồng": {
+     "cbr": 11.0,
+     "tfr": 1.6
+    },
+    "Đồng Nai": {
+     "cbr": 9.5,
+     "tfr": 1.21
+    },
+    "Tây Ninh": {
+     "cbr": 6.2,
+     "tfr": 0.87
+    },
+    "TP. Hồ Chí Minh": {
+     "cbr": 11.8,
+     "tfr": 1.32
+    },
+    "Đồng Tháp": {
+     "cbr": 8.2,
+     "tfr": 1.29
+    },
+    "An Giang": {
+     "cbr": 10.2,
+     "tfr": 1.74
+    },
+    "Vĩnh Long": {
+     "cbr": 7.5,
+     "tfr": 1.25
+    },
+    "Cần Thơ": {
+     "cbr": 11.2,
+     "tfr": 1.71
+    },
+    "Cà Mau": {
+     "cbr": 9.7,
+     "tfr": 1.4
+    }
+   },
+   "prov_2025_note": "Biểu 6, by place where the birth occurred (nơi xảy ra sự kiện), registered births only; province code of birthplace missing for many records, so provincial values are distorted (e.g. Tây Ninh 0.87, Hà Nội 2.10) and are NOT comparable with SOC_PROV_DATA.tfr / tfr_2025 (survey, by residence). Held for reference; not for the fertility strip.",
+   "units": {
+    "tfr": "children per woman",
+    "cbr": "registered live births per 1,000",
+    "cdr": "registered deaths per 1,000",
+    "srb": "boys per 100 girls among registered births"
+   },
+   "note": "TFR 2021 and CBR 2022-2024 appear only in charts (Hình 2.15, 2.16) and are left null; the text says CBR 2025 is 1.5 points below 2024. Read from the PDF text 2026-11-20: sections 2.5, 2.7, 3.4, Biểu 1.1, 2.5, 6, 9, 22.",
+   "source": "NSO, Báo cáo quốc gia về đăng ký và thống kê hộ tịch năm 2025 (12/11/2026) https://www.nso.gov.vn/wp-content/uploads/2026/11/BCQG-ve-DK-va-thong-ke-ho-tich-1.pdf ; summary https://www.nso.gov.vn/wp-content/uploads/2026/11/Thong-tin-tom-tat_ho-tich.pdf ; press release https://www.nso.gov.vn/?p=62951"
   }
  },
  "SOC_GRDP": {

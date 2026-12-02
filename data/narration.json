@@ -1,8 +1,8 @@
 {
  "_meta": {
   "owner": "Narrator agent",
-  "as_of": "2026-11-13",
-  "note": "Film scripts for \"Watch as a film\": the cross-tab overview and one film per tab. Full refresh after the FOMC meeting of 27–28 Oct 2026 (the Fed's 28 Oct hold at 3.75–4.00% entered the dashboard data on 2026-11-01 and is narrated in the Fed scenes; next FOMC 8–9 Dec 2026). Every figure is from data/*.json, strategy_directives.json or the page's own rendered text (data/research/story_map*.json); src names the origin. Check with tools/qa/narration_check.py --figs, embed with tools/build/embed_data.py narration. 2026-11-01: Policies tab merged into Financial system; money scenes retargeted to tab banks and the money film appended to the banks film. 2026-11-01: NA session close corrected to 21 Nov 2026 (phase 2 20–21 Nov; reserve 23 Nov). 2026-11-01: invest film rewritten for the revamped Stock Market tab (industries first: overview, industries today, the race, revenue/profit/assets; short macro/forecast close); overview scene on #iv-st-gdp moved to chapter iv-st-macro. 2026-11-06 weekly review: strategic redirection of the overview arc (hook kept; second half reworked around the external balance, directed rate cuts, the 2027 price and tariff risks; geo scenes added; sim 7.08% removed from overview); tab films refreshed. geo-st-hero scenes are headline scenes because #gb-board and [data-gb-player] are not in story_map. 2026-11-13 weekly review: strategic redirection of the money arc (State Bank from defending the dong to buying dollars: ~50 tn via the swap on 9/11, spot purchases at 25,500 Mon/Wed from 11/11; Fed December rise priced at 88.8%) and the 2027 plan and budget moved from proposal to law; stale items fixed (central 25,623, Brent 92.76, diesel 26,820, Section 301 IP deadline 28/02/2027, Japan visit past). story_map.py could not run (no server on 8002); targets checked against the 2026-11-08 story_map."
+  "as_of": "2026-11-27",
+  "note": "Film scripts for \"Watch as a film\": the cross-tab overview and one film per tab. Full refresh after the FOMC meeting of 27–28 Oct 2026 (the Fed's 28 Oct hold at 3.75–4.00% entered the dashboard data on 2026-11-01 and is narrated in the Fed scenes; next FOMC 8–9 Dec 2026). Every figure is from data/*.json, strategy_directives.json or the page's own rendered text (data/research/story_map*.json); src names the origin. Check with tools/qa/narration_check.py --figs, embed with tools/build/embed_data.py narration. 2026-11-01: Policies tab merged into Financial system; money scenes retargeted to tab banks and the money film appended to the banks film. 2026-11-01: NA session close corrected to 21 Nov 2026 (phase 2 20–21 Nov; reserve 23 Nov). 2026-11-01: invest film rewritten for the revamped Stock Market tab (industries first: overview, industries today, the race, revenue/profit/assets; short macro/forecast close); overview scene on #iv-st-gdp moved to chapter iv-st-macro. 2026-11-06 weekly review: strategic redirection of the overview arc (hook kept; second half reworked around the external balance, directed rate cuts, the 2027 price and tariff risks; geo scenes added; sim 7.08% removed from overview); tab films refreshed. geo-st-hero scenes are headline scenes because #gb-board and [data-gb-player] are not in story_map. 2026-11-13 weekly review: strategic redirection of the money arc (State Bank from defending the dong to buying dollars: ~50 tn via the swap on 9/11, spot purchases at 25,500 Mon/Wed from 11/11; Fed December rise priced at 88.8%) and the 2027 plan and budget moved from proposal to law; stale items fixed (central 25,623, Brent 92.76, diesel 26,820, Section 301 IP deadline 28/02/2027, Japan visit past). story_map.py could not run (no server on 8002); targets checked against the 2026-11-08 story_map. 2026-11-20 weekly review: MINOR (arc unchanged; NA votes of 20–21/11 had no results, nothing narrated as passed: '12 drafts scheduled, no results in the data'). Money scenes corrected from 'has bought dollars' to 'offered to buy at 25,500; no sale recorded through 13/11 (press); SBV has published no result'. Figures refreshed: central rate 25,656 (18/11, highest in the series drawn) and 25,646 (19/11); Fed December pricing about 90%/10% read 19/11; credit +13.26% to 13/11 (one press source, about 21 quadrillion), 1.74 points to the ~15% target; 2025 deficit final 3.1%; Brent 93.14 (17/11), fifth petrol cut 19/11 (ceilings E5 18,576, diesel 26,347); public investment about 730 tn to 12/11 (75.3% on its own base); OMO about 98.5 tn after 18/11; tracked documents 145/139/19. Closes rebuilt (past dates dropped; G20 14–15/12, truce 10/1/2027, Securities Law 1/3/2027 added). story_map.py could not run (Playwright not installed); ids unchanged per Ed. 2026-11-27 weekly review: STRATEGIC REDIRECTION of the overview's second half. New external pivot: USTR's Section 301 proposal of 25/11 (up to 35%, 20% with a deal; highest of 14; 159.4 bn exports to the US in 10M; 2,121 exempt lines; hearing 25/1/2027, final by 11/3/2027) opens 'where it is heading' with the US-deficit scene moved after it; the VN-Index ~1,630 (26/11, provisional) only as dated text (no chart carries it). Law reset narrated as done: 15 tracked passed, 5 drafts left (2 not passed), 38 laws / 18 resolutions per press; land/housing/RE in force 1/7/2027, tax amendments 1/1/2027 (Budget Law date not voiced: not settled). Money thread: SBV from draining to net injecting (>40 tn 23–26/11, ~127 tn outstanding; ON 4.9%); central 25,676 (26/11, chart end), 25,679 (25/11) 'highest in our series'; Fed Dec +25bp 97.8% (read 25/11). Close rebuilt around three tests: the five reliefs lapsing 31/12 (8% VAT, zero fuel env tax, 0% fuel import duty, 50% cut in 46 fees, fuel VAT-declaration exemption), US tariffs by 11/3/2027, Q4 GDP 3/1/2027. Party film rewritten (votes done); banks, econ, invest, sim, social refreshed. story_map.py could not run (Playwright missing); only existing chapter/chart ids used. Overview trimmed to 40 scenes: Q2 balance of payments, FDI pledges, easing/tightening count, reserves and bank-health scenes left to their tab films."
  },
  "NARRATION": {
   "films": {
@@ -495,51 +495,6 @@
      },
      {
       "tab": "econ",
-      "chap": "st-bop",
-      "target": "#st-sankey",
-      "k": {
-       "vi": "KINH TẾ · QUÝ HAI",
-       "en": "ECONOMY · THE SECOND QUARTER"
-      },
-      "vi": "Theo số của Ngân hàng Nhà nước do Thời báo Tài chính đưa tin, quý hai năm 2026 thâm hụt vãng lai 11,1 tỷ USD. Cán cân tổng thể chỉ dương 0,1 tỷ, nhờ khoản sai số và bỏ sót dương 9,3 tỷ; thiếu khoản chưa xác định đó, cán cân sẽ âm.",
-      "en": "On State Bank figures, as reported by Thời báo Tài chính, the second quarter of 2026 ran a current-account deficit of 11.1 billion dollars. The overall balance was just plus 0.1 billion, thanks to plus 9.3 billion of errors and omissions; without that unidentified item it would have been negative.",
-      "play": false,
-      "src": "story_map econ st-bop headline and note; data/economy.json ECONFLOW.bop.quarterly (Q2-2026 CA -11.1, E&O +9.283, overall +0.081). Only source: Thời báo Tài chính Việt Nam 04/11/2026 attributing to the SBV; SBV table not seen, so narrated \"as reported\"; \"record\" retracted by Economy.",
-      "figs": [
-       {
-        "v": {
-         "vi": "âm 11,1 tỷ USD",
-         "en": "minus 11.1 bn USD"
-        },
-        "l": {
-         "vi": "vãng lai, quý 2/2026 (theo báo chí)",
-         "en": "current account, Q2 2026 (as reported)"
-        }
-       },
-       {
-        "v": {
-         "vi": "+0,1 tỷ USD",
-         "en": "+0.1 bn USD"
-        },
-        "l": {
-         "vi": "cán cân tổng thể, quý 2/2026",
-         "en": "overall balance, Q2 2026"
-        }
-       },
-       {
-        "v": {
-         "vi": "+9,3 tỷ USD",
-         "en": "+9.3 bn USD"
-        },
-        "l": {
-         "vi": "sai số và bỏ sót, quý 2/2026",
-         "en": "errors and omissions, Q2 2026"
-        }
-       }
-      ]
-     },
-     {
-      "tab": "econ",
       "chap": "st-inv",
       "target": "#st-inv-area",
       "k": {
@@ -592,40 +547,6 @@
        }
       ],
       "src": "story_map econ st-inv headline and note"
-     },
-     {
-      "tab": "econ",
-      "chap": "st-inv",
-      "target": "#ec-fdireg",
-      "k": {
-       "vi": "KINH TẾ · LỜI HỨA VÀ NHÀ MÁY",
-       "en": "ECONOMY · PLEDGES AND FACTORIES"
-      },
-      "vi": "Vốn nước ngoài đăng ký tăng vọt: 54,9 tỷ USD trong mười tháng, tăng 74,0%. Giải ngân chậm hơn nhiều: 24,1 tỷ, tăng 13,1%. Đăng ký là lời hứa; giải ngân là nhà máy được xây qua nhiều năm.",
-      "en": "Foreign investment pledges have surged: 54.9 billion dollars in ten months, up 74.0%. Disbursement is far slower: 24.1 billion, up 13.1%. A registration is a promise; a disbursement is a factory built over years.",
-      "figs": [
-       {
-        "v": {
-         "vi": "54,9 tỷ USD · +74,0%",
-         "en": "54.9 bn USD · +74.0%"
-        },
-        "l": {
-         "vi": "FDI đăng ký, mười tháng 2026",
-         "en": "registered FDI, ten months of 2026"
-        }
-       },
-       {
-        "v": {
-         "vi": "24,1 tỷ USD · +13,1%",
-         "en": "24.1 bn USD · +13.1%"
-        },
-        "l": {
-         "vi": "FDI giải ngân, mười tháng 2026",
-         "en": "disbursed FDI, ten months of 2026"
-        }
-       }
-      ],
-      "src": "story_map econ st-inv note (10M-2026 FDI); data/economy.json ECON_OFFICIAL.ytd_latest"
      },
      {
       "tab": "econ",
@@ -887,36 +808,119 @@
       "chap": "pg-st-pipe",
       "target": "#pg-st-drafts",
       "k": {
-       "vi": "CHÍNH TRỊ · ĐANG DIỄN RA",
-       "en": "POLITICS · UNDER WAY NOW"
+       "vi": "CHÍNH TRỊ · KỲ HỌP KHÉP LẠI",
+       "en": "POLITICS · THE SESSION CLOSES"
       },
-      "vi": "Quốc hội đang ở kỳ họp thứ hai của nhiệm kỳ mới. Ngày 7 và 9 tháng Mười Một, Quốc hội đã thông qua kế hoạch kinh tế – xã hội và dự toán ngân sách năm 2027. Vẫn chờ biểu quyết là Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản sửa đổi, cùng nhiều dự thảo khác.",
-      "en": "The National Assembly is in the second session of its new term. On November 7 and 9 it passed the 2027 socio-economic plan and the 2027 budget. Still awaiting a vote are the amended Land, Housing and Real Estate Business laws, among other drafts.",
+      "vi": "Kỳ họp thứ hai của Quốc hội khóa 16 bế mạc ngày 21 tháng Mười Một. Trong danh sách dashboard theo dõi, 15 văn bản đã được thông qua: 13 dự thảo ngày 20 và 21, cùng kế hoạch và dự toán năm 2027 ngày 7 và 9. Còn 5 dự thảo, 2 trong số đó chưa được thông qua tại kỳ họp.",
+      "en": "The 16th National Assembly's second session closed on November 21. Of the documents the dashboard tracks, 15 were passed: 13 drafts on the 20th and 21st, plus the 2027 plan and budget on the 7th and 9th. 5 drafts remain; 2 of them were not passed at the session.",
       "big": true,
       "play": false,
+      "src": "rendered pg-st-pipe chapter 5 headline (Ed 2026-11-27: 'Kỳ họp thứ 2 thông qua 15 văn bản trong danh sách theo dõi; còn 5 dự thảo, 2 trong đó chưa được thông qua'); strategy_directives.json: 13 DT-* adopted 20–21/11 + DT-NQ-KTXH-2027 (07/11) + DT-NQ-DTNSNN-2027 (09/11); remaining drafts CNVH, NHANTAI (not passed), KHCN, XANGDAU, DAUKHI decrees (Strategy answer 2026-11-27).",
       "figs": [
        {
         "v": {
-         "vi": "7/11/2026",
-         "en": "7 Nov 2026"
+         "vi": "21/11/2026",
+         "en": "21 Nov 2026"
         },
         "l": {
-         "vi": "thông qua kế hoạch KT-XH 2027",
-         "en": "2027 socio-economic plan passed"
+         "vi": "bế mạc kỳ họp thứ hai",
+         "en": "second session closes"
         }
        },
        {
         "v": {
-         "vi": "9/11/2026",
-         "en": "9 Nov 2026"
+         "vi": "khóa 16",
+         "en": "16th"
         },
         "l": {
-         "vi": "thông qua dự toán ngân sách 2027",
-         "en": "2027 budget passed"
+         "vi": "Quốc hội",
+         "en": "National Assembly"
+        }
+       },
+       {
+        "v": {
+         "vi": "15 văn bản",
+         "en": "15 documents"
+        },
+        "l": {
+         "vi": "được thông qua, trong danh sách theo dõi",
+         "en": "passed, among those tracked"
+        }
+       },
+       {
+        "v": {
+         "vi": "13 dự thảo · 20–21/11",
+         "en": "13 drafts · 20–21 Nov"
+        },
+        "l": {
+         "vi": "thông qua cuối kỳ họp",
+         "en": "passed at the session's end"
+        }
+       },
+       {
+        "v": {
+         "vi": "7/11 · 9/11",
+         "en": "7 Nov · 9 Nov"
+        },
+        "l": {
+         "vi": "kế hoạch và dự toán 2027",
+         "en": "2027 plan and budget"
+        }
+       },
+       {
+        "v": {
+         "vi": "còn 5 dự thảo · 2 chưa thông qua",
+         "en": "5 drafts left · 2 not passed"
+        },
+        "l": {
+         "vi": "sau kỳ họp",
+         "en": "after the session"
         }
        }
-      ],
-      "src": "strategy_directives.json DT-NQ-KTXH-2027 (adopted 07/11/2026, 467/469) and DT-NQ-DTNSNN-2027 (adopted 09/11/2026); party_direction.next (phase 2 votes incl. Land, Housing). Draft counts (20/17) dropped: story_map could not be rebuilt this week and two drafts became adopted."
+      ]
+     },
+     {
+      "tab": "party",
+      "chap": "pg-st-pipe",
+      "k": {
+       "vi": "CHÍNH TRỊ · LUẬT MỚI",
+       "en": "POLITICS · NEW LAWS"
+      },
+      "vi": "Trong số đó có Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản sửa đổi, có hiệu lực từ ngày 1 tháng Bảy năm 2027. Luật sửa đổi ba luật thuế có hiệu lực từ ngày 1 tháng Một năm 2027. Theo báo chí, cả kỳ họp thông qua 38 luật và 18 nghị quyết.",
+      "en": "Among them: the amended Land, Housing and Real Estate Business laws, in force from July 1, 2027. The law amending three tax laws takes effect on January 1, 2027. Press reports put the whole session at 38 laws and 18 resolutions.",
+      "src": "strategy_directives.json DT-LUAT-DATDAI-2026 (47/2026/QH16, eff 2027-07-01), DT-LUAT-NHAO-2026, DT-LUAT-KDBDS-2026 (eff 2027-07-01), DT-LUAT-THUE-2026 (20/11, 475/477, eff 2027-01-01); 38 laws / 18 resolutions per press (Strategy answer: 'theo báo chí'). Budget Law date not voiced (01/01 vs 01/3/2027 not settled against the full text).",
+      "figs": [
+       {
+        "v": {
+         "vi": "1/7/2027",
+         "en": "1 Jul 2027"
+        },
+        "l": {
+         "vi": "đất đai, nhà ở, kinh doanh bất động sản có hiệu lực",
+         "en": "land, housing, real-estate laws in force"
+        }
+       },
+       {
+        "v": {
+         "vi": "ba luật thuế · 1/1/2027",
+         "en": "three tax laws · 1 Jan 2027"
+        },
+        "l": {
+         "vi": "luật sửa đổi có hiệu lực",
+         "en": "amending law in force"
+        }
+       },
+       {
+        "v": {
+         "vi": "38 luật · 18 nghị quyết",
+         "en": "38 laws · 18 resolutions"
+        },
+        "l": {
+         "vi": "cả kỳ họp, theo báo chí",
+         "en": "whole session, per the press"
+        }
+       }
+      ]
      },
      {
       "tab": "banks",
@@ -965,69 +969,14 @@
      },
      {
       "tab": "banks",
-      "chap": "pol-st-moves",
-      "target": "#pol-st-div",
-      "k": {
-       "vi": "CHÍNH SÁCH · NỚI HAY THẮT",
-       "en": "POLICY · EASE OR TIGHTEN"
-      },
-      "vi": "Lãi suất đứng yên, nhưng các nút vặn khác thì không. Từ 2015 có 132 lần nới lỏng và 29 lần thắt chặt. Riêng giai đoạn 2023 đến 2026, tài khóa nới 68 lần, tiền tệ 62 lần.",
-      "en": "The rate stood still; the other dials did not. Since 2015 there have been 132 easing moves and 29 tightening moves. Over 2023 to 2026 alone, fiscal policy eased 68 times and monetary policy 62.",
-      "big": true,
-      "figs": [
-       {
-        "v": {
-         "vi": "132",
-         "en": "132"
-        },
-        "l": {
-         "vi": "lần nới lỏng từ 2015",
-         "en": "easing moves since 2015"
-        }
-       },
-       {
-        "v": {
-         "vi": "29",
-         "en": "29"
-        },
-        "l": {
-         "vi": "lần thắt chặt từ 2015",
-         "en": "tightening moves since 2015"
-        }
-       },
-       {
-        "v": {
-         "vi": "68",
-         "en": "68"
-        },
-        "l": {
-         "vi": "lần nới tài khóa, 2023–2026",
-         "en": "fiscal easing moves, 2023–2026"
-        }
-       },
-       {
-        "v": {
-         "vi": "62",
-         "en": "62"
-        },
-        "l": {
-         "vi": "lần nới tiền tệ, 2023–2026",
-         "en": "monetary easing moves, 2023–2026"
-        }
-       }
-      ],
-      "src": "story_map money pol-st-moves headline and note"
-     },
-     {
-      "tab": "banks",
       "chap": "fs-st-hero",
       "target": "#fs-st-m2c",
       "k": {
        "vi": "TÀI CHÍNH · TIỀN NẰM Ở ĐÂU",
        "en": "FINANCE · WHERE THE MONEY IS"
       },
-      "vi": "Tiền ấy nằm ở đâu? Cứ 100 đồng trong tổng cung tiền thì khoảng 10 đồng là tiền mặt, còn lại là tiền gửi ngân hàng. Dư nợ tín dụng hơn 20,8 triệu tỷ đồng, tăng 11,94% từ đầu năm, tính đến ngày 26 tháng Mười. Tín dụng bằng khoảng 146% GDP năm 2025.",
-      "en": "Where is that money? Of every 100 dong in the money supply, about 10 are cash; the rest is bank deposits. Credit outstanding is over 20.8 quadrillion dong, up 11.94% this year as of October 26. Credit was about 146% of GDP in 2025.",
+      "vi": "Tiền ấy nằm ở đâu? Cứ 100 đồng trong tổng cung tiền thì khoảng 10 đồng là tiền mặt, còn lại là tiền gửi ngân hàng. Dư nợ tín dụng khoảng 21 triệu tỷ đồng, tăng 13,26% từ đầu năm, tính đến ngày 13 tháng Mười Một, theo một nguồn báo chí. Tín dụng bằng khoảng 146% GDP năm 2025.",
+      "en": "Where is that money? Of every 100 dong in the money supply, about 10 are cash; the rest is bank deposits. Credit outstanding is about 21 quadrillion dong, up 13.26% this year as of November 13, according to one press source. Credit was about 146% of GDP in 2025.",
       "big": true,
       "figs": [
        {
@@ -1042,22 +991,22 @@
        },
        {
         "v": {
-         "vi": "> 20,8 triệu tỷ đồng",
-         "en": "> 20.8 quadrillion dong"
+         "vi": "≈ 21 triệu tỷ đồng",
+         "en": "≈ 21 quadrillion dong"
         },
         "l": {
-         "vi": "dư nợ tín dụng, 26/10/2026",
-         "en": "credit outstanding, 26 Oct 2026"
+         "vi": "dư nợ tín dụng, 13/11/2026, một nguồn",
+         "en": "credit outstanding, 13 Nov 2026, one source"
         }
        },
        {
         "v": {
-         "vi": "+11,94% · 26/10/2026",
-         "en": "+11.94% · 26 Oct 2026"
+         "vi": "+13,26% · 13/11/2026",
+         "en": "+13.26% · 13 Nov 2026"
         },
         "l": {
-         "vi": "từ đầu năm, tín dụng",
-         "en": "credit, year to date"
+         "vi": "tín dụng từ đầu năm, một nguồn báo chí",
+         "en": "credit, year to date, one press source"
         }
        },
        {
@@ -1071,7 +1020,7 @@
         }
        }
       ],
-      "src": "story_map banks fs-st-hero headline and dek; data/finance.json monthly T10/26 (cut-off 26/10, statement basis, single-sourced; not an end-month figure). Credit rose; never \"slowed\" (Research)."
+      "src": "data/finance.json flows Credit growth YTD (+13.26% to 13/11/2026, about 21 quadrillion; Deputy Governor Phạm Thanh Hà 18/11 via one outlet, Người Quan Sát; not a month-end figure; Finance 2026-11-20: never mix with the 26/10 pair 20.81 / 11.94%). Page: fs-st-hero dek and credit-target block show 13.26% (Ed 2026-11-20)."
      },
      {
       "tab": "banks",
@@ -1168,10 +1117,10 @@
        "vi": "TÀI CHÍNH · BA LỰC CẢN",
        "en": "FINANCE · THREE BRAKES"
       },
-      "vi": "Ba lực vẫn cản việc hạ lãi suất điều hành: lạm phát 5,09% tháng Mười; tín dụng tăng 16,69% so với cùng kỳ, số tháng Chín; và Fed, nâng lãi suất lên 3,75 đến 4% ngày 16 tháng Chín năm 2026, rồi giữ nguyên ngày 28 tháng Mười, chỉ thấp hơn lãi suất thị trường mở 0,50 điểm.",
-      "en": "Three forces still block a policy-rate cut: inflation of 5.09% in October; credit up 16.69% year on year in September; and the Fed, which raised its rate to 3.75 to 4% on September 16, 2026, then held it on October 28, just 0.50 points below the State Bank's open-market rate.",
+      "vi": "Ba lực vẫn cản việc hạ lãi suất điều hành: lạm phát 5,09% tháng Mười; tín dụng tăng 16,69% so với cùng kỳ, số tháng Chín; và Fed, giữ trần 4% ngày 28 tháng Mười. Thị trường đặt 97,8% khả năng Fed tăng thêm 0,25 điểm ngày 9 tháng Mười Hai; khi đó khoảng cách với lãi suất thị trường mở chỉ còn 0,25 điểm.",
+      "en": "Three forces still block a policy-rate cut: inflation of 5.09% in October; credit up 16.69% year on year in September; and the Fed, which held its upper bound at 4% on October 28. Markets put the odds of a further 0.25-point rise on December 9 at 97.8%; that would leave the gap to the open-market rate at just 0.25 points.",
       "play": false,
-      "src": "story_map banks fs-st-rates note (CPI +5.09% Oct 2026, OMO–Fed +0.50, credit +16.69% y/y at Sep); data/finance.json FINSYS fed_funds_upper and drivers fx_fed (16/9/2026 hike; 28/10/2026 hold).",
+      "src": "story_map banks fs-st-rates note (CPI 5.09% Oct, credit +16.69% y/y Sep); data/finance.json fed (28/10 hold at 3.75–4.00; Dec +25bp 97.8%, CME FedWatch 25/11 12:30 UTC, pre-PCE); data/geopolitics.json watch 2026-12-08 (a hike narrows the gap with the 4.5% OMO rate to 0.25 points). Fed decision announced 9/12 US time.",
       "figs": [
        {
         "v": {
@@ -1195,42 +1144,88 @@
        },
        {
         "v": {
-         "vi": "16/9/2026",
-         "en": "16 Sep 2026"
+         "vi": "4% · 28/10/2026",
+         "en": "4% · 28 Oct 2026"
         },
         "l": {
-         "vi": "Fed tăng lãi suất",
-         "en": "the Fed raises rates"
+         "vi": "trần lãi suất Fed, giữ nguyên",
+         "en": "Fed upper bound, held"
         }
        },
        {
         "v": {
-         "vi": "3,75–4%",
-         "en": "3.75–4%"
+         "vi": "97,8% · +0,25 điểm · 9/12",
+         "en": "97.8% · +0.25 points · 9 Dec"
         },
         "l": {
-         "vi": "biên độ lãi suất Fed, từ 16/9/2026",
-         "en": "Fed target range, from 16 Sep 2026"
+         "vi": "khả năng Fed tăng, CME FedWatch đọc 25/11",
+         "en": "odds of a Fed rise, CME FedWatch read 25 Nov"
         }
        },
        {
         "v": {
-         "vi": "28/10/2026",
-         "en": "28 Oct 2026"
+         "vi": "0,25 điểm",
+         "en": "0.25 points"
         },
         "l": {
-         "vi": "Fed giữ nguyên lãi suất",
-         "en": "the Fed holds"
+         "vi": "khoảng cách còn lại nếu Fed tăng",
+         "en": "gap left if the Fed rises"
+        }
+       }
+      ]
+     },
+     {
+      "tab": "banks",
+      "chap": "fs-st-money",
+      "target": "#fs-st-liq",
+      "k": {
+       "vi": "TÀI CHÍNH · ĐỔI CHIỀU THANH KHOẢN",
+       "en": "FINANCE · THE LIQUIDITY TURN"
+      },
+      "vi": "Cuối tháng Mười Một, Ngân hàng Nhà nước đổi chiều: sau một tuần hút tiền về, từ ngày 23 đến 26 họ bơm ròng hơn 40 nghìn tỷ đồng qua thị trường mở; dư nợ lên khoảng 127 nghìn tỷ. Dù vậy, lãi suất qua đêm vẫn lên 4,9% ngày 25 tháng Mười Một.",
+      "en": "In late November the State Bank turned around: after a week of draining money, from the 23rd to the 26th it injected a net of more than 40 trillion dong through open-market operations; the balance rose to about 127 trillion. Even so, the overnight rate climbed to 4.9% on November 25.",
+      "big": true,
+      "play": false,
+      "src": "data/finance.json why.drivers liquidity_interbank (net absorption wk 16–20/11; net injection from 23/11; outstanding 83,151 → 127,016 bn; ON 4.90 on 25/11); data/policy.json omo_rate history 2026-11-25. Finance answer 2026-11-27: say 'more than 40 trillion' and 'about 127 trillion', not 44.",
+      "figs": [
+       {
+        "v": {
+         "vi": "23–26/11/2026",
+         "en": "23–26 Nov 2026"
+        },
+        "l": {
+         "vi": "bơm ròng qua thị trường mở",
+         "en": "net injection via open-market operations"
         }
        },
        {
         "v": {
-         "vi": "0,50 điểm",
-         "en": "0.50 points"
+         "vi": "hơn 40 nghìn tỷ đồng",
+         "en": "more than 40 tn dong"
         },
         "l": {
-         "vi": "thị trường mở trừ trần Fed, 10/2026",
-         "en": "open-market rate minus Fed upper bound, Oct 2026"
+         "vi": "bơm ròng, 23–26/11",
+         "en": "net injection, 23–26 Nov"
+        }
+       },
+       {
+        "v": {
+         "vi": "≈ 127 nghìn tỷ",
+         "en": "≈ 127 tn"
+        },
+        "l": {
+         "vi": "dư nợ thị trường mở sau phiên 26/11",
+         "en": "open-market balance after 26 Nov"
+        }
+       },
+       {
+        "v": {
+         "vi": "4,9% · 25/11",
+         "en": "4.9% · 25 Nov"
+        },
+        "l": {
+         "vi": "lãi suất liên ngân hàng qua đêm",
+         "en": "overnight interbank rate"
         }
        }
       ]
@@ -1240,135 +1235,175 @@
       "chap": "fs-st-fx",
       "target": "#fs-st-band",
       "k": {
-       "vi": "TÀI CHÍNH · ĐỔI HƯỚNG TỶ GIÁ",
-       "en": "FINANCE · THE CURRENCY TURN"
+       "vi": "TÀI CHÍNH · TỶ GIÁ",
+       "en": "FINANCE · THE DONG"
       },
-      "vi": "Tháng Mười Một, Ngân hàng Nhà nước đổi hướng. Ngày 9 tháng Mười Một, theo Ngân hàng Nhà nước, gần 50 nghìn tỷ đồng đã được cung ứng qua hoán đổi đô la kỳ hạn 182 ngày. Từ ngày 11 tháng Mười Một, Ngân hàng Nhà nước mua đô la giao ngay giá 25.500 đồng, mỗi thứ Hai và thứ Tư. Ngày 12 tháng Mười Một, tỷ giá trung tâm là 25.623 đồng.",
-      "en": "In November the State Bank changed course. On November 9, it says, nearly 50 trillion dong went out through the 182-day dollar swap. Since November 11 it has bought dollars on the spot market at 25,500 dong, every Monday and Wednesday. On November 12 the central rate stood at 25,623.",
-      "big": true,
+      "vi": "Đồng tiền vẫn chịu sức ép. Tỷ giá trung tâm lên 25.679 đồng ngày 25 tháng Mười Một, cao nhất trong chuỗi số của dashboard, và 25.676 đồng ngày 26, điểm cuối trên biểu đồ. Giá liên ngân hàng vẫn cao hơn mức 25.500 đồng mà Ngân hàng Nhà nước chào mua đô la.",
+      "en": "The dong is still under pressure. The central rate reached 25,679 on November 25, the highest in the dashboard's series, and 25,676 on the 26th, the last point on the chart. The interbank rate stays above the 25,500 dong at which the State Bank offers to buy dollars.",
+      "play": true,
+      "src": "data/policy.json central_rate (25,679 on 25/11, highest in the series; 25,676 on 26/11 = current_value, end of #fs-st-band; Policy answer: not 'all-time record'); fx_intervention (bid 25,500; interbank 25,835 on 25/11; no SBV result after 13/11).",
       "figs": [
        {
         "v": {
-         "vi": "gần 50 nghìn tỷ đồng · 9/11/2026",
-         "en": "nearly 50 tn dong · 9 Nov 2026"
+         "vi": "25.679 · 25/11/2026",
+         "en": "25,679 · 25 Nov 2026"
         },
         "l": {
-         "vi": "cấp qua hoán đổi, theo Ngân hàng Nhà nước",
-         "en": "supplied via the swap, per the State Bank"
+         "vi": "tỷ giá trung tâm, cao nhất trong chuỗi",
+         "en": "central rate, highest in the series"
         }
        },
        {
         "v": {
-         "vi": "182 ngày",
-         "en": "182 days"
+         "vi": "25.676 · 26/11",
+         "en": "25,676 · 26 Nov"
         },
         "l": {
-         "vi": "kỳ hạn hoán đổi USD/VND",
-         "en": "USD/VND swap tenor"
+         "vi": "tỷ giá trung tâm, điểm cuối biểu đồ",
+         "en": "central rate, last point on the chart"
         }
        },
        {
         "v": {
-         "vi": "25.500 đồng/USD · từ 11/11/2026",
-         "en": "25,500 dong/USD · from 11 Nov 2026"
+         "vi": "25.500 đồng/USD",
+         "en": "25,500 dong/USD"
         },
         "l": {
-         "vi": "mua giao ngay, thứ Hai và thứ Tư",
-         "en": "spot purchases, Mon & Wed"
-        }
-       },
-       {
-        "v": {
-         "vi": "25.623 · 12/11/2026",
-         "en": "25,623 · 12 Nov 2026"
-        },
-        "l": {
-         "vi": "tỷ giá trung tâm",
-         "en": "central rate"
+         "vi": "giá chào mua của Ngân hàng Nhà nước",
+         "en": "State Bank's bid"
         }
        }
-      ],
-      "src": "data/finance.json flows swap note + sbv.operations (SBV Monetary Policy Dept deputy director, CafeF 11/11: 'gần 50 nghìn tỷ' on value date 9/11; stored value is the 48,798 bn cap); data/policy.json fx_intervention 2026-11-11 (spot USD 25,500 Mon/Wed, easing), central_rate 25,623 at 12/11/2026. Band chart #fs-st-band shows the POLICY fx_intervention events (Finance answer 2026-11-13)."
+      ]
      },
      {
-      "tab": "banks",
-      "chap": "fs-st-fx",
-      "target": "#fs-st-resm",
+      "tab": "geo",
+      "chap": "geo-st-hero",
       "k": {
-       "vi": "TÀI CHÍNH · LÁ CHẮN NGOẠI TỆ",
-       "en": "FINANCE · THE CURRENCY SHIELD"
+       "vi": "BÊN NGOÀI · CÚ SỐC THUẾ QUAN",
+       "en": "ABROAD · THE TARIFF SHOCK"
       },
-      "vi": "Đô la mua vào sẽ cộng vào dự trữ ngoại hối, một lá chắn mỏng hơn trước. Số dự trữ mới nhất là tháng Bảy năm 2026: 86,1 tỷ USD, thấp hơn 23% so với đỉnh 112,2 tỷ tháng Một năm 2022. Lượng đô la đã mua chưa được công bố.",
-      "en": "The dollars bought add to the reserves, a shield thinner than it was. The latest figure is July 2026: 86.1 billion dollars, 23% below the 112.2 billion peak of January 2022. How much has been bought is not yet published.",
-      "big": false,
+      "vi": "Rồi một cú sốc từ bên ngoài. Ngày 25 tháng Mười Một, Cơ quan Đại diện Thương mại Mỹ đề xuất thuế bổ sung theo Mục 301 tới 35% với hàng Việt Nam, cao nhất trong 14 nền kinh tế; mức này có thể còn 20% nếu hai bên ký hiệp định. Hôm sau, VN-Index đóng cửa quanh 1.630 điểm, số tạm tính.",
+      "en": "Then a shock from outside. On November 25 the US Trade Representative proposed extra Section 301 duties of up to 35% on Vietnamese goods, the highest of 14 economies; 20% if the two sides sign a deal. The next day the VN-Index closed around 1,630, a provisional figure.",
+      "big": true,
+      "src": "data/geopolitics.json headline, actors.us posture/vn_ties, event us-s301-overcap (25/11: up to 35%, 20% with a reciprocal deal, highest of 14; Geopolitics answer 2026-11-27: settled wording). data/finance.json market_6m week of 27/11 (VN-Index 1,629.68 on 26/11, provisional; Finance: −3.42% printed nowhere on the page, not voiced). Stacking on the 12.5% forced-labour duty unknown: not voiced.",
       "figs": [
        {
         "v": {
-         "vi": "86,1 tỷ USD",
-         "en": "86.1 bn USD"
+         "vi": "25/11/2026",
+         "en": "25 Nov 2026"
         },
         "l": {
-         "vi": "dự trữ ngoại hối, 7/2026",
-         "en": "FX reserves, Jul 2026"
+         "vi": "Mỹ công bố kết luận sơ bộ",
+         "en": "US preliminary finding"
         }
        },
        {
         "v": {
-         "vi": "−23%",
-         "en": "−23%"
+         "vi": "Mục 301 · tới 35%",
+         "en": "Section 301 · up to 35%"
         },
         "l": {
-         "vi": "so với đỉnh",
-         "en": "below the peak"
+         "vi": "thuế bổ sung đề xuất, Mục 301",
+         "en": "proposed extra duty, Section 301"
         }
        },
        {
         "v": {
-         "vi": "112,2 tỷ USD",
-         "en": "112.2 bn USD"
+         "vi": "14 nền kinh tế",
+         "en": "14 economies"
         },
         "l": {
-         "vi": "đỉnh dự trữ, 1/2022",
-         "en": "reserve peak, Jan 2022"
+         "vi": "Việt Nam cao nhất",
+         "en": "Vietnam highest"
+        }
+       },
+       {
+        "v": {
+         "vi": "20% nếu có hiệp định",
+         "en": "20% with a deal"
+        },
+        "l": {
+         "vi": "mức có điều kiện",
+         "en": "conditional rate"
+        }
+       },
+       {
+        "v": {
+         "vi": "≈ 1.630 điểm · 26/11",
+         "en": "≈ 1,630 points · 26 Nov"
+        },
+        "l": {
+         "vi": "VN-Index đóng cửa, tạm tính",
+         "en": "VN-Index close, provisional"
         }
        }
-      ],
-      "src": "story_map banks fs-st-fx headline (IMF series incl. gold; latest is July; Finance 2026-11-13: no reserves or purchase volume after July); data/finance.json sbv.operations 2026-11-11 value null."
+      ]
      },
      {
-      "tab": "banks",
-      "chap": "fs-st-safe",
-      "target": "#fs-st-npl",
+      "tab": "geo",
+      "chap": "geo-st-hero",
       "k": {
-       "vi": "TÀI CHÍNH · SỨC KHỎE NGÂN HÀNG",
-       "en": "FINANCE · BANK HEALTH"
+       "vi": "BÊN NGOÀI · VÌ SAO LÀ VIỆT NAM",
+       "en": "ABROAD · WHY VIETNAM"
       },
-      "vi": "Còn sức khỏe ngân hàng? Nợ xấu nội bảng 3,31% vào tháng Sáu năm 2026; bỏ ra năm ngân hàng yếu kém thì chỉ còn 1,51%. Phần lớn rủi ro nằm ở một nhóm nhỏ.",
-      "en": "And the banks' health? On-balance bad loans were 3.31% in June 2026; leave out the five weak banks and it is 1.51%. Much of the risk sits in a small group.",
-      "big": true,
+      "vi": "Vì sao là Việt Nam? Chín tháng đầu năm 2026, số liệu Mỹ ghi thâm hụt với Việt Nam gần 190 tỷ USD, lớn nhất thế giới; số liệu Việt Nam ghi xuất siêu 122,6 tỷ USD. Hai bên đo khác nhau, nhưng con số của Mỹ mới là con số Washington dùng.",
+      "en": "Why Vietnam? For January to September 2026, US data show a deficit with Vietnam of nearly 190 billion dollars, the largest in the world; Vietnamese data show a surplus of 122.6 billion. The two sides measure differently, but the US figure is the one Washington uses.",
+      "src": "data/geopolitics.json actors.us drivers[0] (US data ~190 bn 9M-2026, largest in the world), us-surplus-record (VN 122.6 bn 9M). IP-probe deadline moved to the watch scene.",
       "figs": [
        {
         "v": {
-         "vi": "3,31%",
-         "en": "3.31%"
+         "vi": "gần 190 tỷ USD",
+         "en": "nearly 190 bn USD"
         },
         "l": {
-         "vi": "nợ xấu nội bảng, 6/2026",
-         "en": "on-balance NPLs, Jun 2026"
+         "vi": "thâm hụt theo số liệu Mỹ, 9 tháng 2026",
+         "en": "deficit in US data, Jan–Sep 2026"
         }
        },
        {
         "v": {
-         "vi": "1,51%",
-         "en": "1.51%"
+         "vi": "122,6 tỷ USD",
+         "en": "122.6 bn USD"
         },
         "l": {
-         "vi": "không tính 5 ngân hàng yếu kém",
-         "en": "excluding the 5 weak banks"
+         "vi": "xuất siêu theo số liệu Việt Nam, 9 tháng 2026",
+         "en": "surplus in Vietnamese data, Jan–Sep 2026"
         }
        }
-      ],
-      "src": "story_map banks fs-st-safe headline"
+      ]
+     },
+     {
+      "tab": "geo",
+      "chap": "geo-st-hero",
+      "k": {
+       "vi": "BÊN NGOÀI · ĐIỀU GÌ BỊ ẢNH HƯỞNG",
+       "en": "ABROAD · WHAT IS AT STAKE"
+      },
+      "vi": "Mười tháng năm 2026, xuất khẩu sang Mỹ đạt 159,4 tỷ USD. Bản đề xuất miễn 2.121 dòng hàng, như linh kiện điện tử, bán dẫn, cà phê, chè, hồ tiêu; dệt may, da giày, đồ gỗ và điện tử lắp ráp thì chịu thuế. Hà Nội chọn đàm phán, không trả đũa.",
+      "en": "In ten months of 2026 exports to the US reached 159.4 billion dollars. The proposal exempts 2,121 tariff lines, among them electronic components, semiconductors, coffee, tea and pepper; garments, footwear, furniture and assembled electronics are exposed. Hanoi has chosen talks, not retaliation.",
+      "src": "data/geopolitics.json actors.us.vn_ties and event us-s301-overcap (159.4 bn 10M-2026; 2,121 HS 8-digit lines exempt; sectors named by MoIT), event vn-trade-response (26/11: talks, no retaliation).",
+      "figs": [
+       {
+        "v": {
+         "vi": "159,4 tỷ USD",
+         "en": "159.4 bn USD"
+        },
+        "l": {
+         "vi": "xuất khẩu sang Mỹ, mười tháng 2026",
+         "en": "exports to the US, ten months 2026"
+        }
+       },
+       {
+        "v": {
+         "vi": "2.121 dòng hàng",
+         "en": "2,121 tariff lines"
+        },
+        "l": {
+         "vi": "đề xuất miễn trừ",
+         "en": "proposed exemptions"
+        }
+       }
+      ]
      },
      {
       "tab": "party",
@@ -1378,8 +1413,8 @@
        "vi": "TƯƠNG LAI · MỤC TIÊU 2030",
        "en": "THE FUTURE · 2030 TARGET"
       },
-      "vi": "Giờ nhìn về phía trước. Đại hội 14 đặt mục tiêu tăng trưởng từ 10% mỗi năm giai đoạn 2026 đến 2030, sau mức bình quân 6,2% của giai đoạn 2021 đến 2025. Nếu cả năm 2026 bằng 9,01%, các năm 2027 đến 2030 cần khoảng 10,2% mỗi năm.",
-      "en": "Now, the road ahead. The 14th Congress set a growth target of 10% or more a year for 2026 to 2030, after an average of 6.2% over 2021 to 2025. If all of 2026 matches 9.01%, 2027 to 2030 needs about 10.2% a year.",
+      "vi": "Giờ nhìn về phía trước. Đại hội 14 đặt mục tiêu tăng trưởng từ 10% mỗi năm giai đoạn 2026 đến 2030, sau mức bình quân 6,2% của giai đoạn 2021 đến 2025. Nếu cả năm 2026 bằng 9,01%, các năm 2027 đến 2030 cần khoảng 10,2% mỗi năm, với một thị trường Mỹ đắt hơn.",
+      "en": "Now, the road ahead. The 14th Congress set a growth target of 10% or more a year for 2026 to 2030, after an average of 6.2% over 2021 to 2025. If all of 2026 matches 9.01%, 2027 to 2030 needs about 10.2% a year, with a dearer American market.",
       "big": true,
       "figs": [
        {
@@ -1770,102 +1805,59 @@
        "vi": "TƯƠNG LAI · GIÁ DẦU",
        "en": "THE FUTURE · OIL"
       },
-      "vi": "Bên ngoài biên giới, giá dầu đã hạ nhiệt. Brent từ 117,64 USD ngày 30 tháng Mười xuống 92,76 USD ngày 11 tháng Mười Một. Ngày 12 tháng Mười Một, giá xăng dầu trong nước giảm lần thứ hai liên tiếp: dầu diesel còn 26.820 đồng, xăng E5 còn 19.390 đồng một lít.",
-      "en": "Beyond the border, oil has cooled. Brent fell from 117.64 dollars on October 30 to 92.76 on November 11. On November 12 fuel prices at home were cut for the second time in a row: diesel to 26,820 dong a litre, E5 petrol to 19,390.",
+      "vi": "Giá dầu vẫn là ẩn số. Ngày 25 tháng Mười Một, eo biển Hormuz lại nóng; Brent hợp đồng tháng Hai đóng cửa 90,91 USD. Ngày 26, giá xăng trong nước giảm kỳ thứ sáu liên tiếp: giá trần E5 còn 18.391 đồng, diesel 24.965 đồng một lít. Quỹ bình ổn trích 1.400 đồng mỗi lít xăng để dành.",
+      "en": "Oil is still the unknown. On November 25 the Strait of Hormuz flared again; February Brent closed at 90.91 dollars. On the 26th petrol at home was cut for the sixth period in a row: the E5 ceiling is now 18,391 dong and diesel 24,965 dong a litre. The stabilisation fund set aside 1,400 dong a litre of petrol.",
       "big": true,
-      "src": "data/geopolitics.json oil_costs benchmark (Brent 92.76 settle 11/11, CNBC), me-iran-restraint (117.64 on 30/10), vn-fuel-nov (12/11 cut); data/living.json fuel (Petrolimex 12/11, second consecutive cut).",
+      "src": "data/geopolitics.json me-hormuz-25nov (Feb Brent 90.91 close 25/11; contract roll not compared with October), vn-fuel-26nov (ceilings E5 18,391, diesel 24,965; set-aside 1,400 petrol; six periods in a row); say 'ceiling' (Petrolimex list 18,390).",
       "figs": [
        {
         "v": {
-         "vi": "117,64 USD · 30/10/2026",
-         "en": "117.64 USD · 30 Oct 2026"
+         "vi": "25/11/2026",
+         "en": "25 Nov 2026"
         },
         "l": {
-         "vi": "giá dầu Brent",
-         "en": "Brent oil"
+         "vi": "Hormuz nóng lại",
+         "en": "Hormuz flares again"
         }
        },
        {
         "v": {
-         "vi": "92,76 USD · 11/11/2026",
-         "en": "92.76 USD · 11 Nov 2026"
+         "vi": "90,91 USD",
+         "en": "90.91 USD"
         },
         "l": {
-         "vi": "giá dầu Brent",
-         "en": "Brent oil"
+         "vi": "Brent hợp đồng tháng 2, đóng cửa 25/11",
+         "en": "February Brent, close 25 Nov"
         }
        },
        {
         "v": {
-         "vi": "diesel 26.820 đồng/lít · 12/11/2026",
-         "en": "diesel 26,820 dong/litre · 12 Nov 2026"
+         "vi": "E5 · 18.391 đồng/lít · 26/11",
+         "en": "E5 · 18,391 dong/litre · 26 Nov"
         },
         "l": {
-         "vi": "giá trần vùng 1, giảm lần hai liên tiếp",
-         "en": "zone-1 ceiling, second cut in a row"
+         "vi": "giá trần, giảm kỳ thứ sáu",
+         "en": "ceiling, sixth cut in a row"
         }
        },
        {
         "v": {
-         "vi": "E5 · 19.390 đồng/lít",
-         "en": "E5 · 19,390 dong/litre"
+         "vi": "diesel 24.965 đồng/lít",
+         "en": "diesel 24,965 dong/litre"
         },
         "l": {
-         "vi": "xăng E5, từ 12/11/2026",
-         "en": "E5 petrol, from 12 Nov 2026"
-        }
-       }
-      ]
-     },
-     {
-      "tab": "geo",
-      "chap": "geo-st-hero",
-      "k": {
-       "vi": "TƯƠNG LAI · THƯƠNG MẠI VỚI MỸ",
-       "en": "THE FUTURE · TRADE WITH AMERICA"
-      },
-      "vi": "Chín tháng đầu năm 2026, số liệu Mỹ ghi thâm hụt với Việt Nam gần 190 tỷ USD, còn số liệu Việt Nam ghi xuất siêu 122,6 tỷ USD; hai bên đo khác nhau. Hai cuộc điều tra Mục 301 của Mỹ vẫn mở, nhưng hạn kết luận điều tra sở hữu trí tuệ đã lùi tới ngày 28 tháng Hai năm 2027.",
-      "en": "For January to September 2026, US data show a deficit with Vietnam of nearly 190 billion dollars; Vietnamese data show a surplus of 122.6 billion. The two sides measure differently. Two US Section 301 probes remain open, but the intellectual-property probe's deadline has moved to February 28, 2027.",
-      "src": "data/geopolitics.json actors.us, us-surplus-record (190 bn US data 9M, Reuters via FMT; VN 122.6 bn 9M; like-for-like, 10M VN 140.1 not used), us-ip-extend (USTR moved the IP determination to 28/02/2027). 'November's top risk' dropped: geopolitics no longer names a top risk.",
-      "figs": [
-       {
-        "v": {
-         "vi": "gần 190 tỷ USD",
-         "en": "nearly 190 bn USD"
-        },
-        "l": {
-         "vi": "số liệu Mỹ, chín tháng 2026",
-         "en": "US data, Jan–Sep 2026"
+         "vi": "giá trần, từ 26/11/2026",
+         "en": "ceiling, from 26 Nov 2026"
         }
        },
        {
         "v": {
-         "vi": "122,6 tỷ USD",
-         "en": "122.6 bn USD"
+         "vi": "1.400 đồng/lít",
+         "en": "1,400 dong/litre"
         },
         "l": {
-         "vi": "số liệu Việt Nam, chín tháng 2026",
-         "en": "Vietnamese data, Jan–Sep 2026"
-        }
-       },
-       {
-        "v": {
-         "vi": "Mục 301",
-         "en": "Section 301"
-        },
-        "l": {
-         "vi": "hai điều tra của Mỹ còn mở",
-         "en": "two open US probes"
-        }
-       },
-       {
-        "v": {
-         "vi": "28/2/2027",
-         "en": "28 Feb 2027"
-        },
-        "l": {
-         "vi": "hạn mới, điều tra sở hữu trí tuệ",
-         "en": "new deadline, IP probe"
+         "vi": "quỹ bình ổn trích, xăng",
+         "en": "stabilisation-fund set-aside, petrol"
         }
        }
       ]
@@ -1874,42 +1866,32 @@
       "tab": "party",
       "chap": "pg-st-watch",
       "k": {
-       "vi": "ĐIỀU CẦN THEO DÕI · THÁNG MƯỜI MỘT",
-       "en": "WHAT TO WATCH · NOVEMBER"
+       "vi": "ĐIỀU CẦN THEO DÕI · LUẬT VÀO ĐỜI",
+       "en": "WHAT TO WATCH · LAWS TAKE EFFECT"
       },
-      "vi": "Điều cần theo dõi. Ngày 20 và 21 tháng Mười Một, dự phòng ngày 23, Quốc hội họp đợt hai và dự kiến biểu quyết các luật về đất đai, nhà ở và kinh doanh bất động sản, cùng nhiều luật khác. Ngày 19 tháng Mười Một, giá xăng dầu được điều chỉnh kỳ tiếp theo.",
-      "en": "What to watch. On November 20 and 21, with the 23rd in reserve, the National Assembly sits for its second phase and is expected to vote on the land, housing and real-estate business laws, among others. On November 19, fuel prices are reset again.",
+      "vi": "Điều cần theo dõi. Ngày 1 tháng Một năm 2027, luật sửa đổi các luật thuế và nghị quyết về cơ chế đặc thù cho du lịch có hiệu lực. Ngày 1 tháng Bảy năm 2027 đến lượt các luật đất đai, nhà ở và kinh doanh bất động sản. Từ nay tới đó là các nghị định hướng dẫn.",
+      "en": "What to watch. On January 1, 2027, the tax-law amendments and the resolution on special mechanisms for tourism take effect. On July 1, 2027, the land, housing and real-estate business laws follow. Between now and then come the implementing decrees.",
       "big": true,
-      "src": "strategy_directives.json party_direction.next (phase 2 20–21/11, reserve 23/11; Land, Housing among the votes; Strategy 2026-11-13: no per-law vote date, wording 'expected … among others'); data/geopolitics.json watch 19 Nov fuel period; data/living.json next fuel adjustment Thu 19 Nov.",
+      "src": "rendered pg-st-watch (Ed 2026-11-27: next in-force markers 01/12/2026 Circular 50, 12/2026 Petroleum decree, 01/01/2027 Budget Law, tax amendments, tourism resolution); strategy_directives.json DT-LUAT-THUE-2026, DT-NQ-DULICH-2026 (eff 2027-01-01), land/housing/RE (eff 2027-07-01). Budget Law left out: in-force date not settled.",
       "figs": [
        {
         "v": {
-         "vi": "20–21/11/2026",
-         "en": "20–21 Nov 2026"
+         "vi": "1/1/2027",
+         "en": "1 Jan 2027"
         },
         "l": {
-         "vi": "Quốc hội họp đợt hai",
-         "en": "National Assembly, phase two"
+         "vi": "luật thuế sửa đổi, nghị quyết du lịch",
+         "en": "tax amendments, tourism resolution"
         }
        },
        {
         "v": {
-         "vi": "23/11/2026",
-         "en": "23 Nov 2026"
+         "vi": "1/7/2027",
+         "en": "1 Jul 2027"
         },
         "l": {
-         "vi": "ngày dự phòng",
-         "en": "reserve day"
-        }
-       },
-       {
-        "v": {
-         "vi": "19/11/2026",
-         "en": "19 Nov 2026"
-        },
-        "l": {
-         "vi": "kỳ điều chỉnh giá xăng dầu",
-         "en": "next fuel-price reset"
+         "vi": "đất đai, nhà ở, kinh doanh bất động sản",
+         "en": "land, housing, real estate"
         }
        }
       ]
@@ -1918,32 +1900,62 @@
       "tab": "geo",
       "chap": "geo-st-hero",
       "k": {
-       "vi": "ĐIỀU CẦN THEO DÕI · THUẾ MỸ",
-       "en": "WHAT TO WATCH · US TARIFFS"
+       "vi": "ĐIỀU CẦN THEO DÕI · BÊN NGOÀI",
+       "en": "WHAT TO WATCH · ABROAD"
       },
-      "vi": "Bên ngoài, ngày 17 tháng Mười Một là Hội nghị Cấp cao ASEAN – Mỹ ở Manila. Quanh ngày 30 tháng Mười Một là mốc rà soát quyết định của ông Trump về Iran, chưa ấn định ngày, trong khi số tàu bị tấn công quanh eo biển Hormuz ở mức cao kỷ lục.",
-      "en": "Abroad, November 17 brings the ASEAN–US summit in Manila. Around November 30 falls the review marker for President Trump's decision on Iran, with no date set, while attacks on ships around the Strait of Hormuz are at a record.",
+      "vi": "Bên ngoài, ngày 30 tháng Mười Một, các bộ trưởng thương mại EU trao đổi với Mỹ về thuế này. Ngày 14 và 15 tháng Mười Hai là thượng đỉnh G20 ở Miami. Ngày 10 tháng Một năm 2027, đình chiến thương mại Mỹ – Trung hết hạn. Ngày 25 tháng Một, Mỹ mở điều trần; quyết định cuối cùng chậm nhất ngày 11 tháng Ba.",
+      "en": "Abroad, on November 30 EU trade ministers speak with Washington about these duties. December 14 and 15 bring the G20 summit in Miami. On January 10, 2027, the US–China trade truce expires. On January 25 the US opens hearings; the final decision comes by March 11 at the latest.",
       "play": false,
-      "src": "data/geopolitics.json headline (Trump at the ASEAN–US summit in Manila 17/11), watch 2026-11-30 (Trump's Iran decision, no date set; 30 Nov is a review marker), me region text (record ship attacks around Hormuz, 37 in October). Section 301 IP deadline moved to 28/02/2027 (us-ip-extend), so the 29/11 item is dropped.",
+      "src": "data/geopolitics.json watch 2026-11-30 (EU–Greer), 2026-12-14 (G20 Miami), 2027-01-10 (truce), 2027-01-25 (USTR hearing), 2027-03-11 (final decision). Past items dropped: Shenzhen 19/11, Hormuz incident count.",
       "figs": [
-       {
-        "v": {
-         "vi": "17/11/2026",
-         "en": "17 Nov 2026"
-        },
-        "l": {
-         "vi": "Cấp cao ASEAN – Mỹ, Manila",
-         "en": "ASEAN–US summit, Manila"
-        }
-       },
        {
         "v": {
          "vi": "30/11/2026",
          "en": "30 Nov 2026"
         },
         "l": {
-         "vi": "mốc rà soát quyết định về Iran",
-         "en": "review marker, Iran decision"
+         "vi": "EU trao đổi với Mỹ về thuế",
+         "en": "EU talks with the US on the duties"
+        }
+       },
+       {
+        "v": {
+         "vi": "G20 · 14–15/12/2026",
+         "en": "G20 · 14–15 Dec 2026"
+        },
+        "l": {
+         "vi": "thượng đỉnh tại Miami",
+         "en": "summit in Miami"
+        }
+       },
+       {
+        "v": {
+         "vi": "10/1/2027",
+         "en": "10 Jan 2027"
+        },
+        "l": {
+         "vi": "đình chiến thương mại Mỹ – Trung hết hạn",
+         "en": "US–China trade truce expires"
+        }
+       },
+       {
+        "v": {
+         "vi": "25/1/2027",
+         "en": "25 Jan 2027"
+        },
+        "l": {
+         "vi": "điều trần Mục 301",
+         "en": "Section 301 hearings"
+        }
+       },
+       {
+        "v": {
+         "vi": "11/3/2027",
+         "en": "11 Mar 2027"
+        },
+        "l": {
+         "vi": "quyết định cuối cùng, chậm nhất",
+         "en": "final decision, at the latest"
         }
        }
       ]
@@ -1955,8 +1967,8 @@
        "vi": "ĐIỀU CẦN THEO DÕI · THÁNG MƯỜI HAI",
        "en": "WHAT TO WATCH · DECEMBER"
       },
-      "vi": "Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi theo cách tính mới có hiệu lực, nâng từ 85% lên 95%. Ngày 8 và 9 tháng Mười Hai, Fed họp. Sau số liệu giá cả tháng Mười của Mỹ, ngày 11 tháng Mười Một, thị trường đặt 88,8% khả năng Fed tăng 0,25 điểm, và 11,2% khả năng tăng 0,5 điểm.",
-      "en": "On December 1, the loan-to-deposit cap under its new formula takes effect, rising from 85% to 95%. On December 8 and 9, the Fed meets. After US October prices, markets on November 11 put the odds of a 0.25-point rise at 88.8%, and of a 0.5-point rise at 11.2%.",
+      "vi": "Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi theo cách tính mới có hiệu lực, nâng từ 85% lên 95%. Ngày 8 và 9 tháng Mười Hai, Fed họp. Theo mức định giá đọc ngày 25 tháng Mười Một, thị trường đặt 97,8% khả năng Fed tăng 0,25 điểm; kết quả có vào rạng sáng ngày 10 giờ Việt Nam.",
+      "en": "On December 1, the loan-to-deposit cap under its new formula takes effect, rising from 85% to 95%. On December 8 and 9, the Fed meets. On pricing read on November 25, markets put the odds of a 0.25-point rise at 97.8%; the decision lands in the early hours of the 10th, Vietnam time.",
       "big": true,
       "figs": [
        {
@@ -1981,36 +1993,26 @@
        },
        {
         "v": {
-         "vi": "8–9/12/2026",
-         "en": "Dec 8–9, 2026"
+         "vi": "8–9/12/2026 · 10/12",
+         "en": "Dec 8–9, 2026 · 10 Dec"
         },
         "l": {
-         "vi": "kỳ họp kế tiếp của Fed",
-         "en": "Fed's next meeting"
+         "vi": "Fed họp · kết quả giờ Việt Nam",
+         "en": "Fed meets · decision, Vietnam time"
         }
        },
        {
         "v": {
-         "vi": "88,8% · +0,25 điểm · 11/11",
-         "en": "88.8% · +0.25 points · 11 Nov"
+         "vi": "97,8% · +0,25 điểm · 25/11",
+         "en": "97.8% · +0.25 points · 25 Nov"
         },
         "l": {
          "vi": "khả năng Fed tăng, CME FedWatch",
          "en": "odds of a Fed rise, CME FedWatch"
         }
-       },
-       {
-        "v": {
-         "vi": "11,2% · +0,5 điểm",
-         "en": "11.2% · +0.5 points"
-        },
-        "l": {
-         "vi": "khả năng Fed tăng mạnh hơn, 11/11",
-         "en": "odds of a larger rise, 11 Nov"
-        }
        }
       ],
-      "src": "rendered fs-st-watch (50/2026/TT-NHNN); data/finance.json fed (CME FedWatch 11/11/2026 after US Oct CPI: 88.8% +25bp, 11.2% +50bp; conflicting vintages 87.1/12.9, 84.7/15 noted by Finance), fx_fed (next meeting 8–9 Dec 2026). NSO 3/12 moved out (kept in econ and invest films)."
+      "src": "rendered fs-st-watch (50/2026/TT-NHNN); data/finance.json fed.upcoming (CME FedWatch 25/11 12:30 UTC: 97.8% +25bp, 2.2% hold; pre-PCE); FOMC 8–9 Dec, statement 14:00 ET 9/12 = 02:00 ICT 10/12 (Finance watch)."
      },
      {
       "tab": "econ",
@@ -2019,8 +2021,8 @@
        "vi": "ĐIỀU CẦN THEO DÕI · CUỐI NĂM",
        "en": "WHAT TO WATCH · YEAR-END"
       },
-      "vi": "Ngày 31 tháng Mười Hai, mức giảm hai điểm phần trăm thuế giá trị gia tăng hết hạn; đến ngày 12 tháng Mười Một, Bộ Tài chính mới đang nghiên cứu gia hạn. Cùng ngày là hạn của mục tiêu tín dụng 15%, còn 3,06 điểm tính từ số ngày 26 tháng Mười.",
-      "en": "On December 31, the two-point VAT cut expires; as of November 12 the Finance Ministry was only studying an extension. The same day closes the 15% credit target, with 3.06 points left as of October 26.",
+      "vi": "Ngày 31 tháng Mười Hai, năm khoản ưu đãi cùng hết hạn: thuế giá trị gia tăng 8%; thuế bảo vệ môi trường xăng dầu 0 đồng; thuế nhập khẩu xăng dầu 0%; giảm 50% cho 46 khoản phí; và miễn kê khai thuế giá trị gia tăng với xăng dầu. Quốc hội bế mạc ngày 21 tháng Mười Một mà không gia hạn.",
+      "en": "On December 31, five reliefs expire together: VAT at 8%; a zero environmental tax on fuel; 0% import duty on fuel; a 50% cut in 46 fees; and the VAT-declaration exemption for fuel. The National Assembly closed on November 21 without extending them.",
       "big": true,
       "figs": [
        {
@@ -2029,52 +2031,52 @@
          "en": "31 Dec 2026"
         },
         "l": {
-         "vi": "hết hạn giảm thuế GTGT; chốt tín dụng",
-         "en": "VAT cut expires; credit year-end"
+         "vi": "năm khoản ưu đãi hết hạn",
+         "en": "five reliefs expire"
         }
        },
        {
         "v": {
-         "vi": "12/11/2026",
-         "en": "12 Nov 2026"
+         "vi": "8%",
+         "en": "8%"
         },
         "l": {
-         "vi": "Bộ Tài chính nghiên cứu gia hạn",
-         "en": "Finance Ministry studying extension"
+         "vi": "thuế giá trị gia tăng ưu đãi",
+         "en": "reduced VAT rate"
         }
        },
        {
         "v": {
-         "vi": "15%",
-         "en": "15%"
+         "vi": "0 đồng · 0%",
+         "en": "zero · 0%"
         },
         "l": {
-         "vi": "mục tiêu tín dụng 2026",
-         "en": "2026 credit target"
+         "vi": "thuế môi trường · thuế nhập khẩu xăng dầu",
+         "en": "fuel environmental tax · import duty"
         }
        },
        {
         "v": {
-         "vi": "3,06 điểm",
-         "en": "3.06 points"
+         "vi": "50% · 46 khoản phí",
+         "en": "50% · 46 fees"
         },
         "l": {
-         "vi": "dư địa tín dụng còn lại",
-         "en": "credit room left"
+         "vi": "mức giảm phí, lệ phí",
+         "en": "fee reduction"
         }
        },
        {
         "v": {
-         "vi": "26/10/2026",
-         "en": "26 Oct 2026"
+         "vi": "21/11/2026",
+         "en": "21 Nov 2026"
         },
         "l": {
-         "vi": "ngày chốt số tín dụng",
-         "en": "credit cut-off date"
+         "vi": "Quốc hội bế mạc, không gia hạn",
+         "en": "Assembly closes, no extension"
         }
        }
       ],
-      "src": "rendered st-watch (VAT 31/12/2026); data/policy.json vat_cut_2pct (MoF studying extension per PM, 12/11, vtv.vn; Policy: nothing on the 20–21/11 agenda); rendered fs-st-watch (11.94% at 26/10, 3.06 points left). 31/3/2027 petrol/power item kept in the econ film."
+      "src": "data/policy.json vat_cut_2pct (no extension as of 27/11), ept_fuel, fuel_import_duty, fee_reductions (46 fees, TT 64/2025/TT-BTC), fuel_vat_sct_2026 (VAT-declaration exemption, expires 31/12/2026) — Policy answer 2026-11-27. Petrol excise 0% to 31/3/2027 not voiced here (not on the expiry chart). Credit-target item moved out for length."
      },
      {
       "tab": "econ",
@@ -2084,8 +2086,8 @@
        "vi": "KẾT · KHOẢNG CÁCH",
        "en": "CLOSING · THE GAP"
       },
-      "vi": "Một đất nước 102,3 triệu dân, già đi sớm hơn dự báo trước đây, vừa có chín tháng tăng trưởng nhanh nhất trong hơn một thập kỷ, và đặt mục tiêu từ 10% mỗi năm. Quý bốn đang diễn ra là phép thử đầu tiên; ngày 3 tháng Một năm 2027 sẽ có con số.",
-      "en": "A country of 102.3 million, ageing sooner than once projected, fresh from its fastest nine months in over a decade, with a target of 10% or more a year. The fourth quarter, under way now, is the first test; the figure comes on January 3, 2027.",
+      "vi": "Một đất nước 102,3 triệu dân, già đi sớm hơn dự báo, vừa có chín tháng tăng trưởng nhanh nhất trong hơn một thập kỷ, và đặt mục tiêu từ 10% mỗi năm. Ba phép thử đang đến: giá cả sau ngày 31 tháng Mười Hai, thuế Mỹ trước ngày 11 tháng Ba, và con số quý bốn, công bố ngày 3 tháng Một năm 2027.",
+      "en": "A country of 102.3 million, ageing sooner than once projected, fresh from its fastest nine months in over a decade, with a target of 10% or more a year. Three tests are coming: prices after December 31, US tariffs by March 11, and the fourth-quarter figure, due on January 3, 2027.",
       "play": false,
       "figs": [
        {
@@ -2110,6 +2112,26 @@
        },
        {
         "v": {
+         "vi": "31/12/2026",
+         "en": "31 Dec 2026"
+        },
+        "l": {
+         "vi": "ưu đãi thuế, phí hết hạn",
+         "en": "tax and fee reliefs end"
+        }
+       },
+       {
+        "v": {
+         "vi": "11/3/2027",
+         "en": "11 Mar 2027"
+        },
+        "l": {
+         "vi": "quyết định thuế Mục 301, chậm nhất",
+         "en": "Section 301 decision, at the latest"
+        }
+       },
+       {
+        "v": {
          "vi": "3/1/2027",
          "en": "3 Jan 2027"
         },
@@ -2119,7 +2141,7 @@
         }
        }
       ],
-      "src": "recap of earlier scenes (society.json; econ st-hero); data/invest_macro.json MACRO.events (03/01/2027)"
+      "src": "recap of earlier scenes (society.json; econ st-hero; policy.json reliefs; geopolitics.json watch 2027-03-11); data/invest_macro.json MACRO.events (03/01/2027)"
      }
     ]
    },
@@ -2660,11 +2682,31 @@
        "vi": "XÃ HỘI · TỰ KHÁM PHÁ",
        "en": "SOCIETY · EXPLORE"
       },
-      "vi": "Đến lượt bạn: bấm vào một tỉnh để xem tổng quan kinh tế xã hội, hoặc kéo thanh thời gian để xem tháp dân số từ 2000 đến 2050. Mốc dữ liệu kế tiếp: Ngân hàng Thế giới công bố ngày 11 tháng Mười Hai năm 2026.",
-      "en": "Your turn: click a province for its social and economic summary, or drag the timeline to step the population pyramid from 2000 to 2050. Next data release: the World Bank, on December 11, 2026.",
+      "vi": "Đến lượt bạn: bấm vào một tỉnh để xem tổng quan kinh tế xã hội, hoặc kéo thanh thời gian để xem tháp dân số từ 2000 đến 2050. Mốc dữ liệu kế tiếp: ngày 29 tháng Mười Một, ước tính tăng trưởng quý bốn của 34 tỉnh, thành; ngày 11 tháng Mười Hai, Ngân hàng Thế giới cập nhật số liệu.",
+      "en": "Your turn: click a province for its social and economic summary, or drag the timeline to step the population pyramid from 2000 to 2050. Next data: on November 29, fourth-quarter growth estimates for the 34 provinces; on December 11, a World Bank update.",
       "big": true,
       "play": false,
       "figs": [
+       {
+        "v": {
+         "vi": "29/11/2026",
+         "en": "29 Nov 2026"
+        },
+        "l": {
+         "vi": "ước tính GRDP quý 4, Cục Thống kê",
+         "en": "Q4 provincial GDP estimates"
+        }
+       },
+       {
+        "v": {
+         "vi": "34",
+         "en": "34"
+        },
+        "l": {
+         "vi": "tỉnh, thành",
+         "en": "provinces and cities"
+        }
+       },
        {
         "v": {
          "vi": "11/12/2026",
@@ -2676,7 +2718,7 @@
         }
        }
       ],
-      "src": "rendered social tab footer (\"lần công bố tiếp theo 11/12/2026 (World Bank)\")"
+      "src": "data/society.json _meta.qc (next due 29/11/2026: Q4 + second full-year 2026 GRDP estimates, Decree 13/2026); WB release 11/12/2026."
      }
     ]
    },
@@ -3118,10 +3160,10 @@
        "vi": "KINH TẾ · ĐẦU TƯ CÔNG",
        "en": "ECONOMY · PUBLIC INVESTMENT"
       },
-      "vi": "Đến ngày 31 tháng Mười, giải ngân đầu tư công đạt 708,6 nghìn tỷ đồng, bằng 74,1% kế hoạch 955,9 nghìn tỷ, mẫu số mới; không so được với các tỷ lệ trước. Trên mẫu số cũ là khoảng 69,3%. Riêng tháng Mười thêm khoảng 65,6 nghìn tỷ; hai tháng còn lại 247,3 nghìn tỷ.",
-      "en": "By October 31, public-investment disbursement reached 708.6 trillion dong, 74.1% of a 955.9 trillion plan: a new base, not comparable with earlier rates. On the old base it is about 69.3%. October alone added about 65.6 trillion; 247.3 trillion remains for the last two months.",
+      "vi": "Đến ngày 31 tháng Mười, giải ngân đầu tư công đạt 708,6 nghìn tỷ đồng, bằng 74,1% kế hoạch 955,9 nghìn tỷ. Báo cáo mới hơn, đến ngày 19 tháng Mười Một: 748,8 nghìn tỷ đồng, bằng 77,3% trên mẫu số 968,8 nghìn tỷ của chính báo cáo đó. Tuần ấy thêm 18,8 nghìn tỷ. Mẫu số đổi liên tục, nên hãy so số tiền.",
+      "en": "By October 31, public-investment disbursement reached 708.6 trillion dong, 74.1% of a 955.9 trillion plan. A later report, to November 19, gives 748.8 trillion dong, 77.3% of that report's own 968.8 trillion base. That week added 18.8 trillion. The base keeps changing, so compare the amounts.",
       "play": false,
-      "src": "story_map econ st-inv note; data/economy.json inv.ytd_latest_public_investment_mof (MoF 708,567.4 bn, 74.1% of 955,867.4 bn; ≈69.3% on old 1,022,607 base, derived). Research ruling 2026-11-06: not comparable with earlier rates; NSO 783.9 tn is a different concept, not used. Rendered Investing tiles: 247.3 tn left, ≈65.6 tn in October.",
+      "src": "data/economy.json ECONFLOW.inv.ytd_latest_public_investment_mof (31/10 708,567.4 = 74.1%; weekly_latest 19/11 748,807.2 = 77.3% of 968,789.4; week +18,800.8; MoF 19128/BTC-ĐTPT).",
       "figs": [
        {
         "v": {
@@ -3139,8 +3181,8 @@
          "en": "74.1%"
         },
         "l": {
-         "vi": "của kế hoạch, mẫu số mới",
-         "en": "of plan, new base"
+         "vi": "của kế hoạch",
+         "en": "of plan"
         }
        },
        {
@@ -3149,38 +3191,8 @@
          "en": "955.9 tn"
         },
         "l": {
-         "vi": "kế hoạch, mẫu số mới",
-         "en": "plan, new base"
-        }
-       },
-       {
-        "v": {
-         "vi": "≈ 69,3%",
-         "en": "≈ 69.3%"
-        },
-        "l": {
-         "vi": "trên mẫu số cũ (suy ra)",
-         "en": "on the old base (derived)"
-        }
-       },
-       {
-        "v": {
-         "vi": "≈ 65,6 nghìn tỷ",
-         "en": "≈ 65.6 tn"
-        },
-        "l": {
-         "vi": "thêm trong tháng 10 (suy ra)",
-         "en": "added in October (derived)"
-        }
-       },
-       {
-        "v": {
-         "vi": "247,3 nghìn tỷ",
-         "en": "247.3 tn"
-        },
-        "l": {
-         "vi": "còn lại đến cuối năm",
-         "en": "left to year-end"
+         "vi": "kế hoạch, báo cáo 31/10",
+         "en": "plan, 31 Oct report"
         }
        },
        {
@@ -3191,6 +3203,36 @@
         "l": {
          "vi": "ngày chốt, Bộ Tài chính",
          "en": "cut-off, Finance Ministry"
+        }
+       },
+       {
+        "v": {
+         "vi": "748,8 nghìn tỷ đồng · 19/11",
+         "en": "748.8 tn dong · 19 Nov"
+        },
+        "l": {
+         "vi": "giải ngân, báo cáo mới hơn",
+         "en": "disbursed, later report"
+        }
+       },
+       {
+        "v": {
+         "vi": "77,3% · 968,8 nghìn tỷ",
+         "en": "77.3% · 968.8 tn"
+        },
+        "l": {
+         "vi": "trên mẫu số của báo cáo 19/11",
+         "en": "on the 19 Nov report's base"
+        }
+       },
+       {
+        "v": {
+         "vi": "18,8 nghìn tỷ",
+         "en": "18.8 tn"
+        },
+        "l": {
+         "vi": "thêm trong tuần đến 19/11",
+         "en": "added in the week to 19 Nov"
         }
        }
       ]
@@ -3716,8 +3758,8 @@
        "vi": "KINH TẾ · VÌ SAO THẤP HƠN",
        "en": "ECONOMY · WHY LOWER"
       },
-      "vi": "Giờ hãy nhìn vạch đứt: chín tháng đầu năm, kinh tế thực tế tăng 9,01%, cao hơn mọi dự báo cả năm nhưng vẫn dưới mục tiêu. IMF và Ngân hàng Thế giới công bố sau con số chín tháng; ADB và AMRO công bố trước đó.",
-      "en": "Now the dashed line: actual growth over the first nine months was 9.01%, above every full-year forecast but still below the target. The IMF and the World Bank published after the nine-month figure; the ADB and AMRO before it.",
+      "vi": "Giờ hãy nhìn vạch đứt: chín tháng đầu năm, kinh tế thực tế tăng 9,01%, cao hơn mọi dự báo cả năm nhưng vẫn dưới mục tiêu. Sau đó, ngày 13 tháng Mười Một, tuyên bố của đoàn IMF, theo báo chí, nêu 9,2% cho 2026, cao hơn mức 8,4% vẽ trên biểu đồ.",
+      "en": "Now the dashed line: actual growth over the first nine months was 9.01%, above every full-year forecast but still below the target. Later, on November 13, an IMF staff statement, as reported in the press, put 2026 at 9.2%, above the 8.4% drawn on the chart.",
       "play": false,
       "figs": [
        {
@@ -3729,9 +3771,29 @@
          "vi": "thực tế chín tháng 2026",
          "en": "actual, first nine months 2026"
         }
+       },
+       {
+        "v": {
+         "vi": "9,2% · 13/11/2026",
+         "en": "9.2% · 13 Nov 2026"
+        },
+        "l": {
+         "vi": "IMF, tuyên bố của đoàn, theo báo chí",
+         "en": "IMF staff statement, press-reported"
+        }
+       },
+       {
+        "v": {
+         "vi": "8,4%",
+         "en": "8.4%"
+        },
+        "l": {
+         "vi": "IMF, tháng 10/2026, trên biểu đồ",
+         "en": "IMF, Oct 2026, on the chart"
+        }
        }
       ],
-      "src": "story_map st-why note (published after the 9M figure: IMF, World Bank); why_gap pub_date IMF 2026-10-13, WB 2026-10-06, ADB/AMRO 2026-09-23; NSO 9M release 03/10/2026"
+      "src": "data/economy.json projections.series.gdp_growth_pct_imf.article_iv_nov2026 (9.2% 2026, staff statement 13/11, one outlet VIR; not drawn) — Economy answer 2026-11-27: never voice as the plotted dot; why_gap.forecasts IMF row = Oct WEO 8.4."
      },
      {
       "tab": "econ",
@@ -3910,8 +3972,8 @@
        "vi": "KINH TẾ · ĐIỀU CẦN THEO DÕI",
        "en": "ECONOMY · WHAT TO WATCH"
       },
-      "vi": "Các mốc cần theo dõi. Ngày 3 tháng Mười Hai, Cục Thống kê công bố số liệu tháng Mười Một. Ngày 31 tháng Mười Hai, mức giảm hai điểm phần trăm thuế giá trị gia tăng hết hạn; đến ngày 12 tháng Mười Một, Bộ Tài chính mới đang nghiên cứu gia hạn. Năm 2026, bội chi dự toán 4,2%, Bộ Tài chính ước 4,1%.",
-      "en": "Markers to watch. On December 3, the statistics office publishes November data. On December 31, the two-point VAT cut expires; as of November 12 the Finance Ministry was only studying an extension. For 2026, the deficit was planned at 4.2% and is estimated at 4.1% by the Finance Ministry.",
+      "vi": "Các mốc cần theo dõi. Ngày 3 tháng Mười Hai, Cục Thống kê công bố số liệu tháng Mười Một. Ngày 31 tháng Mười Hai, mức giảm hai điểm phần trăm thuế giá trị gia tăng hết hạn; Quốc hội bế mạc ngày 21 tháng Mười Một mà không gia hạn. Năm 2026, bội chi dự toán 4,2%, Bộ Tài chính ước 4,1%.",
+      "en": "Markers to watch. On December 3, the statistics office publishes November data. On December 31, the two-point VAT cut expires; the National Assembly closed on November 21 without extending it. For 2026, the deficit was planned at 4.2% and is estimated at 4.1% by the Finance Ministry.",
       "big": false,
       "figs": [
        {
@@ -3936,12 +3998,12 @@
        },
        {
         "v": {
-         "vi": "12/11/2026",
-         "en": "12 Nov 2026"
+         "vi": "21/11/2026",
+         "en": "21 Nov 2026"
         },
         "l": {
-         "vi": "Bộ Tài chính nghiên cứu gia hạn",
-         "en": "Finance Ministry studying extension"
+         "vi": "Quốc hội bế mạc, không gia hạn",
+         "en": "Assembly closes, no extension"
         }
        },
        {
@@ -3955,7 +4017,7 @@
         }
        }
       ],
-      "src": "rendered st-watch; data/invest_macro.json MACRO.events (NSO 03/12); data/policy.json vat_cut_2pct (studying, 12/11)."
+      "src": "rendered st-watch; data/economy.json CPI_FC_DRIVERS T1/27 (no extension as of 27/11; NA closed 21/11); data/policy.json budget_deficit_target."
      },
      {
       "tab": "econ",
@@ -4014,66 +4076,119 @@
       "chap": "pg-st-pipe",
       "target": "#pg-st-drafts",
       "k": {
-       "vi": "CHÍNH TRỊ · ĐANG DIỄN RA",
-       "en": "POLITICS · UNDER WAY NOW"
+       "vi": "CHÍNH TRỊ · KỲ HỌP KHÉP LẠI",
+       "en": "POLITICS · THE SESSION CLOSES"
       },
-      "vi": "Ngay lúc này, Quốc hội khóa 16 đang ở kỳ họp thứ hai. Ngày 7 và 9 tháng Mười Một, Quốc hội đã thông qua kế hoạch kinh tế – xã hội và dự toán ngân sách năm 2027. Đợt hai họp ngày 20 và 21 tháng Mười Một, dự phòng ngày 23. Mỗi thanh nối mốc gần nhất của dự thảo với thời điểm dự kiến thông qua.",
-      "en": "Right now the 16th National Assembly is in its second session. On November 7 and 9 it passed the 2027 socio-economic plan and the 2027 budget. Phase two sits on November 20 and 21, with the 23rd in reserve. Each bar joins a draft's latest milestone to its expected passage.",
+      "vi": "Kỳ họp thứ hai của Quốc hội khóa 16 bế mạc ngày 21 tháng Mười Một. Trong danh sách dashboard theo dõi, 15 văn bản đã được thông qua: 13 dự thảo ngày 20 và 21, cùng kế hoạch và dự toán năm 2027 ngày 7 và 9. Còn 5 dự thảo, 2 trong số đó chưa được thông qua tại kỳ họp.",
+      "en": "The 16th National Assembly's second session closed on November 21. Of the documents the dashboard tracks, 15 were passed: 13 drafts on the 20th and 21st, plus the 2027 plan and budget on the 7th and 9th. 5 drafts remain; 2 of them were not passed at the session.",
       "big": true,
       "play": false,
+      "src": "rendered pg-st-pipe chapter 5 headline (Ed 2026-11-27: 'Kỳ họp thứ 2 thông qua 15 văn bản trong danh sách theo dõi; còn 5 dự thảo, 2 trong đó chưa được thông qua'); strategy_directives.json: 13 DT-* adopted 20–21/11 + DT-NQ-KTXH-2027 (07/11) + DT-NQ-DTNSNN-2027 (09/11); remaining drafts CNVH, NHANTAI (not passed), KHCN, XANGDAU, DAUKHI decrees (Strategy answer 2026-11-27).",
       "figs": [
        {
         "v": {
-         "vi": "Quốc hội khóa 16",
-         "en": "16th National Assembly"
+         "vi": "21/11/2026",
+         "en": "21 Nov 2026"
         },
         "l": {
-         "vi": "kỳ họp thứ hai",
-         "en": "second session"
+         "vi": "bế mạc kỳ họp thứ hai",
+         "en": "second session closes"
         }
        },
        {
         "v": {
-         "vi": "7/11/2026",
-         "en": "7 Nov 2026"
+         "vi": "khóa 16",
+         "en": "16th"
         },
         "l": {
-         "vi": "thông qua kế hoạch KT-XH 2027",
-         "en": "2027 socio-economic plan passed"
+         "vi": "Quốc hội",
+         "en": "National Assembly"
         }
        },
        {
         "v": {
-         "vi": "9/11/2026",
-         "en": "9 Nov 2026"
+         "vi": "15 văn bản",
+         "en": "15 documents"
         },
         "l": {
-         "vi": "thông qua dự toán ngân sách 2027",
-         "en": "2027 budget passed"
+         "vi": "được thông qua, trong danh sách theo dõi",
+         "en": "passed, among those tracked"
         }
        },
        {
         "v": {
-         "vi": "20–21/11/2026",
-         "en": "20–21 Nov 2026"
+         "vi": "13 dự thảo · 20–21/11",
+         "en": "13 drafts · 20–21 Nov"
         },
         "l": {
-         "vi": "Quốc hội họp đợt hai",
-         "en": "National Assembly, phase two"
+         "vi": "thông qua cuối kỳ họp",
+         "en": "passed at the session's end"
         }
        },
        {
         "v": {
-         "vi": "23/11/2026",
-         "en": "23 Nov 2026"
+         "vi": "7/11 · 9/11",
+         "en": "7 Nov · 9 Nov"
         },
         "l": {
-         "vi": "ngày dự phòng",
-         "en": "reserve day"
+         "vi": "kế hoạch và dự toán 2027",
+         "en": "2027 plan and budget"
+        }
+       },
+       {
+        "v": {
+         "vi": "còn 5 dự thảo · 2 chưa thông qua",
+         "en": "5 drafts left · 2 not passed"
+        },
+        "l": {
+         "vi": "sau kỳ họp",
+         "en": "after the session"
         }
        }
-      ],
-      "src": "strategy_directives.json DT-NQ-KTXH-2027 (adopted 07/11, 467/469), DT-NQ-DTNSNN-2027 (adopted 09/11), party_direction.next (phase 2 20–21/11, reserve 23/11). Phase-1 close on 13/11 not confirmed (Strategy), so not mentioned; draft counts dropped (story_map not rebuilt)."
+      ]
+     },
+     {
+      "tab": "party",
+      "chap": "pg-st-pipe",
+      "k": {
+       "vi": "CHÍNH TRỊ · LUẬT MỚI",
+       "en": "POLITICS · NEW LAWS"
+      },
+      "vi": "Trong số đó có Luật Đất đai, Luật Nhà ở và Luật Kinh doanh bất động sản sửa đổi, có hiệu lực từ ngày 1 tháng Bảy năm 2027. Luật sửa đổi ba luật thuế có hiệu lực từ ngày 1 tháng Một năm 2027. Theo báo chí, cả kỳ họp thông qua 38 luật và 18 nghị quyết.",
+      "en": "Among them: the amended Land, Housing and Real Estate Business laws, in force from July 1, 2027. The law amending three tax laws takes effect on January 1, 2027. Press reports put the whole session at 38 laws and 18 resolutions.",
+      "src": "strategy_directives.json DT-LUAT-DATDAI-2026 (47/2026/QH16, eff 2027-07-01), DT-LUAT-NHAO-2026, DT-LUAT-KDBDS-2026 (eff 2027-07-01), DT-LUAT-THUE-2026 (20/11, 475/477, eff 2027-01-01); 38 laws / 18 resolutions per press (Strategy answer: 'theo báo chí'). Budget Law date not voiced (01/01 vs 01/3/2027 not settled against the full text).",
+      "figs": [
+       {
+        "v": {
+         "vi": "1/7/2027",
+         "en": "1 Jul 2027"
+        },
+        "l": {
+         "vi": "đất đai, nhà ở, kinh doanh bất động sản có hiệu lực",
+         "en": "land, housing, real-estate laws in force"
+        }
+       },
+       {
+        "v": {
+         "vi": "ba luật thuế · 1/1/2027",
+         "en": "three tax laws · 1 Jan 2027"
+        },
+        "l": {
+         "vi": "luật sửa đổi có hiệu lực",
+         "en": "amending law in force"
+        }
+       },
+       {
+        "v": {
+         "vi": "38 luật · 18 nghị quyết",
+         "en": "38 laws · 18 resolutions"
+        },
+        "l": {
+         "vi": "cả kỳ họp, theo báo chí",
+         "en": "whole session, per the press"
+        }
+       }
+      ]
      },
      {
       "tab": "party",
@@ -4229,8 +4344,8 @@
        "vi": "CHÍNH TRỊ · ĐÃ VƯỢT",
        "en": "POLITICS · ALREADY PAST"
       },
-      "vi": "Ngược lại, thu ngân sách 20,6% GDP đã vượt mục tiêu khoảng 18% thêm 2,6 điểm, và bội chi 3,6% vẫn dưới mức khoảng 5%. Phần lớn chỉ tiêu là bình quân 5 năm, nên một năm vượt hay hụt chưa quyết định cả giai đoạn.",
-      "en": "By contrast, budget revenue at 20.6% of GDP is already 2.6 points past its target of about 18%, and the 3.6% deficit is below the roughly 5% limit. Most targets are 5-year averages, so one year does not settle them.",
+      "vi": "Ngược lại, thu ngân sách 20,6% GDP đã vượt mục tiêu khoảng 18% thêm 2,6 điểm, và bội chi 3,1%, số quyết toán năm 2025, vẫn dưới mức khoảng 5%. Phần lớn chỉ tiêu là bình quân 5 năm, nên một năm vượt hay hụt chưa quyết định cả giai đoạn.",
+      "en": "By contrast, budget revenue at 20.6% of GDP is already 2.6 points past its target of about 18%, and the 3.1% deficit, the final 2025 account, is below the roughly 5% limit. Most targets are 5-year averages, so one year does not settle them.",
       "play": false,
       "figs": [
        {
@@ -4265,12 +4380,12 @@
        },
        {
         "v": {
-         "vi": "3,6%",
-         "en": "3.6%"
+         "vi": "3,1%",
+         "en": "3.1%"
         },
         "l": {
-         "vi": "bội chi / GDP, 2025",
-         "en": "deficit / GDP, 2025"
+         "vi": "bội chi / GDP, quyết toán 2025",
+         "en": "deficit / GDP, 2025 final account"
         }
        },
        {
@@ -4294,7 +4409,7 @@
         }
        }
       ],
-      "src": "story_map party pg-st-gap headline and note"
+      "src": "story_map party pg-st-gap headline and note; data/economy.json ECONFLOW.budget.final_accounts_2025 (deficit 400,163 bn = 3.1% of GDP, NA approved 13/11/2026, 458/461; earlier estimate 3.6%; only the deficit is final)."
      },
      {
       "tab": "party",
@@ -4466,14 +4581,14 @@
        "vi": "CHÍNH TRỊ · LÀN SÓNG VĂN BẢN",
        "en": "POLITICS · A WAVE OF DECISIONS"
       },
-      "vi": "Dashboard theo dõi 143 văn bản trọng yếu được chọn, không phải toàn bộ; 137 trong số đó ra đời từ tháng Bảy năm 2024. Tháng nhiều nhất là tháng Mười năm 2026, với 21 văn bản.",
-      "en": "The dashboard tracks 143 selected key documents, not all of them; 137 date from July 2024 on. The busiest month was October 2026, with 21.",
+      "vi": "Dashboard theo dõi 145 văn bản trọng yếu được chọn, không phải toàn bộ; 139 trong số đó có mốc từ tháng Bảy năm 2024. Hãy xem các cột dồn lên ở cuối năm 2026, khi Quốc hội thông qua một loạt luật.",
+      "en": "The dashboard tracks 145 selected key documents, not all of them; 139 date from July 2024 on. Watch the columns pile up at the end of 2026, as the National Assembly passes a run of laws.",
       "big": true,
       "figs": [
        {
         "v": {
-         "vi": "143",
-         "en": "143"
+         "vi": "145",
+         "en": "145"
         },
         "l": {
          "vi": "văn bản trọng yếu được theo dõi",
@@ -4482,26 +4597,16 @@
        },
        {
         "v": {
-         "vi": "137",
-         "en": "137"
+         "vi": "139",
+         "en": "139"
         },
         "l": {
          "vi": "từ tháng 7/2024",
          "en": "since July 2024"
         }
-       },
-       {
-        "v": {
-         "vi": "21",
-         "en": "21"
-        },
-        "l": {
-         "vi": "văn bản, tháng 10/2026",
-         "en": "documents, Oct 2026"
-        }
        }
       ],
-      "src": "strategy_directives.json directives counted as the page does (pgStory: D.length; date >= 2024-07-01; month counts by date): 143, 137, Oct 2026 = 21 after two drafts moved to their November adoption dates and KL112 (28/10) was added. story_map not rebuilt this week."
+      "src": "strategy_directives.json directives (145; 139 dated 2024-07 on, recounted 2026-11-27). Busiest-month count dropped: the 20–21/11 adoptions moved dates and story_map could not be re-read."
      },
      {
       "tab": "party",
@@ -4600,96 +4705,86 @@
        "vi": "CHÍNH TRỊ · MỚI NHẤT",
        "en": "POLITICS · LATEST"
       },
-      "vi": "Mới nhất trong dữ liệu: từ ngày 9 đến 11 tháng Mười Một, ông Tô Lâm thăm Nhật Bản. Hai bên thông qua Tuyên bố tầm nhìn chung, ký 11 văn kiện, trong đó có khoản vay cho Nhiệt điện Ô Môn 3 và ghi nhớ hợp tác điện hạt nhân, và đặt mục tiêu thương mại hai chiều 80 tỷ USD vào năm 2030.",
-      "en": "The latest in the data: from November 9 to 11, Tô Lâm visited Japan. The two sides adopted a Joint Vision Statement and signed 11 documents, including a loan for the Ô Môn 3 power plant and a nuclear-power memorandum, with a two-way trade target of 80 billion dollars by 2030.",
+      "vi": "Mới nhất trong dữ liệu: ngày 19 tháng Mười Một tại Thâm Quyến, bên lề Tuần lễ Cấp cao APEC, ông Tô Lâm gặp Tổng thống Mỹ Donald Trump; ngày 18, ông gặp Tổng thống Nga Vladimir Putin. Cũng ngày 19, theo Thông tấn xã Việt Nam, Việt Nam nhận vai trò chủ nhà APEC năm 2027, dự kiến tổ chức tại Phú Quốc.",
+      "en": "The latest in the data: on November 19 in Shenzhen, on the sidelines of APEC Leaders' Week, Tô Lâm met US President Donald Trump; on the 18th he met Russia's President Vladimir Putin. Also on the 19th, the Vietnam News Agency reports, Vietnam took over as host of APEC 2027, planned for Phú Quốc.",
       "big": true,
       "figs": [
        {
         "v": {
-         "vi": "9–11/11/2026",
-         "en": "9–11 Nov 2026"
+         "vi": "19/11/2026",
+         "en": "19 Nov 2026"
         },
         "l": {
-         "vi": "thăm Nhật Bản",
-         "en": "visit to Japan"
+         "vi": "gặp ông Trump tại Thâm Quyến",
+         "en": "meeting with Trump, Shenzhen"
         }
        },
        {
         "v": {
-         "vi": "11 văn kiện",
-         "en": "11 documents"
+         "vi": "18/11/2026",
+         "en": "18 Nov 2026"
         },
         "l": {
-         "vi": "ký trong chuyến thăm",
-         "en": "signed during the visit"
+         "vi": "gặp ông Putin tại Thâm Quyến",
+         "en": "meeting with Putin, Shenzhen"
         }
        },
        {
         "v": {
-         "vi": "Ô Môn 3",
-         "en": "Ô Môn 3"
+         "vi": "APEC 2027 · Phú Quốc",
+         "en": "APEC 2027 · Phú Quốc"
         },
         "l": {
-         "vi": "nhiệt điện, khoản vay JICA",
-         "en": "power plant, JICA loan"
-        }
-       },
-       {
-        "v": {
-         "vi": "80 tỷ USD · 2030",
-         "en": "80 bn USD · 2030"
-        },
-        "l": {
-         "vi": "mục tiêu thương mại Việt – Nhật",
-         "en": "Vietnam–Japan trade target"
+         "vi": "Việt Nam nhận vai trò chủ nhà, 19/11",
+         "en": "Vietnam takes over as host, 19 Nov"
         }
        }
       ],
-      "src": "strategy_directives.json governance leader Tô Lâm activities (Japan visit 09–11/11/2026: Joint Vision Statement, 11 documents incl. JICA loan for O Mon 3, nuclear MoU, AI; trade target USD 80bn by 2030). Constitution item of 6/11 no longer the latest."
+      "src": "data/geopolitics.json us-tolam-trump-apec (19/11, VNA: met Trump; took over as APEC 2027 host from Xi Jinping; Leaders' Week in Phú Quốc) and ru-tolam-putin-bombers (18/11); strategy_directives.json leader activities 6–19/11. Geopolitics 2026-11-20: say 'took over as host (VNA)', not a formal ceremony; no tariff detail in the readout. Japan visit (9–11/11) no longer the latest."
      },
      {
       "tab": "party",
       "chap": "pg-st-watch",
       "k": {
-       "vi": "CHÍNH TRỊ · ĐIỀU CẦN THEO DÕI",
-       "en": "POLITICS · WHAT TO WATCH"
+       "vi": "CẦN THEO DÕI · CÁC MỐC KẾ TIẾP",
+       "en": "TO WATCH · THE NEXT MARKERS"
       },
-      "vi": "Cần theo dõi: Quốc hội họp đợt hai ngày 20 và 21 tháng Mười Một, dự phòng ngày 23, và dự kiến biểu quyết Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản sửa đổi cùng nhiều luật khác. Ngày 24 tháng Mười Một là Ngày Văn hóa Việt Nam, người lao động được nghỉ hưởng nguyên lương.",
-      "en": "To watch: the National Assembly's second phase sits on November 20 and 21, with the 23rd in reserve, and is expected to vote on the amended Land, Housing and Real Estate Business laws, among others. November 24 is Vietnam Culture Day, a paid day off for workers.",
-      "play": false,
+      "vi": "Cần theo dõi: ngày 1 tháng Mười Hai, Thông tư 50 năm 2026 của Ngân hàng Nhà nước về các giới hạn an toàn có hiệu lực. Ngày 1 tháng Một năm 2027, luật sửa đổi ba luật thuế và nghị quyết về cơ chế đặc thù cho du lịch có hiệu lực.",
+      "en": "To watch: on December 1, the State Bank's Circular 50 of 2026 on prudential limits takes effect. On January 1, 2027, the law amending three tax laws and the resolution on special mechanisms for tourism take effect.",
+      "big": true,
+      "src": "rendered pg-st-watch (Ed 2026-11-27 list); strategy_directives.json TT50-NHNN-2026 (eff 2026-12-01), DT-LUAT-THUE-2026, DT-NQ-DULICH-2026 (eff 2027-01-01). Past items dropped: votes 20–21/11, Culture Day 24/11.",
       "figs": [
        {
         "v": {
-         "vi": "20–21/11/2026",
-         "en": "20–21 Nov 2026"
+         "vi": "1/12/2026",
+         "en": "1 Dec 2026"
         },
         "l": {
-         "vi": "Quốc hội họp đợt hai",
-         "en": "National Assembly, phase two"
+         "vi": "Thông tư 50/2026/TT-NHNN có hiệu lực",
+         "en": "Circular 50/2026 takes effect"
         }
        },
        {
         "v": {
-         "vi": "23/11/2026",
-         "en": "23 Nov 2026"
+         "vi": "Thông tư 50",
+         "en": "Circular 50"
         },
         "l": {
-         "vi": "ngày dự phòng",
-         "en": "reserve day"
+         "vi": "giới hạn, tỷ lệ an toàn",
+         "en": "prudential limits and ratios"
         }
        },
        {
         "v": {
-         "vi": "24/11/2026",
-         "en": "24 Nov 2026"
+         "vi": "1/1/2027 · ba luật thuế",
+         "en": "1 Jan 2027 · three tax laws"
         },
         "l": {
-         "vi": "Ngày Văn hóa Việt Nam",
-         "en": "Vietnam Culture Day"
+         "vi": "cùng nghị quyết du lịch",
+         "en": "with the tourism resolution"
         }
        }
-      ],
-      "src": "strategy_directives.json party_direction.next (phase 2; 24/11 Culture Day under Res. 80); Strategy 2026-11-13: no per-law vote date, safe wording 'expected … among others'. Japan visit now past."
+      ]
      },
      {
       "tab": "party",
@@ -4698,10 +4793,10 @@
        "vi": "CHÍNH TRỊ · ĐIỀU CẦN THEO DÕI",
        "en": "POLITICS · WHAT TO WATCH"
       },
-      "vi": "Tháng Mười Hai năm 2026 là hạn kế hoạch trình Chính phủ nghị định hướng dẫn Luật Dầu khí; luật có hiệu lực từ ngày 1 tháng Ba năm 2027. Ngày 31 tháng Mười Hai, một loạt mốc của các nghị quyết đến hạn, trong đó có việc bỏ thuế khoán với hộ kinh doanh.",
-      "en": "December 2026 is the plan deadline to submit the decree implementing the Oil and Gas Law to the Government; the law takes effect on March 1, 2027. On December 31, a set of resolution deadlines falls due, including ending lump-sum tax for household businesses.",
+      "vi": "Tháng Mười Hai năm 2026 là hạn kế hoạch trình Chính phủ nghị định hướng dẫn Luật Dầu khí; luật có hiệu lực từ ngày 1 tháng Ba năm 2027. Ngày 1 tháng Bảy năm 2027, các luật đất đai, nhà ở và kinh doanh bất động sản có hiệu lực. Hai dự thảo chưa được thông qua sẽ chờ các kỳ họp sau.",
+      "en": "December 2026 is the plan deadline to submit the decree implementing the Oil and Gas Law to the Government; the law takes effect on March 1, 2027. On July 1, 2027, the land, housing and real-estate business laws take effect. The two drafts not passed wait for later sessions.",
       "play": false,
-      "src": "Strategy 2026-11-06 (QĐ 1852; plan deadline only, no submission found); strategy_directives.json party_direction.next (Res. 68 deadline)",
+      "src": "strategy_directives.json LUAT-DAUKHI-2026 (eff 2027-03-01) and DAUKHI decree draft (12/2026); land/housing/RE laws eff 2027-07-01; CNVH law moved to the 3rd session, NHANTAI resolution not passed (Strategy).",
       "figs": [
        {
         "v": {
@@ -4725,12 +4820,12 @@
        },
        {
         "v": {
-         "vi": "31/12/2026",
-         "en": "31 Dec 2026"
+         "vi": "1/7/2027",
+         "en": "1 Jul 2027"
         },
         "l": {
-         "vi": "các mốc nghị quyết đến hạn",
-         "en": "resolution deadlines"
+         "vi": "đất đai, nhà ở, kinh doanh bất động sản",
+         "en": "land, housing, real estate"
         }
        }
       ]
@@ -4928,18 +5023,28 @@
        "vi": "TÀI CHÍNH · TÍN DỤNG",
        "en": "FINANCE · CREDIT"
       },
-      "vi": "Dư nợ tín dụng hơn 20,8 triệu tỷ đồng, tăng 11,94% từ đầu năm, tính đến ngày 26 tháng Mười, từ 11,59% cuối tháng Chín. Đây chưa phải số cuối tháng. Tín dụng bằng khoảng 146% GDP năm 2025.",
-      "en": "Credit outstanding is over 20.8 quadrillion dong, up 11.94% this year as of October 26, from 11.59% at the end of September. That is not a month-end figure. Credit was about 146% of GDP in 2025.",
+      "vi": "Dư nợ tín dụng khoảng 21 triệu tỷ đồng, tăng 13,26% từ đầu năm, tính đến ngày 13 tháng Mười Một, theo một nguồn báo chí; ngày 26 tháng Mười, mức tăng mới là 11,94%. Đây chưa phải số cuối tháng của Ngân hàng Nhà nước. Tín dụng bằng khoảng 146% GDP năm 2025.",
+      "en": "Credit outstanding is about 21 quadrillion dong, up 13.26% this year as of November 13, according to one press source; on October 26 the rise was 11.94%. This is not the State Bank's month-end figure. Credit was about 146% of GDP in 2025.",
       "play": false,
       "figs": [
        {
         "v": {
-         "vi": "> 20,8 triệu tỷ đồng",
-         "en": "> 20.8 quadrillion dong"
+         "vi": "≈ 21 triệu tỷ đồng",
+         "en": "≈ 21 quadrillion dong"
         },
         "l": {
-         "vi": "dư nợ tín dụng, 26/10/2026",
-         "en": "credit outstanding, 26 Oct 2026"
+         "vi": "dư nợ tín dụng, 13/11/2026, một nguồn",
+         "en": "credit outstanding, 13 Nov 2026, one source"
+        }
+       },
+       {
+        "v": {
+         "vi": "+13,26% · 13/11/2026",
+         "en": "+13.26% · 13 Nov 2026"
+        },
+        "l": {
+         "vi": "tín dụng từ đầu năm, một nguồn báo chí",
+         "en": "credit, year to date, one press source"
         }
        },
        {
@@ -4948,18 +5053,8 @@
          "en": "+11.94% · 26 Oct 2026"
         },
         "l": {
-         "vi": "từ đầu năm, tín dụng",
-         "en": "credit, year to date"
-        }
-       },
-       {
-        "v": {
-         "vi": "+11,59%",
-         "en": "+11.59%"
-        },
-        "l": {
-         "vi": "từ đầu năm đến 30/9/2026",
-         "en": "year to date, to 30 Sep 2026"
+         "vi": "tín dụng từ đầu năm, kỳ trước",
+         "en": "credit, year to date, previous reading"
         }
        },
        {
@@ -4973,7 +5068,7 @@
         }
        }
       ],
-      "src": "story_map banks fs-st-hero dek; data/finance.json monthly T10/26; Research: single-sourced, not end-month; say \"rose\", never \"slowed\"; 12.27 has no cut-off, not used."
+      "src": "data/finance.json flows Credit growth YTD (+13.26% to 13/11/2026, about 21 quadrillion; Deputy Governor Phạm Thanh Hà 18/11 via one outlet, Người Quan Sát; not a month-end figure; Finance 2026-11-20: never mix with the 26/10 pair 20.81 / 11.94%). Page: fs-st-hero dek and credit-target block show 13.26% (Ed 2026-11-20)."
      },
      {
       "tab": "banks",
@@ -4983,8 +5078,8 @@
        "vi": "TÀI CHÍNH · BƠM VÀ HÚT",
        "en": "FINANCE · INJECT AND DRAIN"
       },
-      "vi": "Ngân hàng Nhà nước bơm tiền qua thị trường mở. Dư nợ đạt đỉnh 483 nghìn tỷ đồng ngày 13 tháng Hai năm 2026; đến ngày 25 tháng Chín còn 186,9 nghìn tỷ, và ngày 12 tháng Mười Một là 112,1 nghìn tỷ. Tín phiếu hút tiền về không từ tháng Bảy năm 2025.",
-      "en": "The State Bank injects money through open-market operations. The balance peaked at 483 trillion dong on February 13, 2026; by September 25 it was 186.9 trillion, and on November 12, 112.1 trillion. Bills draining money have been at zero since July 2025.",
+      "vi": "Ngân hàng Nhà nước bơm tiền qua thị trường mở. Dư nợ đạt đỉnh 483 nghìn tỷ đồng ngày 13 tháng Hai năm 2026, còn 186,9 nghìn tỷ ngày 25 tháng Chín, và khoảng 83 nghìn tỷ sau tuần hút ròng đến ngày 20 tháng Mười Một. Từ ngày 23, chiều đổi lại: sau phiên 26, dư nợ khoảng 127 nghìn tỷ.",
+      "en": "The State Bank injects money through open-market operations. The balance peaked at 483 trillion dong on February 13, 2026, was 186.9 trillion on September 25, and about 83 trillion after a week of net draining to November 20. From the 23rd the flow reversed: after the 26th, the balance was about 127 trillion.",
       "big": true,
       "play": false,
       "figs": [
@@ -4994,8 +5089,8 @@
          "en": "483 trillion · Feb 13, 2026"
         },
         "l": {
-         "vi": "đỉnh dư nợ OMO, 13/2/2026",
-         "en": "OMO balance peak, Feb 13, 2026"
+         "vi": "đỉnh dư nợ OMO",
+         "en": "OMO balance peak"
         }
        },
        {
@@ -5004,22 +5099,32 @@
          "en": "186.9 trillion · Sep 25, 2026"
         },
         "l": {
-         "vi": "dư nợ OMO, 25/9/2026",
-         "en": "OMO balance, Sep 25, 2026"
+         "vi": "dư nợ OMO",
+         "en": "OMO balance"
         }
        },
        {
         "v": {
-         "vi": "112,1 nghìn tỷ · 12/11/2026",
-         "en": "112.1 tn · 12 Nov 2026"
+         "vi": "≈ 83 nghìn tỷ · 20/11",
+         "en": "≈ 83 tn · 20 Nov"
         },
         "l": {
-         "vi": "dư nợ OMO, 12/11/2026",
-         "en": "OMO balance, 12 Nov 2026"
+         "vi": "dư nợ sau tuần hút ròng",
+         "en": "balance after a week of draining"
+        }
+       },
+       {
+        "v": {
+         "vi": "từ 23/11 · ≈ 127 nghìn tỷ sau 26/11",
+         "en": "from 23 Nov · ≈ 127 tn after 26 Nov"
+        },
+        "l": {
+         "vi": "bơm ròng, dư nợ thị trường mở",
+         "en": "net injection, OMO balance"
         }
        }
       ],
-      "src": "story_map banks fs-st-money note (VBMA weekly); data/finance.json plumbing omo_outstanding 112,131 bn (12/11/2026; 105,592 at 5/11)."
+      "src": "story_map banks fs-st-money note (VBMA weekly peak/Sep); data/policy.json omo_rate history 2026-11-25 (wk 16–20/11 net withdrawal 10,825.96 bn, outstanding 83,151.45); data/finance.json liquidity_interbank (127,016 bn after 26/11). Finance: 'about 127 trillion'."
      },
      {
       "tab": "banks",
@@ -5210,8 +5315,8 @@
          "en": "7.00%"
         },
         "l": {
-         "vi": "liên ngân hàng cao nhất, 2/2026",
-         "en": "interbank peak, Feb 2026"
+         "vi": "liên ngân hàng qua đêm, bình quân tháng cao nhất, 2/2026",
+         "en": "overnight interbank, highest monthly average, Feb 2026"
         }
        },
        {
@@ -5342,8 +5447,8 @@
        "vi": "TÀI CHÍNH · BA LỰC CẢN",
        "en": "FINANCE · THREE BRAKES"
       },
-      "vi": "Ba lực vẫn cản việc hạ lãi suất điều hành: lạm phát 5,09% tháng Mười; tín dụng tăng 16,69% so với cùng kỳ, số tháng Chín; và Fed, nâng lên 3,75 đến 4% ngày 16 tháng Chín năm 2026, giữ nguyên ngày 28 tháng Mười, chỉ thấp hơn lãi suất thị trường mở 0,50 điểm. Đây là cơ chế, không phải dự báo.",
-      "en": "Three forces still block a policy-rate cut: inflation of 5.09% in October; credit up 16.69% year on year in September; and the Fed, raised to 3.75 to 4% on September 16, 2026 and held on October 28, just 0.50 points below the open-market rate. This is a mechanism, not a forecast.",
+      "vi": "Ba lực vẫn cản việc hạ lãi suất điều hành: lạm phát 5,09% tháng Mười; tín dụng tăng 16,69% so với cùng kỳ, số tháng Chín; và Fed, giữ trần 4% ngày 28 tháng Mười. Thị trường đặt 97,8% khả năng Fed tăng 0,25 điểm ngày 9 tháng Mười Hai; khoảng cách với lãi suất thị trường mở khi đó còn 0,25 điểm. Đây là cơ chế, không phải dự báo.",
+      "en": "Three forces still block a policy-rate cut: inflation of 5.09% in October; credit up 16.69% on the year in September; and the Fed, which held its upper bound at 4% on October 28. Markets give 97.8% odds of a 0.25-point rise on December 9, leaving a 0.25-point gap to the open-market rate. A mechanism, not a forecast.",
       "play": false,
       "figs": [
        {
@@ -5368,46 +5473,36 @@
        },
        {
         "v": {
-         "vi": "16/9/2026",
-         "en": "16 Sep 2026"
+         "vi": "4% · 28/10/2026",
+         "en": "4% · 28 Oct 2026"
         },
         "l": {
-         "vi": "Fed tăng lãi suất",
-         "en": "the Fed raises rates"
+         "vi": "trần lãi suất Fed, giữ nguyên",
+         "en": "Fed upper bound, held"
         }
        },
        {
         "v": {
-         "vi": "3,75–4%",
-         "en": "3.75–4%"
+         "vi": "97,8% · +0,25 điểm · 9/12",
+         "en": "97.8% · +0.25 points · 9 Dec"
         },
         "l": {
-         "vi": "biên độ lãi suất Fed, từ 16/9/2026",
-         "en": "Fed target range, from 16 Sep 2026"
+         "vi": "khả năng Fed tăng, đọc 25/11",
+         "en": "odds of a Fed rise, read 25 Nov"
         }
        },
        {
         "v": {
-         "vi": "28/10/2026",
-         "en": "28 Oct 2026"
+         "vi": "0,25 điểm",
+         "en": "0.25 points"
         },
         "l": {
-         "vi": "Fed giữ nguyên lãi suất",
-         "en": "the Fed holds"
-        }
-       },
-       {
-        "v": {
-         "vi": "0,50 điểm",
-         "en": "0.50 points"
-        },
-        "l": {
-         "vi": "thị trường mở trừ trần Fed, 10/2026",
-         "en": "open-market rate minus Fed upper bound, Oct 2026"
+         "vi": "khoảng cách còn lại nếu Fed tăng",
+         "en": "gap left if the Fed rises"
         }
        }
       ],
-      "src": "story_map banks fs-st-rates note (CPI +5.09% Oct 2026, OMO–Fed +0.50, credit +16.69% y/y at Sep); data/finance.json FINSYS fed_funds_upper and drivers fx_fed (16/9/2026 hike; 28/10/2026 hold)."
+      "src": "data/finance.json fed (28/10 hold; Dec +25bp 97.8% CME FedWatch 25/11 pre-PCE); story_map fs-st-rates note; data/geopolitics.json watch 2026-12-08 (gap 0.25 after a hike)."
      },
      {
       "tab": "banks",
@@ -5462,9 +5557,9 @@
        "vi": "TÀI CHÍNH · TỶ GIÁ",
        "en": "FINANCE · THE EXCHANGE RATE"
       },
-      "vi": "Cuối tháng Mười, giá bán của Vietcombank 25.990 đồng, thấp hơn trần 26.919 khoảng 3,57%. Tỷ giá trung tâm giảm về 25.600 đồng ngày 10 tháng Mười Một, rồi lên 25.623 đồng ngày 12 tháng Mười Một.",
-      "en": "At the end of October Vietcombank's selling rate of 25,990 was 3.57% below the 26,919 ceiling. The central rate eased to 25,600 dong on November 10, then stood at 25,623 on November 12.",
-      "play": false,
+      "vi": "Cuối tháng Mười, giá bán của Vietcombank 25.990 đồng, thấp hơn trần 26.919 khoảng 3,57%. Hãy xem tỷ giá trung tâm leo lên: 25.679 đồng ngày 25 tháng Mười Một, cao nhất trong chuỗi trên biểu đồ, rồi 25.676 đồng ngày 26. Cùng ngày, Vietcombank bán ra 26.020 đồng.",
+      "en": "At the end of October Vietcombank's selling rate of 25,990 was 3.57% below the 26,919 ceiling. Watch the central rate climb: 25,679 on November 25, the highest in the series on the chart, then 25,676 on the 26th. That day Vietcombank sold dollars at 26,020.",
+      "play": true,
       "figs": [
        {
         "v": {
@@ -5498,37 +5593,47 @@
        },
        {
         "v": {
-         "vi": "25.600 · 10/11/2026",
-         "en": "25,600 · 10 Nov 2026"
+         "vi": "25.679 · 25/11/2026",
+         "en": "25,679 · 25 Nov 2026"
         },
         "l": {
-         "vi": "tỷ giá trung tâm",
-         "en": "central rate"
+         "vi": "tỷ giá trung tâm, cao nhất trong chuỗi",
+         "en": "central rate, highest in the series"
         }
        },
        {
         "v": {
-         "vi": "25.623 · 12/11/2026",
-         "en": "25,623 · 12 Nov 2026"
+         "vi": "25.676 · 26/11",
+         "en": "25,676 · 26 Nov"
         },
         "l": {
-         "vi": "tỷ giá trung tâm",
-         "en": "central rate"
+         "vi": "tỷ giá trung tâm, điểm cuối",
+         "en": "central rate, last point"
+        }
+       },
+       {
+        "v": {
+         "vi": "26.020",
+         "en": "26,020"
+        },
+        "l": {
+         "vi": "giá bán Vietcombank, 26/11",
+         "en": "Vietcombank selling rate, 26 Nov"
         }
        }
       ],
-      "src": "story_map banks fs-st-fx note (25,990; 26,919; 3.57%); data/policy.json central_rate series (25,600 on 10/11, 25,623 on 12/11/2026)."
+      "src": "story_map fs-st-fx note (25,990; 26,919; 3.57%); data/policy.json central_rate (25,679 on 25/11 highest in series; 25,676 on 26/11 = chart end); data/finance.json market_6m (VCB sell 26,020 on 26/11, Hà Nội Mới)."
      },
      {
       "tab": "banks",
       "chap": "fs-st-fx",
       "target": "#fs-st-band",
       "k": {
-       "vi": "TÀI CHÍNH · MUA ĐÔ LA",
-       "en": "FINANCE · BUYING DOLLARS"
+       "vi": "TÀI CHÍNH · CHÀO MUA ĐÔ LA",
+       "en": "FINANCE · AN OFFER TO BUY DOLLARS"
       },
-      "vi": "Từ ngày 11 tháng Mười Một, Ngân hàng Nhà nước mua đô la giao ngay của các ngân hàng ở giá 25.500 đồng, mỗi thứ Hai và thứ Tư: lịch mua đầu tiên được công bố. Khác với hoán đổi, đô la mua vào cộng vào dự trữ và bơm thêm tiền đồng. Khối lượng chưa được công bố.",
-      "en": "Since November 11 the State Bank has bought dollars on the spot market from banks at 25,500 dong, every Monday and Wednesday: its first published schedule. Unlike the swap, the dollars bought add to reserves and put more dong into the system. The volumes have not been published.",
+      "vi": "Từ ngày 11 tháng Mười Một, Ngân hàng Nhà nước chào mua đô la giao ngay của các ngân hàng ở giá 25.500 đồng, mỗi thứ Hai và thứ Tư. Giá liên ngân hàng ngày 25 tháng Mười Một là 25.835 đồng, cao hơn giá chào, nên cửa mua gần như không có người bán. Ngân hàng Nhà nước chưa công bố kết quả.",
+      "en": "Since November 11 the State Bank has offered to buy dollars from banks on the spot market at 25,500 dong, every Monday and Wednesday. On November 25 the interbank rate was 25,835, above the bid, so the window has drawn almost no sellers. The State Bank has published no result.",
       "play": false,
       "figs": [
        {
@@ -5537,8 +5642,8 @@
          "en": "25,500 dong/USD"
         },
         "l": {
-         "vi": "giá mua giao ngay của Ngân hàng Nhà nước",
-         "en": "State Bank spot purchase price"
+         "vi": "giá chào mua giao ngay",
+         "en": "State Bank spot bid"
         }
        },
        {
@@ -5547,12 +5652,22 @@
          "en": "11 Nov 2026"
         },
         "l": {
-         "vi": "bắt đầu, thứ Hai và thứ Tư",
-         "en": "start; Mondays and Wednesdays"
+         "vi": "mở cửa mua, thứ Hai và thứ Tư",
+         "en": "window opens; Mondays and Wednesdays"
+        }
+       },
+       {
+        "v": {
+         "vi": "25.835 · 25/11",
+         "en": "25,835 · 25 Nov"
+        },
+        "l": {
+         "vi": "giá liên ngân hàng",
+         "en": "interbank rate"
         }
        }
       ],
-      "src": "data/policy.json fx_intervention 2026-11-11 (easing; first fixed schedule); data/finance.json sbv.operations 2026-11-11 (value null) and fx note ('unlike the swap, purchases add to FX reserves and inject VND'). #fs-st-band event list shows the 11/11 purchase (Finance answer)."
+      "src": "data/policy.json fx_intervention (bid 25,500 Mon/Wed from 11/11; no SBV result after 13/11; interbank 25,835 on 25/11); Finance view: 'banks sold little' is an inference, worded as 'almost no sellers'."
      },
      {
       "tab": "banks",
@@ -5686,20 +5801,10 @@
        "vi": "TÀI CHÍNH · ĐIỀU CẦN THEO DÕI",
        "en": "FINANCE · WHAT TO WATCH"
       },
-      "vi": "Sáu mốc cần theo dõi. Ngày 20 tháng Mười Một, thông tư mới về xử lý nợ xấu dự kiến có hiệu lực. Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi lên 95% từ 85%, theo cách tính mới, cùng chuẩn thanh khoản Basel III. Và mỗi thứ Hai, thứ Tư, các phiên mua đô la của Ngân hàng Nhà nước.",
-      "en": "Six markers to watch. On November 20, a new circular on bad-debt resolution is due to take effect. On December 1, the loan-to-deposit cap rises from 85% to 95% under a new formula, with Basel III liquidity standards. And every Monday and Wednesday, the State Bank's dollar purchases.",
+      "vi": "Các mốc cần theo dõi. Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi lên 95% từ 85%, theo cách tính mới, cùng chuẩn thanh khoản Basel III. Đầu tháng Mười Hai, số tín dụng cuối tháng Mười Một của Ngân hàng Nhà nước. Và thanh khoản cuối năm: lãi suất qua đêm đã lên 4,9%.",
+      "en": "Markers to watch. On December 1, the loan-to-deposit cap rises from 85% to 95% under a new formula, with Basel III liquidity standards. In early December, the State Bank's end-November credit figure. And year-end liquidity: the overnight rate has already risen to 4.9%.",
       "big": true,
       "figs": [
-       {
-        "v": {
-         "vi": "20/11/2026",
-         "en": "20 Nov 2026"
-        },
-        "l": {
-         "vi": "Thông tư 33/2026, xử lý nợ xấu",
-         "en": "Circular 33/2026, bad debt"
-        }
-       },
        {
         "v": {
          "vi": "1/12/2026",
@@ -5722,16 +5827,16 @@
        },
        {
         "v": {
-         "vi": "thứ Hai, thứ Tư",
-         "en": "Mon, Wed"
+         "vi": "4,9% · 25/11",
+         "en": "4.9% · 25 Nov"
         },
         "l": {
-         "vi": "phiên mua đô la, khối lượng chưa công bố",
-         "en": "dollar purchases, volumes unpublished"
+         "vi": "lãi suất qua đêm",
+         "en": "overnight rate"
         }
        }
       ],
-      "src": "rendered fs-st-watch (33/2026/TT-NHNN effective date from a document listing, full text not checked; 50/2026/TT-NHNN); data/policy.json fx_intervention 2026-11-11 (swap take-up item replaced: ~50 tn reported 9/11)."
+      "src": "rendered fs-st-watch (LDR cap and Basel III 1/12, 50/2026/TT-NHNN); Finance watch (SBV credit early Dec); data/finance.json liquidity_interbank (ON 4.90 on 25/11)."
      },
      {
       "tab": "banks",
@@ -5740,10 +5845,10 @@
        "vi": "TÀI CHÍNH · ĐIỀU CẦN THEO DÕI",
        "en": "FINANCE · WHAT TO WATCH"
       },
-      "vi": "Ngày 8 và 9 tháng Mười Hai, Fed họp; ngày 11 tháng Mười Một, thị trường đặt 88,8% khả năng tăng 0,25 điểm. Ngày 31 tháng Mười Hai, mục tiêu tín dụng 15%, còn 3,06 điểm tính từ số ngày 26 tháng Mười. Và hằng tháng, lãi suất mới: mức giảm có tới được 1,5 đến 2 điểm hay không.",
-      "en": "On December 8 and 9, the Fed meets; on November 11 markets put the odds of a 0.25-point rise at 88.8%. On December 31, the 15% credit target, with 3.06 points left as of October 26. And month by month, new rates: whether the cuts reach the 1.5 to 2 points asked.",
+      "vi": "Ngày 8 và 9 tháng Mười Hai, Fed họp; theo mức định giá đọc ngày 25 tháng Mười Một, thị trường đặt 97,8% khả năng tăng 0,25 điểm. Ngày 31 tháng Mười Hai, mục tiêu tín dụng khoảng 15%: còn 1,74 điểm, tính từ số ngày 13 tháng Mười Một. Và hằng tháng, lãi suất mới có giảm tới 1,5 đến 2 điểm hay không.",
+      "en": "On December 8 and 9, the Fed meets; on pricing read on November 25, markets put the odds of a 0.25-point rise at 97.8%. On December 31, the credit target of about 15%: 1.74 points are left, counting from November 13. And month by month, whether new rates fall by the 1.5 to 2 points asked.",
       "play": false,
-      "src": "rendered fs-st-watch; data/finance.json fx_fed (next meeting 8–9 Dec 2026); data/finance.json fed (CME FedWatch 11/11/2026: 88.8% +25bp, 11.2% +50bp).",
+      "src": "rendered fs-st-watch; data/finance.json fed.upcoming (97.8% +25bp, CME FedWatch 25/11 pre-PCE); credit +13.26% to 13/11 (one press source, nothing newer).",
       "figs": [
        {
         "v": {
@@ -5757,8 +5862,8 @@
        },
        {
         "v": {
-         "vi": "88,8% · +0,25 điểm · 11/11",
-         "en": "88.8% · +0.25 points · 11 Nov"
+         "vi": "97,8% · +0,25 điểm · 25/11",
+         "en": "97.8% · +0.25 points · 25 Nov"
         },
         "l": {
          "vi": "khả năng Fed tăng, CME FedWatch",
@@ -5777,8 +5882,8 @@
        },
        {
         "v": {
-         "vi": "15% · còn 3,06 điểm",
-         "en": "15% · 3.06 points left"
+         "vi": "≈ 15% · còn 1,74 điểm",
+         "en": "≈ 15% · 1.74 points left"
         },
         "l": {
          "vi": "mục tiêu tín dụng 2026",
@@ -5787,12 +5892,12 @@
        },
        {
         "v": {
-         "vi": "26/10/2026",
-         "en": "26 Oct 2026"
+         "vi": "13/11/2026",
+         "en": "13 Nov 2026"
         },
         "l": {
-         "vi": "ngày chốt số tín dụng",
-         "en": "credit cut-off date"
+         "vi": "ngày chốt số tín dụng, một nguồn",
+         "en": "credit cut-off date, one source"
         }
        },
        {
@@ -6047,8 +6152,8 @@
        "vi": "CHÍNH SÁCH · HAI BƯỚC NỚI MỚI",
        "en": "POLICY · TWO NEW EASING MOVES"
       },
-      "vi": "Hai chấm mới trên dòng thời gian, cùng ngày 11 tháng Mười Một, đều là nới lỏng: Ngân hàng Nhà nước bắt đầu mua đô la giao ngay, và Thủ tướng nâng hạn mức vay thương mại nước ngoài tự vay, tự trả từ khoảng 6,1 tỷ lên 10 tỷ USD một năm.",
-      "en": "Two new dots on the timeline, both on November 11, are easing moves: the State Bank began buying dollars on the spot market, and the Prime Minister raised the cap on self-guaranteed foreign commercial borrowing from about 6.1 to 10 billion dollars a year.",
+      "vi": "Hai chấm trên dòng thời gian, cùng ngày 11 tháng Mười Một, đều được ghi là nới lỏng: Ngân hàng Nhà nước mở cửa mua đô la giao ngay, dù đến ngày 13 tháng Mười Một chưa ghi nhận giao dịch nào; và Thủ tướng nâng hạn mức vay thương mại nước ngoài tự vay, tự trả từ khoảng 6,1 tỷ lên 10 tỷ USD một năm.",
+      "en": "Two dots on the timeline, both on November 11, are recorded as easing moves: the State Bank opened a window to buy dollars on the spot market, though no sale had been recorded through November 13; and the Prime Minister raised the cap on self-guaranteed foreign commercial borrowing from about 6.1 to 10 billion dollars a year.",
       "play": false,
       "figs": [
        {
@@ -6063,6 +6168,16 @@
        },
        {
         "v": {
+         "vi": "13/11/2026",
+         "en": "13 Nov 2026"
+        },
+        "l": {
+         "vi": "chưa ghi nhận giao dịch mua đô la",
+         "en": "no dollar purchase recorded"
+        }
+       },
+       {
+        "v": {
          "vi": "≈ 6,1 → 10 tỷ USD/năm",
          "en": "≈ 6.1 → 10 bn USD/yr"
         },
@@ -6072,7 +6187,7 @@
         }
        }
       ],
-      "src": "data/policy.json fx_intervention 2026-11-11 (easing, blue dot on #pol-six) and external_commercial_borrowing_limit (352/QĐ-TTg ~USD 6.124bn → 2184/QĐ-TTg 11/11/2026 USD 10bn/yr, easing; orange diamond on #pol-six). Policy answer 2026-11-13."
+      "src": "data/policy.json fx_intervention 2026-11-11 (easing dot on #pol-six; no transaction recorded through 13/11) and external_commercial_borrowing_limit (2184/QĐ-TTg 11/11/2026, ~USD 6.124bn → 10bn/yr)."
      },
      {
       "tab": "banks",
@@ -6199,8 +6314,8 @@
        "vi": "CHÍNH SÁCH · TIỀN TỆ",
        "en": "POLICY · MONETARY"
       },
-      "vi": "Phía tiền tệ: lãi suất thị trường mở 4,5%, trần lãi suất tiền gửi kỳ hạn 1 đến dưới 6 tháng 4,75%, và tỷ giá trung tâm 25.623 đồng một đô la ngày 12 tháng Mười Một.",
-      "en": "On the monetary side: the open-market rate is 4.5%, the deposit-rate cap for 1 to under 6 months is 4.75%, and the central rate was 25,623 dong to the dollar on November 12.",
+      "vi": "Phía tiền tệ: lãi suất thị trường mở 4,5%, trần lãi suất tiền gửi kỳ hạn 1 đến dưới 6 tháng 4,75%, và tỷ giá trung tâm 25.676 đồng một đô la ngày 26 tháng Mười Một.",
+      "en": "On the monetary side: the open-market rate is 4.5%, the deposit-rate cap for 1 to under 6 months is 4.75%, and the central rate was 25,676 dong to the dollar on November 26.",
       "play": false,
       "figs": [
        {
@@ -6225,8 +6340,8 @@
        },
        {
         "v": {
-         "vi": "25.623 · 12/11/2026",
-         "en": "25,623 · 12 Nov 2026"
+         "vi": "25.676 · 26/11/2026",
+         "en": "25,676 · 26 Nov 2026"
         },
         "l": {
          "vi": "tỷ giá trung tâm",
@@ -6234,7 +6349,7 @@
         }
        }
       ],
-      "src": "data/policy.json instruments (OMO 4.5% held 9/11, deposit cap, central rate 25,623 at 12/11/2026)"
+      "src": "data/policy.json instruments (OMO 4.5%, deposit cap 4.75%, central_rate current_value 25,676 effective 2026-11-26)"
      },
      {
       "tab": "banks",
@@ -6243,19 +6358,29 @@
        "vi": "CHÍNH SÁCH · ĐIỀU CẦN THEO DÕI",
        "en": "POLICY · WHAT TO WATCH"
       },
-      "vi": "Cần theo dõi: Quốc hội họp đợt hai ngày 20 và 21 tháng Mười Một; chưa có đề xuất gia hạn mức giảm thuế giá trị gia tăng, vốn hết hạn ngày 31 tháng Mười Hai, và đến ngày 12 tháng Mười Một Bộ Tài chính mới đang nghiên cứu. Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi mới có hiệu lực.",
-      "en": "To watch: the National Assembly sits again on November 20 and 21; no extension of the VAT cut, which expires on December 31, has been proposed, and as of November 12 the Finance Ministry was only studying one. On December 1, the new loan-to-deposit cap takes effect.",
+      "vi": "Cần theo dõi: luật sửa đổi ba luật thuế, Quốc hội thông qua ngày 20 tháng Mười Một với 475 trên 477 đại biểu có mặt, có hiệu lực từ ngày 1 tháng Một năm 2027. Mức giảm thuế giá trị gia tăng hết hạn ngày 31 tháng Mười Hai; Quốc hội bế mạc mà không gia hạn. Ngày 1 tháng Mười Hai, trần cho vay trên tiền gửi mới có hiệu lực.",
+      "en": "To watch: the law amending three tax laws, passed on November 20 by 475 of the 477 deputies present, takes effect on January 1, 2027. The VAT cut expires on December 31; the National Assembly closed without extending it. On December 1, the new loan-to-deposit cap takes effect.",
       "big": true,
       "play": false,
       "figs": [
        {
         "v": {
-         "vi": "20–21/11/2026",
-         "en": "20–21 Nov 2026"
+         "vi": "20/11/2026 · 475/477",
+         "en": "20 Nov 2026 · 475/477"
         },
         "l": {
-         "vi": "Quốc hội họp đợt hai",
-         "en": "National Assembly, phase two"
+         "vi": "luật thuế sửa đổi, đại biểu có mặt tán thành",
+         "en": "tax amendments, deputies present in favour"
+        }
+       },
+       {
+        "v": {
+         "vi": "1/1/2027",
+         "en": "Jan 1, 2027"
+        },
+        "l": {
+         "vi": "luật thuế sửa đổi có hiệu lực",
+         "en": "tax amendments take effect"
         }
        },
        {
@@ -6270,16 +6395,6 @@
        },
        {
         "v": {
-         "vi": "12/11/2026",
-         "en": "12 Nov 2026"
-        },
-        "l": {
-         "vi": "Bộ Tài chính nghiên cứu gia hạn",
-         "en": "Finance Ministry studying extension"
-        }
-       },
-       {
-        "v": {
          "vi": "1/12/2026",
          "en": "Dec 1, 2026"
         },
@@ -6289,7 +6404,7 @@
         }
        }
       ],
-      "src": "data/policy.json vat_cut_2pct (studying, 12/11; Policy: no draft, nothing on the 20–21/11 agenda; last extension was an NA resolution), fis.stance; strategy_directives.json party_direction.next (phase 2); rendered fs-st-watch."
+      "src": "data/policy.json cit_law_2025 future history 2027-01-01 (passed 20/11, 475/477), vat_cut_2pct (no extension as of 27/11; NA closed 21/11); rendered fs-st-watch."
      }
     ]
    },
@@ -6977,23 +7092,56 @@
       "tab": "invest",
       "chap": "iv-st-cal",
       "k": {
-       "vi": "CHỨNG KHOÁN · CẦN THEO DÕI",
-       "en": "STOCK MARKET · WHAT TO WATCH"
+       "vi": "CHỨNG KHOÁN · SAU NGÀY CHỐT SỐ LIỆU",
+       "en": "STOCKS · AFTER THE DATA CUT-OFF"
       },
-      "vi": "Cần theo dõi: ngày 20 tháng Mười Một, PV Gas trả cổ tức 25%. Ngày 3 tháng Mười Hai, Cục Thống kê công bố số liệu tháng Mười Một. Ngày 31 tháng Mười Hai, các dự báo VN-Index cuối năm sẽ gặp con số thực tế. Và ngày 22 tháng Ba năm 2027, đợt giải ngân thứ hai của FTSE.",
-      "en": "What to watch: on November 20, PV Gas pays a 25% dividend. On December 3, the statistics office releases November data. On December 31, the year-end VN-Index forecasts meet the actual figure. And on March 22, 2027, FTSE's second tranche of inflows.",
-      "play": false,
+      "vi": "Các biểu đồ ở đây dừng ở ngày 30 tháng Mười. Sau đó, ngày 26 tháng Mười Một, VN-Index đóng cửa quanh 1.630 điểm, số tạm tính, một ngày sau khi Mỹ đề xuất thuế bổ sung tới 35% với hàng Việt Nam. Đây là mô tả, không phải khuyến nghị.",
+      "en": "The charts here stop on October 30. Since then, on November 26, the VN-Index closed around 1,630, a provisional figure, the day after the US proposed extra duties of up to 35% on Vietnamese goods. This describes; it does not recommend.",
+      "src": "Investing answer 2026-11-27: no Stock Market chart past 30/10, the fall belongs in dated text; data/finance.json market_6m (1,629.68 on 26/11, provisional); data/geopolitics.json us-s301-overcap.",
       "figs": [
        {
         "v": {
-         "vi": "20/11/2026 · 25%",
-         "en": "20 Nov 2026 · 25%"
+         "vi": "30/10/2026",
+         "en": "30 Oct 2026"
         },
         "l": {
-         "vi": "PV Gas trả cổ tức (dự kiến)",
-         "en": "PV Gas dividend (expected)"
+         "vi": "ngày chốt số liệu biểu đồ",
+         "en": "chart data cut-off"
         }
        },
+       {
+        "v": {
+         "vi": "≈ 1.630 điểm · 26/11",
+         "en": "≈ 1,630 points · 26 Nov"
+        },
+        "l": {
+         "vi": "VN-Index đóng cửa, tạm tính",
+         "en": "VN-Index close, provisional"
+        }
+       },
+       {
+        "v": {
+         "vi": "tới 35%",
+         "en": "up to 35%"
+        },
+        "l": {
+         "vi": "thuế bổ sung Mỹ đề xuất, 25/11",
+         "en": "US proposed extra duty, 25 Nov"
+        }
+       }
+      ]
+     },
+     {
+      "tab": "invest",
+      "chap": "iv-st-cal",
+      "k": {
+       "vi": "CHỨNG KHOÁN · CẦN THEO DÕI",
+       "en": "STOCK MARKET · WHAT TO WATCH"
+      },
+      "vi": "Cần theo dõi: ngày 3 tháng Mười Hai, Cục Thống kê công bố số liệu tháng Mười Một. Ngày 31 tháng Mười Hai, các dự báo VN-Index cuối năm gặp con số thực tế. Ngày 1 tháng Ba năm 2027, Luật Chứng khoán sửa đổi có hiệu lực; ngày 1 tháng Sáu, Luật Điện lực sửa đổi. Và ngày 22 tháng Ba, đợt giải ngân thứ hai của FTSE.",
+      "en": "What to watch: on December 3, the statistics office releases November data. On December 31, the year-end VN-Index forecasts meet the actual figure. On March 1, 2027, the amended Securities Law takes effect; on June 1, the amended Electricity Law. And on March 22, FTSE's second tranche of inflows.",
+      "play": false,
+      "figs": [
        {
         "v": {
          "vi": "3/12/2026",
@@ -7016,6 +7164,26 @@
        },
        {
         "v": {
+         "vi": "1/3/2027",
+         "en": "Mar 1, 2027"
+        },
+        "l": {
+         "vi": "Luật Chứng khoán sửa đổi có hiệu lực",
+         "en": "amended Securities Law takes effect"
+        }
+       },
+       {
+        "v": {
+         "vi": "1/6/2027",
+         "en": "Jun 1, 2027"
+        },
+        "l": {
+         "vi": "Luật Điện lực sửa đổi có hiệu lực",
+         "en": "amended Electricity Law takes effect"
+        }
+       },
+       {
+        "v": {
          "vi": "22/3/2027",
          "en": "Mar 22, 2027"
         },
@@ -7025,7 +7193,7 @@
         }
        }
       ],
-      "src": "rendered iv-st-cal (GAS 20/11/2026); data/invest_macro.json MACRO.events (NSO 03/12); invest_research.json _market events (22/03/2027 FTSE). Past 3/11 release dropped."
+      "src": "data/invest_macro.json MACRO.events (03/12 NSO; 01/03/2027 Securities Law; 21/11 Electricity Law passed 488/489, eff 01/06/2027; 22/03/2027 FTSE tranche 2)."
      }
     ]
    },
@@ -7343,8 +7511,8 @@
        "vi": "MÔ PHỎNG · CÒN FED?",
        "en": "SIMULATION · AND THE FED?"
       },
-      "vi": "Còn Fed? Ngày 16 tháng Chín năm 2026, Fed nâng lãi suất thêm 0,25 điểm, rồi giữ nguyên ngày 28 tháng Mười, với tỷ lệ phiếu 10–2. Trần lãi suất Fed vẫn thấp hơn lãi suất tái cấp vốn 0,50 điểm, nên đây chưa phải lực đẩy chính. Áp lực chủ yếu đến từ trong nước.",
-      "en": "And the Fed? On September 16, 2026, it raised its rate by 0.25 points, then held on October 28, by a vote of 10–2. Its upper bound remains 0.50 points below the refinancing rate, so it is not the main push. The pressure is mainly domestic.",
+      "vi": "Còn Fed? Ngày 16 tháng Chín năm 2026, Fed nâng lãi suất thêm 0,25 điểm, rồi giữ nguyên ngày 28 tháng Mười, với tỷ lệ phiếu 10–2. Trần lãi suất Fed vẫn thấp hơn lãi suất tái cấp vốn 0,50 điểm, nên chưa phải lực đẩy chính. Nhưng thị trường đặt 97,8% khả năng Fed tăng tiếp trong tháng Mười Hai.",
+      "en": "And the Fed? On September 16, 2026, it raised its rate by 0.25 points, then held on October 28, by a vote of 10–2. Its upper bound remains 0.50 points below the refinancing rate, so it is not the main push. But markets put the odds of another rise in December at 97.8%.",
       "play": false,
       "figs": [
        {
@@ -7396,9 +7564,19 @@
          "vi": "trần Fed trừ tái cấp vốn, 10/2026",
          "en": "Fed upper bound minus refinancing rate, Oct 2026"
         }
+       },
+       {
+        "v": {
+         "vi": "97,8%",
+         "en": "97.8%"
+        },
+        "l": {
+         "vi": "khả năng Fed tăng 12/2026, đọc 25/11",
+         "en": "odds of a Dec 2026 Fed rise, read 25 Nov"
+        }
        }
       ],
-      "src": "data/simulation.json Fed lever (latest_period \"2026-10 (hold on 28/10; +0.25 on 16/9)\", note: hold 10-2); data/finance.json fed_upper note (vote 10–2); rendered sim-st-story forces."
+      "src": "data/finance.json fed (16/9 hike, 28/10 hold 10–2; Dec +25bp 97.8% CME FedWatch 25/11). Fed pricing added 2026-11-27."
      },
      {
       "tab": "sim",
