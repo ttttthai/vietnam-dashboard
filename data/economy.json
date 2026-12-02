@@ -2,9 +2,10 @@
  "_meta": {
   "owner": "Economy agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-02",
   "cpi_model_note": "CPI_BASKET (CPI groups: 2020 basket weights, y/y by month, sub-items) and the CPI projection inputs CPI_FC_SCEN, CPI_FC_TEMPLATE, CPI_FC_VAT_JAN27, CPI_FC_DRIVERS moved here from the page on 2026-10-10 (user decision recorded in data/research/animation_plan.md); the Economy agent owns and refreshes them.",
-  "weekly_2026_11_27": "Fuel ceilings of 26/11 (sixth November cut) in CPI_FC_DRIVERS[1]; VAT driver: no extension as of 27/11, NA session closed 21/11 without one; inv.ytd_latest_public_investment_mof.weekly_latest (19/11, 77.3%); IMF Article IV staff statement (9.2% / 8.9%) noted under projections gdp_growth_pct_imf.article_iv_nov2026 and CPI_FC_INST[0]. No NSO, MoF monthly, SBV BoP or forecast-vintage release fell in 20–27/11 (next 03/12)."
+  "weekly_2026_11_27": "Fuel ceilings of 26/11 (sixth November cut) in CPI_FC_DRIVERS[1]; VAT driver: no extension as of 27/11, NA session closed 21/11 without one; inv.ytd_latest_public_investment_mof.weekly_latest (19/11, 77.3%); IMF Article IV staff statement (9.2% / 8.9%) noted under projections gdp_growth_pct_imf.article_iv_nov2026 and CPI_FC_INST[0]. No NSO, MoF monthly, SBV BoP or forecast-vintage release fell in 20–27/11 (next 03/12).",
+  "outlook_2026_12_02": "Direct user task: ECONFLOW.outlook added (government targets as main assumption); budget 2027 plan column appended with status array; 9M-2026 nominal GDP and derived deflator; 2027 targets with resolution numbers (NQ 47, NQ 48/2026/QH16)."
  },
  "ECONFLOW": {
   "gdp": {
@@ -296,7 +297,8 @@
      "Q1": 8.15,
      "Q2": 8.81,
      "Q3": 9.95,
-     "note": "Q1/Q2 as quoted in the Q3 release (03/10/2026)"
+     "note": "Q1/Q2 as quoted in the Q3 release (03/10/2026)",
+     "revision_note": "Q1-2026 first release 7.83% (03/04/2026) → 8.15% (as of the Q3 release)."
     },
     "9M_2026_structure_pct": {
      "agri_forestry_fishery": 10.65,
@@ -401,6 +403,47 @@
      },
      "missing": "2018–2023 not collected this run (NSO PxWeb V03 blocked; one search per year needed).",
      "verified": "search-engine excerpt (page fetch blocked by egress proxy), 2026-10-07"
+    },
+    "levels_2026": {
+     "periods": [
+      "Q1-2026",
+      "Q2-2026",
+      "Q3-2026",
+      "H1-2026",
+      "9M-2026"
+     ],
+     "nominal_bn": [
+      3150030,
+      3497356,
+      3698334,
+      6647385,
+      10345719
+     ],
+     "real_2020p_bn": [
+      2597577,
+      2865566,
+      3004778,
+      5463142,
+      8467921
+     ],
+     "yoy_real_pct": [
+      8.15,
+      8.81,
+      9.95,
+      8.49,
+      9.01
+     ],
+     "basis": [
+      "Q1 = H1 − Q2 (derived)",
+      "sơ bộ (preliminary)",
+      "ước tính (estimate)",
+      "sơ bộ",
+      "ước tính"
+     ],
+     "unit": "bn VND; real at 2020 prices",
+     "source": "https://www.nso.gov.vn/wp-content/uploads/2026/10/02.-Bieu-thang-9.2026.xlsx",
+     "verified": "primary xlsx read 2026-12-02",
+     "revision_note": "Q1-2026 was first released at 7.83% (nominal 3,142,296; real 2,589,918, NSO Apr-2026 xlsx https://www.nso.gov.vn/wp-content/uploads/2026/04/02.-Bieu-T3.2026-2.xlsx); now 8.15% (nominal 3,150,030 derived)."
     }
    },
    "basis": [
@@ -1782,7 +1825,8 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
    ],
    "revenue": {
     "total": [
@@ -1794,7 +1838,8 @@
      1770776,
      2057544,
      2650100,
-     2529467
+     2529467,
+     3334338
     ],
     "domestic": [
      1155293,
@@ -1805,7 +1850,8 @@
      1483781,
      1723643,
      2279900,
-     2199967
+     2199967,
+     2949500
     ],
     "crude_oil": [
      66048,
@@ -1816,7 +1862,8 @@
      61971,
      58646,
      48000,
-     43000
+     43000,
+     52000
     ],
     "import_export": [
      202540,
@@ -1827,7 +1874,8 @@
      219651,
      272006,
      319800,
-     278000
+     278000,
+     323800
     ],
     "grants": [
      7780,
@@ -1838,9 +1886,11 @@
      5373,
      3249,
      null,
-     8500
+     8500,
+     9000
     ],
     "vat": [
+     null,
      null,
      null,
      null,
@@ -1860,6 +1910,7 @@
      null,
      null,
      null,
+     null,
      null
     ],
     "pit": [
@@ -1871,9 +1922,11 @@
      157034,
      186350,
      null,
-     237037
+     237037,
+     null
     ],
     "special_consumption": [
+     null,
      null,
      null,
      null,
@@ -1893,7 +1946,8 @@
      37267,
      40333,
      null,
-     43846
+     43846,
+     null
     ],
     "land_use_fees": [
      147815,
@@ -1904,7 +1958,8 @@
      153769,
      232927,
      null,
-     474165
+     474165,
+     null
     ],
     "lottery": [
      29440,
@@ -1915,7 +1970,8 @@
      45844,
      49990,
      null,
-     57716
+     57716,
+     null
     ],
     "fees_charges": [
      69940,
@@ -1926,7 +1982,8 @@
      79618,
      95870,
      null,
-     110135
+     110135,
+     null
     ]
    },
    "expenditure": {
@@ -1939,7 +1996,8 @@
      1936912,
      2148477,
      2401500,
-     3159106
+     3159106,
+     4073935
     ],
     "development_investment": [
      393304,
@@ -1950,7 +2008,8 @@
      723839,
      720862,
      732000,
-     1120227
+     1120227,
+     1755679
     ],
     "recurrent": [
      931859,
@@ -1961,7 +2020,8 @@
      1117207,
      1320495,
      1553000,
-     1808996
+     1808996,
+     2061313
     ],
     "interest": [
      106584,
@@ -1972,7 +2032,8 @@
      89323,
      102571,
      109400,
-     121131
+     121131,
+     null
     ],
     "aid": [
      1460,
@@ -1983,7 +2044,8 @@
      1741,
      1739,
      null,
-     6300
+     6300,
+     null
     ],
     "reserve_fund": [
      298,
@@ -1994,7 +2056,8 @@
      3590,
      1453,
      null,
-     100
+     100,
+     null
     ]
    },
    "deficit": [
@@ -2006,7 +2069,8 @@
     291564,
     323308,
     400163,
-    605800
+    605800,
+    739597
    ],
    "deficit_pct_gdp": [
     2.8,
@@ -2017,7 +2081,8 @@
     2.83,
     2.8,
     3.1,
-    4.2
+    4.2,
+    4.5
    ],
    "basis": [
     "final",
@@ -2028,6 +2093,7 @@
     "final",
     "final",
     "estimate",
+    "plan",
     "plan"
    ],
    "exec_9M2026": {
@@ -4524,7 +4590,7 @@
     "caveat": "Revenue minus expenditure is −622.2 tn, not −598.3 tn; the reports do not explain the difference. +14% yoy implies a 2025 base near 2,680 tn, above the 2,650.1 tn held (a later 2025 vintage)."
    },
    "plan_2027_draft": {
-    "status": "Government proposal to the NA 2nd session (published 24/10/2026). VOTED on 09/11/2026 — the adopted figures are in plan_2027_resolution (totals match this draft to rounding: revenue 3,334,338 vs 3,334,300; deficit 739,597 vs 740,000). The 2027 column is not yet appended to years/basis because the page reads the last column as the 2026 plan and this key as 'not voted' (render change requested 2026-11-13).",
+    "status": "Government proposal to the NA 2nd session (published 24/10/2026). VOTED on 09/11/2026 — the adopted figures are in plan_2027_resolution (totals match this draft to rounding: revenue 3,334,338 vs 3,334,300; deficit 739,597 vs 740,000). The 2027 column is not yet appended to years/basis because the page reads the last column as the 2026 plan and this key as 'not voted' (render change requested 2026-11-13). Column appended 2026-12-02 from plan_2027_resolution (adopted totals) with draft revenue-by-source lines.",
     "unit": "bn VND",
     "revenue_total": 3334300,
     "revenue_pct_gdp": 20.2,
@@ -4603,7 +4669,12 @@
     "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-10442489.html",
     "alt_url": "https://thoibaotaichinhvietnam.vn/thong-qua-du-toan-ngan-sach-2027-tong-chi-hon-4-trieu-ty-dong-206607.html",
     "verified": "press pages read 2026-11-13",
-    "column_status": "2027 plan adopted by the NA on 09/11/2026 (this block). Not yet appended to budget.years/basis because the page still reads the last column as the 2026 plan and labels plan_2027_draft as a proposal; render change requested 2026-11-13. When the render reads plan_2027_resolution, append 2027 (basis 'plan': revenue 3,334,338; expenditure 4,073,935; development 1,755,679; recurrent 2,061,313; deficit 739,597; 4.5% GDP; other lines null)."
+    "column_status": "Appended to budget.years/basis as 2027 'plan' on 2026-12-02 (direct user task); see col_2027_note.",
+    "resolution_no": "48/2026/QH16",
+    "resolution_url": "https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-quyet-48-2026-qh16-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-186-116148-article.html",
+    "borrowing_for_principal_repayment": 539717,
+    "borrowing_note": "Of total borrowing 1,279,717, 539,717 is borrowing to repay principal (per the resolution annex, as reported by VCCI 11/11/2026: https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien). 739,597 + 539,717 = 1,279,314, 403 short of 1,279,717 (local-budget borrowing items, not explained in the sources).",
+    "wage_reform_2027": 80400
    },
    "final_accounts_2025": {
     "period": "FY2025",
@@ -4624,6 +4695,73 @@
     "url": "https://nhandan.vn/quoc-hoi-phe-chuan-quyet-toan-ngan-sach-nha-nuoc-nam-2025-post1002355.html",
     "verified": "page read 2026-11-20 (Research, weekly run): 4.267.354; 4.560.931; 400.163 tỷ = 3,1% GDP; 763.909; 458/461",
     "added": "2026-11-20 by Research (weekly pre-approved run), same figures as data/policy.json POLICY.fis budget_outturn 2026-11-13"
+   },
+   "status": [
+    "actual",
+    "actual",
+    "actual",
+    "actual",
+    "actual",
+    "actual",
+    "actual",
+    "estimate",
+    "plan",
+    "plan"
+   ],
+   "status_note": {
+    "actual": "final accounts (quyết toán) approved by the NA — 2018–2024",
+    "estimate": "2025: revenue and spending are the MoF Jan-2026 cash-basis execution estimate; deficit and deficit_pct_gdp are the final accounts approved 13/11/2026 (mixed column, see qc_note)",
+    "plan": "dự toán voted by the NA: 2026 (Nov-2025) and 2027 (NQ 48/2026/QH16, 09/11/2026). For 2026 the outturn-to-date is in exec_10M2026 and the MoF full-year estimate in estimate_2026_mof_oct2026; y2026_plan_vs_outturn compares them.",
+    "same_as_basis": "status mirrors basis (final→actual); it is added because the user asked for an actual/estimate/plan flag."
+   },
+   "col_2027_note": {
+    "added": "2026-12-02 (direct user task)",
+    "adopted_lines": "total revenue 3,334,338; total expenditure 4,073,935; development investment 1,755,679; recurrent incl. wage reform 2,061,313; deficit 739,597 = 4.5% GDP — NQ 48/2026/QH16, voted 09/11/2026 (https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-quyet-48-2026-qh16-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-186-116148-article.html)",
+    "draft_lines": "revenue.domestic 2,949,500, crude_oil 52,000, grants 9,000 and import_export 323,800 (= gross 531,000 − VAT refunds 207,200, the net convention of earlier columns) are the Government proposal of 24/10/2026 (plan_2027_draft); the resolution publishes revenue by source only in its annexes, not found. Draft sum 3,334,300 vs adopted 3,334,338 (38 bn gap).",
+    "null_lines": "interest, aid, reserve_fund and revenue tax lines: not published in any source found. Spending other than development and recurrent (256,943 = 4,073,935 − 1,755,679 − 2,061,313, derived) includes interest, aid, national reserves, lending, contingency (108,350) and the financial reserve fund. One search excerpt gave 138,493 for 'dự trữ quốc gia, trả nợ lãi, viện trợ, cho vay' but no page carrying it was read, so it is not stored.",
+    "render_note": "The page's year slider text still reads 'Final accounts to 2024, 2025 estimate, 2026 plan' (hard-coded); with 2027 appended it should add '2027 plan'."
+   },
+   "y2026_plan_vs_outturn": {
+    "as_of": "2026-12-02",
+    "unit": "bn VND",
+    "revenue": {
+     "plan": 2529467,
+     "outturn_10M": 2438900,
+     "outturn_10M_pct_plan": 96.4,
+     "mof_full_year_estimate": 3055700,
+     "estimate_vs_plan_pct": 20.8
+    },
+    "expenditure": {
+     "plan": 3159106,
+     "outturn_10M": 2108700,
+     "outturn_10M_pct_plan": 66.8,
+     "mof_full_year_estimate": 3677900,
+     "estimate_vs_plan_pct": 16.4
+    },
+    "development_investment": {
+     "plan": 1120227,
+     "outturn_10M": 735000,
+     "outturn_10M_pct_plan": 65.6
+    },
+    "deficit": {
+     "plan": 605800,
+     "plan_pct_gdp": 4.2,
+     "mof_full_year_estimate": 598300,
+     "estimate_pct_gdp": 4.1,
+     "outturn_10M_cash_balance": 330200,
+     "outturn_10M_note": "cash surplus revenue − expenditure, not the NA-defined deficit"
+    },
+    "status": {
+     "plan": "NA dự toán (Nov-2025)",
+     "outturn_10M": "estimate, NSO October report (03/11/2026) — see exec_10M2026",
+     "mof_full_year_estimate": "MoF estimate in the 2027 budget report (Oct-2026) — see estimate_2026_mof_oct2026",
+     "outturn_11M": "not published on 02/12/2026; MoF/NSO 11-month figures due ~03/12/2026"
+    },
+    "sources": [
+     "https://www.nso.gov.vn/wp-content/uploads/2026/11/01-Loi-van-T10.2026.docx",
+     "https://baodauthau.vn/thu-ngan-sach-nha-nuoc-nam-2026-uoc-dat-30557-nghin-ty-dong-tang-208-so-voi-du-toan-post210859.html",
+     "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp"
+    ]
    }
   },
   "inv": {
@@ -5234,7 +5372,7 @@
    }
   },
   "projections": {
-   "as_of": "2026-11-06",
+   "as_of": "2026-12-02",
    "note_vi": "Dự báo của các tổ chức (IMF, World Bank, ADB, AMRO) và mục tiêu chính thức cho 2026–2030. Mục tiêu không phải dự báo. Mỗi tổ chức một chuỗi riêng, không lấy trung bình. IMF WEO 10/2026 (13/10/2026): đã cập nhật tăng trưởng 2026–2027 (8,4% / 7,5%, theo báo chí); GDP USD, GDP/người và CPI của bản 10/2026 chưa xác minh được nên vẫn là bản 4/2026 (có ghi nhãn). Không có chuỗi \"scenario\" do dashboard tự tính.",
    "note_en": "Institutional forecasts (IMF, World Bank, ADB, AMRO) and official targets for 2026–2030. Targets are not forecasts. Each institution is a separate series; nothing is averaged. IMF rows are WEO October 2026 (13/10/2026), read from the IMF DataMapper on 06/11/2026. No dashboard-computed \"scenario\" series are included.",
    "verified": "All values from search-engine excerpts (imf.org, worldbank.org, nso.gov.vn and press pages blocked by the egress proxy), 2026-10-06. IMF 2027–2030 levels were read from a WEO mirror (statisticsoftheworld.com) and are internally consistent (GDP / GDP per capita imply population 103.1→105.6 mn). IMF Oct-2026 refresh: search-excerpt verified 2026-10-14 (imf.org and press blocked from the sandbox; WebFetch of imf.org and statisticsoftheworld.com failed: ENOTFOUND). IMF rows re-read from the IMF DataMapper API on 2026-11-06 (WEO Oct-2026).",
@@ -5267,7 +5405,15 @@
      "method_vi": "Mục tiêu chính thức: tăng trưởng GDP bình quân \"từ 10%/năm trở lên\" giai đoạn 2026–2030; năm 2026 \"từ 10% trở lên\" (NQ 244/2025/QH15). Giá trị là mức sàn, không phải dự báo.",
      "method_en": "Official target: average GDP growth \"10% a year or more\" over 2026–2030; 2026 \"10% or more\" (NQ 244/2025/QH15). Values are a floor, not a forecast.",
      "pub": "2026-04-24",
-     "note_2027": "2027 annual target 'từ 10% trở lên' confirmed by the 2027 socio-economic plan resolution voted 07/11/2026 (467 votes in favour, 93.4%, per Tiền Phong); value unchanged (10.0, a floor). Other 2027 targets: industry & construction +12.2%, agriculture +3.8% (strive 4%), urban unemployment <4%, 1.18 mn operating enterprises, health-insurance coverage 96.7%; first province-level growth targets (Hà Nội 11.1%, TP.HCM 10.4%, Hải Phòng 13%). Source: https://tienphong.vn/chot-tang-truong-nam-2027-tu-10-gdp-binh-quan-dau-nguoi-dat-6100-usd-post1892188.tpo"
+     "note_2027": "2027 annual target 'từ 10% trở lên' confirmed by the 2027 socio-economic plan resolution voted 07/11/2026 (467 votes in favour, 93.4%, per Tiền Phong); value unchanged (10.0, a floor). Other 2027 targets: industry & construction +12.2%, agriculture +3.8% (strive 4%), urban unemployment <4%, 1.18 mn operating enterprises, health-insurance coverage 96.7%; first province-level growth targets (Hà Nội 11.1%, TP.HCM 10.4%, Hải Phòng 13%). Source: https://tienphong.vn/chot-tang-truong-nam-2027-tu-10-gdp-binh-quan-dau-nguoi-dat-6100-usd-post1892188.tpo",
+     "resolutions": {
+      "2026": "NQ 244/2025/QH15 (13/11/2025): 'Tốc độ tăng tổng sản phẩm trong nước (GDP) phấn đấu từ 10% trở lên'",
+      "2027": "NQ 47/2026/QH16 (voted 07/11/2026, 467/469): 'phấn đấu tăng trưởng kinh tế từ 10% trở lên'",
+      "2026_2030": "NQ 25/2026/QH16 (24/04/2026): bình quân từ 10%/năm trở lên"
+     },
+     "url_2026": "https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026",
+     "url_2027": "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707",
+     "verified_2026_12_02": "2026 wording read on vcci.com.vn; 2027 resolution number 47/2026/QH16 from Vietstock via vn.investing.com (28/11/2026); targets also on bnews.vn and VietnamPlus."
     },
     "gdp_growth_pct_imf": {
      "years": [
@@ -5609,7 +5755,7 @@
      "kind": "official_target",
      "unit": "USD, current prices",
      "source": {
-      "name": "NQ 25/2026/QH16 (2030); NQ 244/2025/QH15 (2026: 5,400–5,500); 2027: NQ kế hoạch KT-XH 2027 (07/11/2026: khoảng 6.100 USD)",
+      "name": "NQ 25/2026/QH16 (2030 ~8,500); NQ 244/2025/QH15 (2026: 5,400–5,500); NQ 47/2026/QH16 (2027: khoảng 6,100)",
       "url": "https://luatvietnam.vn/chinh-sach/nghi-quyet-25-2026-qh16-ke-hoach-phat-trien-kinh-te-xa-hoi-2026-2030-434058-d1.html",
       "alt_url": "https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-119251113123708302.htm",
       "url_2027": "https://tienphong.vn/chot-tang-truong-nam-2027-tu-10-gdp-binh-quan-dau-nguoi-dat-6100-usd-post1892188.tpo"
@@ -5621,7 +5767,8 @@
       "value": 6100,
       "status": "Government proposal; NA vote scheduled 07/11/2026",
       "url": "https://www.tinnhanhchungkhoan.vn/cuoi-tuan-nay-quoc-hoi-chot-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post400621.html"
-     }
+     },
+     "verified_2026_12_02": "2026 range read on vcci.com.vn (https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026); 2027 on bnews.vn / VietnamPlus; resolution number via Vietstock."
     },
     "cpi_pct_imf": {
      "years": [
@@ -5777,7 +5924,7 @@
      "kind": "official_target",
      "unit": "% yoy, annual average",
      "source": {
-      "name": "Quốc hội — NQ 244/2025/QH15 (kế hoạch KT-XH 2026); 2027: NQ kế hoạch KT-XH 2027 (Quốc hội thông qua 07/11/2026)",
+      "name": "Quốc hội — NQ 244/2025/QH15 (2026, 'bình quân khoảng 4,5%'); NQ 47/2026/QH16 (2027, 'khoảng 4,5%')",
       "url": "https://xaydungchinhsach.chinhphu.vn/thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-119251113123708302.htm",
       "url_2027": "https://tienphong.vn/chot-tang-truong-nam-2027-tu-10-gdp-binh-quan-dau-nguoi-dat-6100-usd-post1892188.tpo",
       "alt_url_2027": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-10442293.html"
@@ -5790,7 +5937,7 @@
       "status": "Adopted by the NA on 07/11/2026 (467 votes in favour, 93.4%) — now in base[2027]",
       "url": "https://www.tinnhanhchungkhoan.vn/cuoi-tuan-nay-quoc-hoi-chot-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post400621.html"
      },
-     "verified_2027": "press page read 2026-11-13 (Tiền Phong); resolution number not yet published"
+     "verified_2027": "NQ 47/2026/QH16 number confirmed 2026-12-02 (https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707)"
     },
     "budget_deficit_pct_gdp_target": {
      "years": [
@@ -5812,10 +5959,11 @@
      "kind": "official_target",
      "unit": "% of GDP",
      "source": {
-      "name": "NQ dự toán NSNN 2026 (2026: 4.2%); NQ 26/2026/QH16 (bình quân 2026–2030 ~5%); 2027: NQ dự toán NSNN 2027 (09/11/2026, 4.5%)",
+      "name": "NQ dự toán NSNN 2026 (4.2%); NQ 48/2026/QH16 dự toán NSNN 2027 (09/11/2026, 4.5%); NQ 26/2026/QH16 (avg ~5% 2026–2030)",
       "url": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2026-186851.html",
       "alt_url": "https://luatvietnam.vn/tai-chinh/nghi-quyet-26-2026-qh16-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-2026-2030-434063-d1.html",
-      "url_2027": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-10442489.html"
+      "url_2027": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-10442489.html",
+      "url_2027_resolution": "https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-quyet-48-2026-qh16-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-186-116148-article.html"
      },
      "method_vi": "Năm 2026 = dự toán Quốc hội (4,2% GDP). Kế hoạch tài chính 5 năm chỉ đặt mức bình quân ~5% GDP (TW ~4,4% + ĐP ~0,6%), không chia theo năm — xem targets. Năm 2027 = dự toán Quốc hội (4,5% GDP; 739.597 tỷ đồng), thông qua 09/11/2026.",
      "method_en": "2026 = National Assembly budget (4.2% of GDP). The 5-year finance plan sets only an average of ~5% of GDP (central ~4.4% + local ~0.6%), not per year — see targets. 2027 = National Assembly budget (4.5% of GDP; 739,597 bn VND), voted 09/11/2026.",
@@ -5844,14 +5992,14 @@
      ],
      "low": [
       36,
-      null,
+      34,
       null,
       null,
       null
      ],
      "high": [
       37,
-      null,
+      35,
       null,
       null,
       null
@@ -5883,7 +6031,22 @@
       "source": "NQ 26/2026/QH16 (24/04/2026)",
       "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
       "conflict": "vneconomy (Jan-2026, https://vneconomy.vn/no-cong-nam-2025-thap-xa-nguong-tran-nhu-cau-vay-nam-2026-tang-gan-19.htm) gives a public-debt warning level of 55% — that is the 2021–2025 plan (NQ 23/2021/QH15). The 2026–2030 resolution sets 50%; keep 50.",
-      "verified": "search-engine excerpt (page fetch blocked by egress proxy), 2026-10-07"
+      "verified": "search-engine excerpt (page fetch blocked by egress proxy), 2026-10-07",
+      "government_direct_debt_service_pct_revenue_max": 25,
+      "verified_2026_12_02": "Article 2.4 of NQ 26/2026/QH16 read on luatvietnam.vn (https://luatvietnam.vn/tai-chinh/nghi-quyet-26-2026-qh16-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-2026-2030-434063-d1.html): public debt ≤60% (warning 50%), government debt ≤50% (45%), national external debt ≤50% (45%), government direct debt service ≤25% of state revenue (excl. on-lent loans). Revenue mobilisation avg 18% GDP; deficit avg ~5% GDP; total government borrowing 2026–2030 ~6,497 tn VND."
+     },
+     "projection_2027": {
+      "public_debt_pct_gdp": "34–35",
+      "status": "MoF projection in the 2027 budget report to the NA (Oct-2026), not a ceiling",
+      "url": "https://danviet.vn/vi-sao-du-toan-boi-chi-ngan-sach-va-ty-le-no-cong-nam-2027-du-kien-tang-so-voi-nam-nay-d1467946.html",
+      "verified": "press page read 2026-12-02 (Dân Việt, 17/10/2026)"
+     },
+     "estimate_2026_oct_report": {
+      "public_debt_pct_gdp": "33–34",
+      "government_debt_pct_gdp": "32–33",
+      "note": "Government report to the NA, 17/10/2026 — an estimate of the 2026 outturn, lower than the Feb-2026 borrowing-plan figures held in low/high[2026] (36–37). Both kept; low/high[2026] stays the plan vintage.",
+      "url": "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp",
+      "verified": "press page read 2026-12-02"
      }
     },
     "fdi_disbursed_busd_target": {
@@ -6270,6 +6433,165 @@
      "pub": "2026-10-13",
      "vintage": "WEO Oct-2026",
      "verified": "IMF DataMapper API (WEO Oct-2026) read 2026-11-06; the 2026–27 growth values match the press reports of 13/10/2026, which dates the vintage"
+    },
+    "exports_growth_pct_target": {
+     "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+     ],
+     "base": [
+      null,
+      15,
+      null,
+      null,
+      null
+     ],
+     "low": null,
+     "high": null,
+     "kind": "official_target",
+     "unit": "% yoy, goods export value",
+     "source": {
+      "name": "NQ 47/2026/QH16 (kế hoạch KT-XH 2027)",
+      "url": "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707"
+     },
+     "method_vi": "Năm 2027: kim ngạch xuất khẩu hàng hóa tăng 15%.",
+     "method_en": "2027: goods export value +15%.",
+     "pub": "2026-11-07",
+     "added": "2026-12-02",
+     "verified": "press (Vietstock via vn.investing.com, 28/11/2026), 2026-12-02; also in the Government draft (plan_2027_draft.assumptions.exports_growth_pct)"
+    },
+    "total_investment_pct_gdp_target": {
+     "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+     ],
+     "base": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ],
+     "low": [
+      null,
+      36,
+      null,
+      null,
+      null
+     ],
+     "high": [
+      null,
+      38,
+      null,
+      null,
+      null
+     ],
+     "kind": "official_target",
+     "unit": "% of GDP",
+     "source": {
+      "name": "NQ 47/2026/QH16",
+      "url": "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707"
+     },
+     "method_vi": "Năm 2027: tổng vốn đầu tư toàn xã hội 36–38% GDP (low/high).",
+     "method_en": "2027: total social investment 36–38% of GDP (low/high).",
+     "pub": "2026-11-07",
+     "added": "2026-12-02",
+     "verified": "press, 2026-12-02"
+    },
+    "manufacturing_share_pct_target": {
+     "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+     ],
+     "base": [
+      24.96,
+      25.4,
+      null,
+      null,
+      28
+     ],
+     "low": null,
+     "high": null,
+     "kind": "official_target",
+     "unit": "% of GDP",
+     "source": {
+      "name": "NQ 244/2025/QH15 (2026 ~24.96); NQ 47/2026/QH16 (2027 25.4); NQ 25/2026/QH16 (2030 28)",
+      "url": "https://www.vietnamplus.vn/cac-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-nam-2027-post1146932.vnp"
+     },
+     "method_vi": "Tỷ trọng công nghiệp chế biến, chế tạo trong GDP: 2026 khoảng 24,96%; 2027 25,4%; 2030 28%.",
+     "method_en": "Manufacturing share of GDP: 2026 ~24.96%; 2027 25.4%; 2030 28%.",
+     "pub": "2026-11-07",
+     "added": "2026-12-02",
+     "url_2026": "https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026",
+     "verified": "press pages read 2026-12-02"
+    },
+    "labour_productivity_growth_pct_target": {
+     "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+     ],
+     "base": [
+      8.5,
+      8.6,
+      null,
+      null,
+      null
+     ],
+     "low": null,
+     "high": null,
+     "kind": "official_target",
+     "unit": "% yoy",
+     "source": {
+      "name": "NQ 244/2025/QH15 (2026 ~8.5); Government 2027 plan as reported to the NA (8.6)",
+      "url": "https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026"
+     },
+     "method_vi": "Tăng năng suất lao động xã hội bình quân: 2026 khoảng 8,5%; 2027 8,6% (báo cáo Chính phủ trình Quốc hội 17/10/2026; số trong NQ 47 chưa đối chiếu).",
+     "method_en": "Social labour productivity growth: 2026 ~8.5%; 2027 8.6% (Government plan presented 17/10/2026; the NQ 47 figure not yet checked).",
+     "pub": "2025-11-13",
+     "added": "2026-12-02",
+     "url_2027": "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp",
+     "verified": "press, 2026-12-02"
+    },
+    "digital_economy_share_pct_target": {
+     "years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+     ],
+     "base": [
+      null,
+      23.5,
+      null,
+      null,
+      30
+     ],
+     "low": null,
+     "high": null,
+     "kind": "official_target",
+     "unit": "% of GDP",
+     "source": {
+      "name": "NQ 47/2026/QH16 (2027 ~23.5); NQ 25/2026/QH16 (2030 30)",
+      "url": "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707"
+     },
+     "method_vi": "Tỷ trọng kinh tế số trong GDP: 2027 khoảng 23,5%; 2030 30%.",
+     "method_en": "Digital economy share of GDP: 2027 ~23.5%; 2030 30%.",
+     "pub": "2026-11-07",
+     "added": "2026-12-02",
+     "verified": "press, 2026-12-02"
     }
    },
    "targets": [
@@ -10382,6 +10704,172 @@
     "Rank 9-10 depend on treating coconut and cinnamon as crops outside the fruit & vegetable group; next candidates (banana, dragon fruit, mango) sit inside fruit & vegetables. Star anise 9M-2026: 43.7 m USD (VPSA), below tea.",
     "Oct-2026 values are NSO preliminary; Nov-2025 to Sep-2026 are first releases except the corrections listed in 'method'. The Dec-2025 first release is used (the cross-vintage difference disagreed with Customs)."
    ]
+  },
+  "outlook": {
+   "as_of": "2026-12-02",
+   "main_assumption_vi": "Giả định chính: mục tiêu của Quốc hội/Chính phủ — GDP 2026 tăng từ 10% trở lên (NQ 244/2025/QH15), 2027 từ 10% trở lên (NQ 47/2026/QH16); bình quân 2026–2030 từ 10%/năm (NQ 25/2026/QH16). Đây là mục tiêu (mức sàn), không phải dự báo.",
+   "main_assumption_en": "Main assumption: the official targets — 2026 GDP +10% or more (NQ 244/2025/QH15), 2027 +10% or more (NQ 47/2026/QH16); 2026–2030 average 10%/yr or more (NQ 25/2026/QH16). These are targets (floors), not forecasts.",
+   "growth_target": {
+    "2026": 10.0,
+    "2027": 10.0,
+    "2026_2030_avg": 10.0,
+    "kind": "floor ('từ 10% trở lên')"
+   },
+   "actual_to_date": {
+    "9M_2026": 9.01,
+    "Q1_2026": 8.15,
+    "Q2_2026": 8.81,
+    "Q3_2026": 9.95,
+    "source": "https://www.nso.gov.vn/wp-content/uploads/2026/10/02.-Bieu-thang-9.2026.xlsx",
+    "next": "Q4/full-year 2026 GDP: NSO year-end report, early January 2027 (expected ~03/01/2027). The 11M-2026 report (03/12/2026) has no GDP."
+   },
+   "implied_q4_2026_growth": {
+    "value_pct": 12.5,
+    "published_check": "Matches the Prime Minister's call for Q4 GDP 'trên 12,5%' (03/10/2026, https://tapchicongthuong.vn/thu-tuong-le-minh-hung--quyet-tam-cao-nhat-de-gdp-quy-iv-tang-tren-12-5-554945.htm).",
+    "method": "Annual growth = w9 × g9M + w4 × gQ4, where w are the shares of 2025 real GDP. 2025 real GDP at 2020 prices backed out from NSO 9M-2026 tables (levels ÷ published growth): Q1 2,401,937; Q2 2,633,502; Q3 2,732,909; 9M 7,768,348 bn. Q4-2025 at 2020 prices is not published; estimated from the 2010-price tables of Jan-2026 (Q4/Q3 = 1,922,776/1,694,328 = 1.1348 → Q4-2025 ≈ 3,101,391; alternative: Q4 share 28.43% → 3,085,909). Q4 weight w4 = 28.5% (28.4–28.5%). Required gQ4 = (1.10 × Y2025 − 9M-2026 real 8,467,921) / Q4-2025 − 1 = 12.49% (method A) / 12.50% (method B).",
+    "sensitivity_derived": {
+     "if_Q4_equals_Q3_pace_9.95": 9.27,
+     "if_Q4_equals_9M_pace_9.01": 9.01,
+     "note": "Full-year growth implied by simple arithmetic, not a forecast."
+    },
+    "label": "DERIVED by the Economy agent from NSO tables; the only non-published input is the Q4-2025 level at 2020 prices (proxied from 2010-price seasonality)",
+    "inputs": [
+     "https://www.nso.gov.vn/wp-content/uploads/2026/10/02.-Bieu-thang-9.2026.xlsx",
+     "https://www.nso.gov.vn/wp-content/uploads/2026/01/02.-Bieu-12.2025-4.xlsx"
+    ]
+   },
+   "deflator_assumption": {
+    "used_2026": "recent deflator trend: 9M-2026 implied GDP deflator +3.9% yoy (Q3 +3.9%), derived from NSO nominal and real tables (ECON_OFFICIAL.ytd_2026.gdp_deflator_9M)",
+    "used_2027": "CPI target ~4.5% (NQ 47/2026/QH16) — no deflator data exist for 2027; the CPI target is the only official price anchor",
+    "why": "The deflator has run below CPI in 2026 (deflator ~3.9% vs CPI 9M average 4.52%), so for 2026 the measured deflator is used; for 2027 the CPI target is used and labelled as an upper-side anchor.",
+    "illustrative_nominal_gdp_2026_bn": 14682000,
+    "illustrative_nominal_note": "If the 10% target were met with a +3.9% deflator: 9M nominal 10,345,719 + Q4 real needed 3,488,790 × (Q4-2025 deflator 119.65 × 1.039) ≈ 14.68 quadrillion VND (+14.3% nominal). Cross-check: the MoF 2026 revenue estimate 3,055,700 = 20.8% GDP implies ≈14.69 quadrillion. Derived, not published.",
+    "budget_implied_nominal_gdp_2027_bn": 16435000,
+    "budget_implied_2027_note": "NQ 48/2026/QH16 deficit 739,597 = 4.5% GDP → ≈16.4 quadrillion VND (16.25–16.62 for 4.45–4.55% rounding); the draft revenue ratio 20.2% gives ≈16.5. Derived."
+   },
+   "gdppc_target_usd": {
+    "2026": {
+     "low": 5400,
+     "high": 5500
+    },
+    "2027": 6100,
+    "2030": 8500,
+    "sources": {
+     "2026": "https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026",
+     "2027": "https://bnews.vn/quoc-hoi-quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027/443459.html",
+     "2030": "https://luatvietnam.vn/chinh-sach/nghi-quyet-25-2026-qh16-ke-hoach-phat-trien-kinh-te-xa-hoi-2026-2030-434058-d1.html"
+    }
+   },
+   "cpi_target_pct": {
+    "2026": 4.5,
+    "2027": 4.5
+   },
+   "deficit_pct_gdp": {
+    "2026": {
+     "plan": 4.2,
+     "mof_estimate_oct2026": 4.1
+    },
+    "2027": {
+     "plan": 4.5,
+     "bn_vnd": 739597,
+     "resolution": "NQ 48/2026/QH16"
+    },
+    "2026_2030_avg": 5.0
+   },
+   "debt_ceilings": {
+    "public_debt_pct_gdp": {
+     "ceiling": 60,
+     "warning": 50
+    },
+    "government_debt_pct_gdp": {
+     "ceiling": 50,
+     "warning": 45
+    },
+    "national_external_debt_pct_gdp": {
+     "ceiling": 50,
+     "warning": 45
+    },
+    "government_direct_debt_service_pct_revenue": {
+     "ceiling": 25
+    },
+    "resolution": "NQ 26/2026/QH16 (24/04/2026), Article 2.4",
+    "url": "https://luatvietnam.vn/tai-chinh/nghi-quyet-26-2026-qh16-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-2026-2030-434063-d1.html",
+    "projections": {
+     "public_debt_end_2026_pct_gdp": "33–34",
+     "government_debt_end_2026_pct_gdp": "32–33",
+     "public_debt_end_2027_pct_gdp": "34–35",
+     "sources": [
+      "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp",
+      "https://danviet.vn/vi-sao-du-toan-boi-chi-ngan-sach-va-ty-le-no-cong-nam-2027-du-kien-tang-so-voi-nam-nay-d1467946.html"
+     ]
+    }
+   },
+   "other_2027_targets": {
+    "exports_growth_pct": 15,
+    "total_investment_pct_gdp": "36–38",
+    "manufacturing_share_pct_gdp": 25.4,
+    "digital_economy_share_pct_gdp": 23.5,
+    "labour_productivity_growth_pct": 8.6,
+    "iip_growth_pct": "11.5–12.5",
+    "revenue_growth_vs_2026_outturn_pct": 9.1,
+    "source": "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707",
+    "alt": [
+     "https://bnews.vn/quoc-hoi-quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027/443459.html",
+     "https://www.vietnamplus.vn/cac-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-nam-2027-post1146932.vnp",
+     "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp"
+    ]
+   },
+   "government_view_2026": {
+    "text": "Government report to the NA (17/10/2026): 14 of 15 main 2026 targets expected to be met or exceeded — the miss is the poverty-reduction rate (footnote 4), i.e. the Government still counts on ≥10% growth. No numeric full-year growth estimate was given.",
+    "url": "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp"
+   },
+   "institutional_forecasts_ref": {
+    "note": "For comparison only; values live in projections.series (one series per institution, never averaged).",
+    "imf": {
+     "series": "gdp_growth_pct_imf",
+     "vintage": "WEO Oct-2026",
+     "y2026": 8.4,
+     "y2027": 7.5,
+     "also": "Article IV staff statement 13/11/2026: 9.2 / 8.9 (projections.series.gdp_growth_pct_imf.article_iv_nov2026)"
+    },
+    "world_bank": {
+     "series": "gdp_growth_pct_wb",
+     "vintage": "EAP Update Oct-2026 (06/10/2026)",
+     "y2026": 7.4,
+     "y2027": 7.3
+    },
+    "adb": {
+     "series": "gdp_growth_pct_adb",
+     "vintage": "ADO Sep-2026 (23/09/2026)",
+     "y2026": 7.8,
+     "y2027": 7.6,
+     "next": "ADO December 2026 (not out on 02/12)"
+    },
+    "amro": {
+     "series": "gdp_growth_pct_amro",
+     "vintage": "Sep-2026 (26/09/2026)",
+     "y2026": 7.5,
+     "y2027": 7.3
+    },
+    "gap_note": "Every institutional forecast for 2026 (7.4–9.2) is below the 10% target; 9M actual 9.01% requires Q4 ≈12.5% to reach it."
+   },
+   "sources": [
+    "https://www.nso.gov.vn/wp-content/uploads/2026/10/02.-Bieu-thang-9.2026.xlsx",
+    "https://www.nso.gov.vn/wp-content/uploads/2026/01/02.-Bieu-12.2025-4.xlsx",
+    "https://www.nso.gov.vn/wp-content/uploads/2026/04/02.-Bieu-T3.2026-2.xlsx",
+    "https://vcci.com.vn/tin-tuc/quyet-nghi-15-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-xa-hoi-nam-2026",
+    "https://vn.investing.com/news/economy-news/nghi-quyet-cua-quoc-hoi-ve-ktxh-nam-2027-gdp-tang-tu-10-tro-len-thu-nhap-binh-quan-dau-nguoi-6100-usd-2774707",
+    "https://bnews.vn/quoc-hoi-quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027/443459.html",
+    "https://www.vietnamplus.vn/cac-chi-tieu-chu-yeu-ve-phat-trien-kinh-te-nam-2027-post1146932.vnp",
+    "https://luatvietnam.vn/tin-van-ban-moi/da-co-nghi-quyet-48-2026-qh16-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-186-116148-article.html",
+    "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+    "https://luatvietnam.vn/tai-chinh/nghi-quyet-26-2026-qh16-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-2026-2030-434063-d1.html",
+    "https://www.vietnamplus.vn/bao-cao-ket-qua-thuc-hien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2026-du-kien-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-post1142566.amp",
+    "https://tapchicongthuong.vn/thu-tuong-le-minh-hung--quyet-tam-cao-nhat-de-gdp-quy-iv-tang-tren-12-5-554945.htm",
+    "https://danviet.vn/vi-sao-du-toan-boi-chi-ngan-sach-va-ty-le-no-cong-nam-2027-du-kien-tang-so-voi-nam-nay-d1467946.html",
+    "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2026/"
+   ],
+   "verified": "NSO tables: primary (xlsx read 2026-12-02). Resolutions: press/legal-database pages read 2026-12-02 (luatvietnam.vn for NQ 26 and NQ 48; quochoi.vn full texts not fetched). Derived values are labelled DERIVED."
   }
  },
  "ECON_OFFICIAL": {
@@ -10774,7 +11262,28 @@
     },
     "comparator_method": "FY values from the annual arrays (note 2023 uses the revised registered vintage); 9M-2025 implied backs out bases from published yoy: 21.07/1.121 = 18.80 and 50.36/1.764 = 28.55",
     "caveat": "Registration is lumpy (mega-projects, M&A) and disbursement follows construction over years; a low ratio after a registration surge is normal and is not a disbursement rate."
-   }
+   },
+   "gdp_check_2026_12_02": "Confirmed from the primary NSO table (Biểu 2, 9M-2026 xlsx, read 2026-12-02): 9M 109.0054 → 9.01%; Q3 109.9480 → 9.95%; Q2 108.81; H1 108.49. Unchanged.",
+   "gdp_nominal_bn_9M": 10345719,
+   "gdp_nominal_bn_Q3": 3698334,
+   "gdp_real_2020p_bn_9M": 8467921,
+   "gdp_real_2020p_bn_Q3": 3004778,
+   "gdp_nominal_source": {
+    "table": "NSO Biểu 1 'Tổng sản phẩm trong nước theo giá hiện hành' and Biểu 2 'theo giá so sánh 2020', 9M-2026 report (ước tính), released 03/10/2026",
+    "url": "https://www.nso.gov.vn/wp-content/uploads/2026/10/02.-Bieu-thang-9.2026.xlsx",
+    "verified": "primary: read directly from the NSO xlsx, 2026-12-02",
+    "price_base_note": "Real GDP is now at 2020 constant prices (giá so sánh 2020); the Jan-2026 year-end tables were at 2010 prices, so 2026 real levels cannot be compared with older real levels."
+   },
+   "gdp_deflator_9M": {
+    "level_2020_100": 122.18,
+    "yoy_pct": 3.9,
+    "Q3_yoy_pct": 3.9,
+    "label": "DERIVED (NSO publishes no deflator): nominal ÷ real. 9M-2026 = 10,345,719 / 8,467,921 = 122.18. 9M-2025 base: nominal 9,136,676 (= 2025 annual 12,847,571 − Q4-2025 3,710,895, NSO Jan-2026 tables) ÷ real 7,768,348 (= 9M-2026 real ÷ 1.090054) = 117.61 → +3.88%. Q3: 3,698,334/3,004,778 vs 3,237,107/2,732,909 → +3.91%.",
+    "caveat": "Mixed vintages: the 2025 nominal quarters are the Jan-2026 release and may since have been revised; read as approximate (~3.9%).",
+    "nominal_yoy_pct_9M_derived": 13.2,
+    "nominal_yoy_pct_Q3_derived": 14.2
+   },
+   "next_release": "11M-2026 NSO report due 03/12/2026 (not out on 02/12/2026). GDP is quarterly: Q4 and full-year 2026 come with the year-end report in early January 2027 (expected ~03/01/2027 under Decree 13/2026)."
   },
   "sources": {
    "all": "NSO/GSO yearbook & PxWeb, IMF reserves (origin per page comment above ECON_LAST; not re-verified 2026-10-06)",
