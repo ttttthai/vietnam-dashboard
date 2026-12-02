@@ -2,7 +2,7 @@
  "_meta": {
   "owner": "Society agent",
   "note": "Top-level keys are the page constants this file feeds; run tools/build/embed_data.py after editing.",
-  "qc": "QC/freshness run 2026-10-06; 2026-10-07 added tfr_2025 (6 provinces, excerpt-verified) and null *_2025 vital-rate keys per audit S03/S04; GRDP 9M-2026 for Điện Biên, Quảng Trị, Huế, Gia Lai rechecked - still not published as 9-month figures (null). Data status as of 7 Oct 2026.; 2026-10-09 (animation history, user request): POP_SERIES.age_sex single years 2017-2030, POP_SERIES.un_annual (31 Dec), POP_SERIES.nat_series 2017-2025 + POP_SERIES.targets, SOC_GRDP.*_series 2018-2025, WORLD_RANK.*.history / history_wpp / history_imf / history_wdi; 2026-10-10 (user request): SOC_GRDP 2018-2019 per capita for the 23 merged provinces and 2018-2019/2021-2023 GRDP levels + population for all 34 (old-63 sum, NSO tables via GitHub mirror); WORLD_RANK.*.history_wb (WDI 2017-latest) for 11 demographic/size indicators; 2026-10-14 (scheduled IMF WEO Oct-2026 refresh, approved 'imf: ok' 2026-10-10): WORLD_RANK.g_*.history_imf NOT refreshed - Oct-2026 database unreachable (imf.org blocked, no mirror); April-2026 values/ranks kept, vintage + refresh_status added; g_growth Oct-2026 press figures (8.4/7.5) logged as unverified, not used; 2026-11-06 (weekly run): nso.gov.vn, pxweb, api.worldbank.org and imf.org readable from this run. SOC_PROV_DATA *_2025 filled for all 34 from the NSO survey book; growth_9m complete for 34; POP_SERIES.gso moved to the NSO 2024-2074 projection (old kept in gso_2019); WORLD_RANK area/density to 2024; history_imf to WEO October 2026; WDI update of 2026-10-08 checked for all 15 indicators, no other Vietnam value or rank changed. PL.V03.01/02 last updated 18/08/2026 with 2024 Sơ bộ and 2025 Ước tính: Decree 13/2026 date for 2025 Sơ bộ (29/9/2026) not reflected in PX, values kept; 2026-11-06 (Narrator request): POP_SERIES.gso.long adds 2055, 2059, 2060, 2065, 2070, 2074 for all three scenarios; age_sex note updated to the NSO 2024-2074 projection; 2026-11-13 (weekly run, check-only outcome): WDI lastupdated 2026-11-11 (off-cycle) checked for all 15 WORLD_RANK indicators, no Vietnam value or rank changed (ranks recomputed among 217 WB economies, aggregates excluded); PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính, last updated 18/08/2026; no provincial 10M GRDP or new NSO population release; growth_9m 2026 unchanged; next due 29/11/2026 (Q4 + second full-year 2026 GRDP estimate); 2026-11-20 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính and V02.02 still 2025 Sơ bộ; no provincial 10M GRDP or full-year 2026 estimate yet (due 29/11/2026). Added POP_SERIES.crvs from NSO's civil-registration report published 12/11/2026 (TFR 2025 1.66, SRB 110.1, CBR 11.5, CDR 5.5 on the registration basis; supplementary, official survey figures unchanged); 2026-11-27 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read one per call, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính (last updated 18/08/2026), V02.02 still 2025 Sơ bộ (20/08/2026); no NSO population release; Nghệ An People's Committee press estimate of full-year 2026 GRDP growth ~10.6% (26/11, congdankhuyenhoc.vn) not stored - pre-release local estimate, NSO Q4/full-year provincial figures due 29/11/2026",
+  "qc": "QC/freshness run 2026-10-06; 2026-10-07 added tfr_2025 (6 provinces, excerpt-verified) and null *_2025 vital-rate keys per audit S03/S04; GRDP 9M-2026 for Điện Biên, Quảng Trị, Huế, Gia Lai rechecked - still not published as 9-month figures (null). Data status as of 7 Oct 2026.; 2026-10-09 (animation history, user request): POP_SERIES.age_sex single years 2017-2030, POP_SERIES.un_annual (31 Dec), POP_SERIES.nat_series 2017-2025 + POP_SERIES.targets, SOC_GRDP.*_series 2018-2025, WORLD_RANK.*.history / history_wpp / history_imf / history_wdi; 2026-10-10 (user request): SOC_GRDP 2018-2019 per capita for the 23 merged provinces and 2018-2019/2021-2023 GRDP levels + population for all 34 (old-63 sum, NSO tables via GitHub mirror); WORLD_RANK.*.history_wb (WDI 2017-latest) for 11 demographic/size indicators; 2026-10-14 (scheduled IMF WEO Oct-2026 refresh, approved 'imf: ok' 2026-10-10): WORLD_RANK.g_*.history_imf NOT refreshed - Oct-2026 database unreachable (imf.org blocked, no mirror); April-2026 values/ranks kept, vintage + refresh_status added; g_growth Oct-2026 press figures (8.4/7.5) logged as unverified, not used; 2026-11-06 (weekly run): nso.gov.vn, pxweb, api.worldbank.org and imf.org readable from this run. SOC_PROV_DATA *_2025 filled for all 34 from the NSO survey book; growth_9m complete for 34; POP_SERIES.gso moved to the NSO 2024-2074 projection (old kept in gso_2019); WORLD_RANK area/density to 2024; history_imf to WEO October 2026; WDI update of 2026-10-08 checked for all 15 indicators, no other Vietnam value or rank changed. PL.V03.01/02 last updated 18/08/2026 with 2024 Sơ bộ and 2025 Ước tính: Decree 13/2026 date for 2025 Sơ bộ (29/9/2026) not reflected in PX, values kept; 2026-11-06 (Narrator request): POP_SERIES.gso.long adds 2055, 2059, 2060, 2065, 2070, 2074 for all three scenarios; age_sex note updated to the NSO 2024-2074 projection; 2026-11-13 (weekly run, check-only outcome): WDI lastupdated 2026-11-11 (off-cycle) checked for all 15 WORLD_RANK indicators, no Vietnam value or rank changed (ranks recomputed among 217 WB economies, aggregates excluded); PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính, last updated 18/08/2026; no provincial 10M GRDP or new NSO population release; growth_9m 2026 unchanged; next due 29/11/2026 (Q4 + second full-year 2026 GRDP estimate); 2026-11-20 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính and V02.02 still 2025 Sơ bộ; no provincial 10M GRDP or full-year 2026 estimate yet (due 29/11/2026). Added POP_SERIES.crvs from NSO's civil-registration report published 12/11/2026 (TFR 2025 1.66, SRB 110.1, CBR 11.5, CDR 5.5 on the registration basis; supplementary, official survey figures unchanged); 2026-11-27 (weekly run): WDI lastupdated still 2026-11-11, all 15 WORLD_RANK indicators re-read one per call, no Vietnam value changed; PX PL.V03.01/02 still 2024 Sơ bộ / 2025 Ước tính (last updated 18/08/2026), V02.02 still 2025 Sơ bộ (20/08/2026); no NSO population release; Nghệ An People's Committee press estimate of full-year 2026 GRDP growth ~10.6% (26/11, congdankhuyenhoc.vn) not stored - pre-release local estimate, NSO Q4/full-year provincial figures due 29/11/2026; 2026-12-02 (user request, GRDP outlook): SOC_GRDP target/target_text/target_pc/target_src (NQ 169/NQ-CP 2026, NQ 47/2026/QH16 for 2027), est_2026 full-year estimates, target_local (3 provinces); meta in _meta.grdp_targets",
   "sources": {
    "POP_SERIES.actual": "NSO PX V02.02 average population (2025 = Sơ bộ) https://pxweb.nso.gov.vn/pxweb/vi/D%c3%a2n%20s%e1%bb%91%20v%c3%a0%20lao%20%c4%91%e1%bb%99ng/D%c3%a2n%20s%e1%bb%91%20v%c3%a0%20lao%20%c4%91%e1%bb%99ng/V02.02.px/",
    "POP_SERIES.nat": "NSO PX V02.02/V02.08/V02.11/V02.15/V02.24, reference year 2024 (population change survey 1/4/2024)",
@@ -25,7 +25,26 @@
    "POP_SERIES.gso_2019": "PROJECTION, superseded. GSO/UNFPA Dự báo dân số Việt Nam 2019-2069 (Nov 2020), Biểu A.1, A.3 https://vietnam.unfpa.org/sites/default/files/pub-pdf/sach_dan_so_va_du_bao_dan_so_a4_vn_2106.pdf",
    "POP_SERIES.crvs": "SUPPLEMENTARY, registration basis. NSO, Báo cáo quốc gia về đăng ký và thống kê hộ tịch năm 2025 (published 12/11/2026) https://www.nso.gov.vn/wp-content/uploads/2026/11/BCQG-ve-DK-va-thong-ke-ho-tich-1.pdf ; https://www.nso.gov.vn/?p=62951 . Incomplete coverage (births 83.9%, deaths 91.4% in 2025); does not replace the survey-based official figures."
   },
-  "as_of": "2026-11-27"
+  "as_of": "2026-12-02",
+  "grdp_targets": {
+   "national_2026": {
+    "doc": "Nghị quyết 169/NQ-CP ngày 27/6/2026 của Chính phủ về mục tiêu tăng trưởng của các địa phương năm 2026 và giai đoạn 2026-2030 (thực hiện KL 18-KL/TW, NQ 25/2026/QH16, NQ 109/NQ-CP); Phụ lục per province",
+    "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf",
+    "page": "https://chinhphu.vn/?classid=2&docid=218604&pageid=27160",
+    "gazette": "Công báo số 381, 10/7/2026",
+    "earlier": "NQ 01/NQ-CP (Jan 2026) set national GDP >=10% and asked provinces to aim GRDP >10%, with indicative (\"dự kiến\") provincial figures only; NQ 169 is the formal assignment",
+    "national_target": "GDP growth >=10% (2026)"
+   },
+   "national_2027": {
+    "doc": "Nghị quyết 47/2026/QH16 ngày 7/11/2026 của Quốc hội về Kế hoạch phát triển KT-XH năm 2027, Phụ lục II (GRDP mục tiêu 2027 của 34 tỉnh, thành phố)",
+    "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf",
+    "page": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-47-2026-qh16-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-119261128183224751.htm",
+    "national_target": "GDP growth >=10%, GDP per capita about 6,100 USD (2027)"
+   },
+   "conventions": "target['2026'] = lower bound of the NQ 169 text (ranges like '8,8-9,4' -> 8.8; '10% trở lên' -> 10); full wording in target_text. target['2027'] = NQ 47/2026/QH16 Phụ lục II. target_pc: GRDP per capita targets as written (USD or million VND, lower bound numeric). target_local: province's own 2027 aim where announced before its December HĐND session (not yet passed as of 2026-12-02). est_2026: full-year 2026 ESTIMATES published around 29/11-2/12/2026 (NSO list as of 1/12 or the province's own report), not official; grdp_pc_usd left null unless the source states USD.",
+   "checked": "2026-12-02",
+   "est_2026_counts_note": "NSO 34-province table not published on nso.gov.vn as of 2026-12-02; figures come via the Finance Minister/press (Nhân Dân, VnEconomy, Đời sống & Pháp luật, 1-2/12/2026)"
+  }
  },
  "SOC_PROV_DATA": {
   "Tuyên Quang": {
@@ -2725,6 +2744,52 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.17,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "10,17",
+    "2027": "10,5",
+    "2026_2030_avg": "10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 2303,
+     "mvnd": null,
+     "text": "2.303 USD"
+    },
+    "2030": {
+     "usd": 3650,
+     "mvnd": null,
+     "text": "3.650 USD"
+    }
+   },
+   "target_q1_2026_result": 7.55,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "target_local": {
+    "2027": {
+     "value": 10.5,
+     "status": "draft HĐND resolution (Nov 2026); not yet passed",
+     "src": "https://baotuyenquang.com.vn/thoi-su-chinh-tri/tin-trong-tinh/202611/doi-moi-tu-duy-phan-dau-tang-truong-kinh-te-nam-2027-dat-105-5a70051/"
+    }
+   },
+   "est_2026": {
+    "growth": null,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 9.35,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân; full-year figure not published in the list",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Cao Bằng": {
@@ -2827,6 +2892,51 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10",
+    "2027": "10",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 2149,
+     "mvnd": null,
+     "text": "2.149 USD"
+    },
+    "2030": {
+     "usd": 3000,
+     "mvnd": null,
+     "text": "3.000 USD"
+    }
+   },
+   "target_q1_2026_result": 7.5,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.63,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 10.05,
+    "basis": "province_statistics_office",
+    "src": "https://thongkecaobang.nso.gov.vn/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang/tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2026-1518.html",
+    "date": "2026-11-30",
+    "note": "Thống kê tỉnh Cao Bằng, Tình hình KT-XH tháng 11 và 11 tháng 2026: 'ước tính cả năm 2026 tăng 8,63%', quý IV 10,05%; structure 2026: agri 18.52, ind 22.33, svc 55.56, tax 3.59",
+    "structure_2026": {
+     "agri": 18.52,
+     "ind": 22.33,
+     "svc": 55.56,
+     "tax": 3.59
+    },
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Lai Châu": {
@@ -2929,6 +3039,44 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10",
+    "2027": "10",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 85,
+     "text": "85 triệu đồng"
+    },
+    "2030": {
+     "usd": 3422,
+     "mvnd": null,
+     "text": "3.422 USD"
+    }
+   },
+   "target_q1_2026_result": 9.65,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 10.0,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "basis": "province_estimate",
+    "src": "https://daibieunhandan.vn/lai-chau-quyet-liet-thuc-hien-muc-tieu-tang-truong-va-giai-ngan-von-dau-tu-cong-10444017.html",
+    "date": "2026-11-18",
+    "note": "UBND tỉnh Lai Châu meeting 18/11/2026: 'ước thực hiện năm 2026, tốc độ tăng trưởng kinh tế của tỉnh đạt 10%' (equals the target; early estimate)",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Lào Cai": {
@@ -3032,6 +3180,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.1,
+    "2027": 10.2
+   },
+   "target_text": {
+    "2026": "10,1",
+    "2027": "10,2",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3665,
+     "mvnd": null,
+     "text": "3.665 USD"
+    },
+    "2030": {
+     "usd": 4961,
+     "mvnd": null,
+     "text": "4.961 USD"
+    }
+   },
+   "target_q1_2026_result": 8.03,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 9.8,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Thái Nguyên": {
@@ -3135,6 +3322,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "11",
+    "2027": "10,5",
+    "2026_2030_avg": ">=10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 127.5,
+     "text": "127,5 triệu đồng/người"
+    },
+    "2030": {
+     "usd": null,
+     "mvnd": 220,
+     "text": "220 triệu đồng/người"
+    }
+   },
+   "target_q1_2026_result": 8.55,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.12,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Điện Biên": {
@@ -3237,6 +3463,51 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11.02,
+    "2027": 10.4
+   },
+   "target_text": {
+    "2026": "11,02",
+    "2027": "10,4",
+    "2026_2030_avg": "11"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 2400,
+     "mvnd": null,
+     "text": "2.400 USD"
+    },
+    "2030": {
+     "usd": 4195,
+     "mvnd": null,
+     "text": "4.195 USD"
+    }
+   },
+   "target_q1_2026_result": 9.04,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "target_local": {
+    "2027": {
+     "value": 11,
+     "status": "proposed by UBND tỉnh (Nov 2026), 0.6 pt above the NA-assigned 10.4; HĐND not yet voted",
+     "src": "https://www.vietnamplus.vn/dien-bien-dat-muc-tieu-nam-2027-tang-truong-kinh-te-11-post1151247.vnp"
+    }
+   },
+   "est_2026": {
+    "growth": 10.29,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "basis": "province_estimate",
+    "src": "https://vtv.vn/dien-bien-siet-ky-cuong-dieu-hanh-tao-da-tang-truong-nam-2027-10026112920332194.htm",
+    "date": "2026-11-29",
+    "note": "Sở Tài chính Điện Biên report to the UBND tỉnh November meeting (29/11/2026): 'tăng trưởng GRDP của tỉnh ước đạt 10,29%, thấp hơn 0,73 điểm phần trăm so với mục tiêu'",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Lạng Sơn": {
@@ -3339,6 +3610,46 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.61,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10,61",
+    "2027": "10",
+    "2026_2030_avg": "10,22"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3330,
+     "mvnd": null,
+     "text": "3.330 USD"
+    },
+    "2030": {
+     "usd": 5000,
+     "mvnd": null,
+     "text": "5.000 USD"
+    }
+   },
+   "target_q1_2026_result": 7.05,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.55,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://doisongphapluat.com.vn/nhung-dia-phuong-tang-truong-grdp-cao-nhat-nam-2026-a739827.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân; same 8,55% in the provincial Party Committee report (Dân trí 1/12/2026, https://dantri.com.vn/thoi-su/lang-son-ghi-nhan-muc-tang-truong-kinh-te-cao-nhat-tu-truoc-den-nay-20261201123332193.htm), which gives GRDP per capita 'hơn 76 triệu đồng'",
+    "grdp_pc_mvnd_text": "hơn 76 triệu đồng",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Sơn La": {
@@ -3436,6 +3747,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 8,
+    "2027": 9.3
+   },
+   "target_text": {
+    "2026": "8",
+    "2027": "9,3",
+    "2026_2030_avg": "8-8,5%"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 2490,
+     "mvnd": null,
+     "text": "2.490 USD"
+    },
+    "2030": {
+     "usd": 3447,
+     "mvnd": null,
+     "text": "3.447 USD"
+    }
+   },
+   "target_q1_2026_result": 9.76,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 7.17,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 10.82,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Phú Thọ": {
@@ -3540,6 +3890,44 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11,
+    "2027": 11
+   },
+   "target_text": {
+    "2026": "11",
+    "2027": "11",
+    "2026_2030_avg": "11-12"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 125.6,
+     "text": "125,6 triệu"
+    },
+    "2030": {
+     "usd": null,
+     "mvnd": 220,
+     "text": "220-230 triệu đồng"
+    }
+   },
+   "target_q1_2026_result": 9.15,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.0,
+    "grdp_bn": 472600,
+    "grdp_pc_mvnd": 126.5,
+    "grdp_pc_usd": null,
+    "basis": "province_estimate",
+    "src": "https://baophutho.vn/hoi-nghi-kiem-diem-tap-the-ca-nhan-ban-thuong-vu-dang-uy-ubnd-tinh-nam-2026-265503.htm",
+    "date": "2026-12-01",
+    "note": "Báo Phú Thọ 1/12/2026: 'tốc độ tăng trưởng GRDP của tỉnh ước đạt 11%'; 'Quy mô kinh tế đạt khoảng 472,6 nghìn tỷ đồng (tăng 14,6%)'; 'GRDP bình quân đầu người đạt 126,5 triệu đồng'",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Bắc Ninh": {
@@ -3643,6 +4031,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 12.5,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "12,5",
+    "2027": "10,5",
+    "2026_2030_avg": "10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 6530,
+     "mvnd": null,
+     "text": "6.530 USD"
+    },
+    "2030": {
+     "usd": 8700,
+     "mvnd": null,
+     "text": "8.700 USD"
+    }
+   },
+   "target_q1_2026_result": 9.82,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 12.67,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 13.53,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Quảng Ninh": {
@@ -3745,6 +4172,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 13,
+    "2027": 12
+   },
+   "target_text": {
+    "2026": "13",
+    "2027": "12",
+    "2026_2030_avg": "12"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 11800,
+     "mvnd": null,
+     "text": "11.800 USD"
+    },
+    "2030": {
+     "usd": 20000,
+     "mvnd": null,
+     "text": "20.000 USD"
+    }
+   },
+   "target_q1_2026_result": 9.81,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 13.19,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 15.07,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Hà Nội": {
@@ -3847,6 +4313,46 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11.0,
+    "2027": 11.1
+   },
+   "target_text": {
+    "2026": "11,0",
+    "2027": "11,1",
+    "2026_2030_avg": "11,0"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 7920,
+     "mvnd": null,
+     "text": "7.920 USD"
+    },
+    "2030": {
+     "usd": 12000,
+     "mvnd": null,
+     "text": "12.000 USD"
+    }
+   },
+   "target_q1_2026_result": 7.87,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 10.26,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": 200.0,
+    "grdp_pc_usd": null,
+    "q4_growth": 13.65,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân; per capita: Bí thư Thành ủy 30/11/2026 'GRDP bình quân đầu người ước đạt 200 triệu đồng' (rounded)",
+    "pc_src": "https://vnexpress.net/bi-thu-ha-noi-thanh-pho-dat-tang-truong-hai-con-so-5150504.html",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Hải Phòng": {
@@ -3950,6 +4456,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 13.0,
+    "2027": 13
+   },
+   "target_text": {
+    "2026": "13,00",
+    "2027": "13",
+    "2026_2030_avg": ">=13, phấn đấu đạt 14%/năm"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 7944.5,
+     "mvnd": null,
+     "text": "7.944,5 USD"
+    },
+    "2030": {
+     "usd": 11247,
+     "mvnd": null,
+     "text": "11.247 USD"
+    }
+   },
+   "target_q1_2026_result": 11.21,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 12.48,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Hưng Yên": {
@@ -4053,6 +4598,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "11-12",
+    "2027": "10,5",
+    "2026_2030_avg": "10-11"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 4440,
+     "mvnd": null,
+     "text": "4.440 USD"
+    },
+    "2030": {
+     "usd": 7350,
+     "mvnd": null,
+     "text": "Khoảng 7.350-7.400 USD và phấn đấu tiệm cận mức GDP bình quân đầu người cả nước"
+    }
+   },
+   "target_q1_2026_result": 10.43,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.56,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Ninh Bình": {
@@ -4157,6 +4741,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "11",
+    "2027": "10,5",
+    "2026_2030_avg": "11"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3815,
+     "mvnd": null,
+     "text": "3.815 USD"
+    },
+    "2030": {
+     "usd": 6370,
+     "mvnd": null,
+     "text": "6.370 USD"
+    }
+   },
+   "target_q1_2026_result": 11.63,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.4,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Thanh Hóa": {
@@ -4259,6 +4882,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11,
+    "2027": 11
+   },
+   "target_text": {
+    "2026": "11",
+    "2027": "11",
+    "2026_2030_avg": "11"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3920,
+     "mvnd": null,
+     "text": "3.920 USD"
+    },
+    "2030": {
+     "usd": 7900,
+     "mvnd": null,
+     "text": "7.900 USD"
+    }
+   },
+   "target_q1_2026_result": 9.14,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 10.01,
+    "grdp_bn": 380969,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 13.32,
+    "basis": "province_estimate",
+    "src": "https://baothanhhoa.vn/grdp-nam-2026-cua-thanh-hoa-du-kien-tang-10-01-311002.htm",
+    "date": "2026-11-30",
+    "note": "Báo Thanh Hóa 30/11/2026: 'GRDP năm 2026 của Thanh Hóa dự kiến đạt 10,01%', quý IV 13,32%, quy mô 380.969 tỷ đồng (price basis not stated); provincial statistics office / UBND tỉnh",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Nghệ An": {
@@ -4361,6 +5023,44 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.5,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "10,5-11,5",
+    "2027": "10,5",
+    "2026_2030_avg": "11-12"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 77,
+     "text": "77-78 triệu đồng"
+    },
+    "2030": {
+     "usd": null,
+     "mvnd": 165,
+     "text": "165-190 triệu đồng"
+    }
+   },
+   "target_q1_2026_result": 8.15,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 10.6,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "basis": "province_estimate",
+    "src": "https://vtv.vn/nghe-an-toc-do-tang-truong-tren-dia-ban-tinh-nam-2026-uoc-dat-106-100261129210327498.htm",
+    "date": "2026-11-30",
+    "note": "UBND tỉnh Nghệ An, phiên họp thường kỳ tháng 11/2026: 'GRDP năm 2026 ước đạt 10,6%'",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Hà Tĩnh": {
@@ -4463,6 +5163,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.43,
+    "2027": 10.1
+   },
+   "target_text": {
+    "2026": "10,43",
+    "2027": "10,1",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 101,
+     "text": "101 triệu đồng"
+    },
+    "2030": {
+     "usd": null,
+     "mvnd": 168,
+     "text": "168 triệu đồng"
+    }
+   },
+   "target_q1_2026_result": 12.42,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.79,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Quảng Trị": {
@@ -4566,6 +5305,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.6,
+    "2027": 9.0
+   },
+   "target_text": {
+    "2026": "10,6",
+    "2027": "9,0",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3545,
+     "mvnd": null,
+     "text": "3.545 USD"
+    },
+    "2030": {
+     "usd": 5290,
+     "mvnd": null,
+     "text": "5.290 USD"
+    }
+   },
+   "target_q1_2026_result": 8.02,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 9.52,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Huế": {
@@ -4663,7 +5441,35 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population (single old province)",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
-   }
+   },
+   "target": {
+    "2026": 10,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10% trở lên",
+    "2027": "10",
+    "2026_2030_avg": "10% trở lên"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3500,
+     "mvnd": null,
+     "text": "3.500-3.600 USD"
+    },
+    "2030": {
+     "usd": 5800,
+     "mvnd": null,
+     "text": "5.800-6.000 USD"
+    }
+   },
+   "target_q1_2026_result": 9.01,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": null,
+   "est_2026_gap": "no full-year estimate found (latest: 9M)"
   },
   "Đà Nẵng": {
    "grdp_bn": {
@@ -4766,6 +5572,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 11.0,
+    "2027": 11
+   },
+   "target_text": {
+    "2026": ">= 11,00",
+    "2027": "11",
+    "2026_2030_avg": "11% trở lên"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 4900,
+     "mvnd": null,
+     "text": "4.900-5.000 USD"
+    },
+    "2030": {
+     "usd": 8500,
+     "mvnd": null,
+     "text": "8.500 USD"
+    }
+   },
+   "target_q1_2026_result": 8.45,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.29,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 13.93,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Quảng Ngãi": {
@@ -4869,6 +5714,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 9.0,
+    "2027": 9.0
+   },
+   "target_text": {
+    "2026": "9,0",
+    "2027": "9,0",
+    "2026_2030_avg": "Phấn đấu tăng 10%/năm trở lên"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 4460,
+     "mvnd": null,
+     "text": "4.460 USD"
+    },
+    "2030": {
+     "usd": 6900,
+     "mvnd": null,
+     "text": "6.900-7.000 USD"
+    }
+   },
+   "target_q1_2026_result": 8.24,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 9.18,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Gia Lai": {
@@ -4972,6 +5856,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 8.8,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "8,8-9,4",
+    "2027": "10",
+    "2026_2030_avg": "10-10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3820,
+     "mvnd": null,
+     "text": ">3.820 USD"
+    },
+    "2030": {
+     "usd": 6300,
+     "mvnd": null,
+     "text": "6.300-6.500 USD"
+    }
+   },
+   "target_q1_2026_result": 8.51,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 9.3,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Đắk Lắk": {
@@ -5075,6 +5998,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.02,
+    "2027": 10.8
+   },
+   "target_text": {
+    "2026": "10,02",
+    "2027": "10,8",
+    "2026_2030_avg": "11"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3500,
+     "mvnd": null,
+     "text": "3.500-3.700 USD"
+    },
+    "2030": {
+     "usd": 6000,
+     "mvnd": null,
+     "text": "6.000-6.100 USD"
+    }
+   },
+   "target_q1_2026_result": 7.47,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.15,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 9.51,
+    "basis": "province_estimate",
+    "src": "http://vov.vn/chinh-tri/dak-lak-nhin-thang-han-che-rut-kinh-nghiem-dieu-hanh-tang-truong-post1353117.vov",
+    "date": "2026-11-25",
+    "note": "VOV 25/11/2026 (Ban Thường vụ Tỉnh ủy): 'Tăng trưởng GRDP ước đạt 8,15%'; Q4 9.51% from the NSO list (https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html)",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Khánh Hòa": {
@@ -5178,6 +6140,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.2,
+    "2027": 10.5
+   },
+   "target_text": {
+    "2026": "10,2",
+    "2027": "10,5",
+    "2026_2030_avg": "11-12"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 4800,
+     "mvnd": null,
+     "text": "4.800-5.000 USD"
+    },
+    "2030": {
+     "usd": 8500,
+     "mvnd": null,
+     "text": "8.500-8.600 USD"
+    }
+   },
+   "target_q1_2026_result": 8.37,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.3,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Lâm Đồng": {
@@ -5282,6 +6283,52 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.0,
+    "2027": 11
+   },
+   "target_text": {
+    "2026": "10,00",
+    "2027": "11",
+    "2026_2030_avg": "10,55"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 124,
+     "text": "124 triệu đồng"
+    },
+    "2030": {
+     "usd": 6700,
+     "mvnd": null,
+     "text": "6.700-7.500 USD"
+    }
+   },
+   "target_q1_2026_result": 7.47,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "target_local": {
+    "2027": {
+     "value": 11,
+     "status": "provincial aim stated 2/12/2026; HĐND not yet voted",
+     "src": "https://doanhnghiephoinhap.vn/lam-dong-uoc-tang-truong-939-nam-2026-155688.html"
+    }
+   },
+   "est_2026": {
+    "growth": 9.39,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân; same 9,39% reported for Lâm Đồng at the Government meeting (https://doanhnghiephoinhap.vn/lam-dong-uoc-tang-truong-939-nam-2026-155688.html)",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Đồng Nai": {
@@ -5385,6 +6432,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.0,
+    "2027": 11
+   },
+   "target_text": {
+    "2026": "10,00",
+    "2027": "11",
+    "2026_2030_avg": "10,09"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 7696,
+     "mvnd": null,
+     "text": "7.696 USD"
+    },
+    "2030": {
+     "usd": 10729,
+     "mvnd": null,
+     "text": "10.729 USD"
+    }
+   },
+   "target_q1_2026_result": 9.76,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 11.13,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 13.57,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Tây Ninh": {
@@ -5483,7 +6569,35 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
-   }
+   },
+   "target": {
+    "2026": 10,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10-10,5",
+    "2027": "10",
+    "2026_2030_avg": "10-10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 5249,
+     "mvnd": null,
+     "text": "5.249 USD"
+    },
+    "2030": {
+     "usd": 8000,
+     "mvnd": null,
+     "text": "8.000-8.500 USD"
+    }
+   },
+   "target_q1_2026_result": 9.51,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": null,
+   "est_2026_gap": "only an October projection (~10.3%) found; no year-end estimate"
   },
   "TP. Hồ Chí Minh": {
    "grdp_bn": {
@@ -5587,6 +6701,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.2,
+    "2027": 10.4
+   },
+   "target_text": {
+    "2026": "10,2",
+    "2027": "10,4",
+    "2026_2030_avg": "10,25"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 9800,
+     "mvnd": null,
+     "text": "9.800 USD"
+    },
+    "2030": {
+     "usd": 14400,
+     "mvnd": null,
+     "text": "14.400 USD"
+    }
+   },
+   "target_q1_2026_result": 8.27,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 10.12,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 12.12,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Đồng Tháp": {
@@ -5690,6 +6843,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 8.21,
+    "2027": 8.7
+   },
+   "target_text": {
+    "2026": "8,21",
+    "2027": "8,7",
+    "2026_2030_avg": ">= 9,0"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3787,
+     "mvnd": null,
+     "text": "3.787 USD"
+    },
+    "2030": {
+     "usd": 5499,
+     "mvnd": null,
+     "text": "5.499-5.640 USD"
+    }
+   },
+   "target_q1_2026_result": 6.14,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.54,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://doisongphapluat.com.vn/nhung-dia-phuong-tang-truong-grdp-cao-nhat-nam-2026-a739827.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "An Giang": {
@@ -5788,7 +6980,35 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
-   }
+   },
+   "target": {
+    "2026": 10.71,
+    "2027": 10.7
+   },
+   "target_text": {
+    "2026": "10,71",
+    "2027": "10,7",
+    "2026_2030_avg": "11,02"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3600,
+     "mvnd": null,
+     "text": "3.600 USD"
+    },
+    "2030": {
+     "usd": 6300,
+     "mvnd": null,
+     "text": ">6.300 USD"
+    }
+   },
+   "target_q1_2026_result": 7.8,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": null,
+   "est_2026_gap": "Finance Minister (VnExpress 2/12) says double-digit, no figure; a non-official magazine (20/11) states 10.71% = plan figure, not used"
   },
   "Vĩnh Long": {
    "grdp_bn": {
@@ -5892,6 +7112,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.0,
+    "2027": 10.2
+   },
+   "target_text": {
+    "2026": "10,0",
+    "2027": "10,2",
+    "2026_2030_avg": "10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3698,
+     "mvnd": null,
+     "text": "3.698 USD"
+    },
+    "2030": {
+     "usd": 6181,
+     "mvnd": null,
+     "text": "6.181 USD"
+    }
+   },
+   "target_q1_2026_result": 5.3,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.5,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://doisongphapluat.com.vn/nhung-dia-phuong-tang-truong-grdp-cao-nhat-nam-2026-a739827.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Cần Thơ": {
@@ -5991,6 +7250,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10.07,
+    "2027": 10.6
+   },
+   "target_text": {
+    "2026": "10,07",
+    "2027": "10,6",
+    "2026_2030_avg": ">10-10,5"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": null,
+     "mvnd": 111.04,
+     "text": "111,04 triệu đồng"
+    },
+    "2030": {
+     "usd": 8500,
+     "mvnd": null,
+     "text": "8.500 USD"
+    }
+   },
+   "target_q1_2026_result": 7.02,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 9.01,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": null,
+    "basis": "nso_estimate",
+    "src": "https://nhandan.vn/but-toc-cuoi-nam-khoi-thong-nguon-luc-de-hien-thuc-hoa-muc-tieu-tang-truong-hai-con-so-post1006843.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   },
   "Cà Mau": {
@@ -6094,6 +7392,45 @@
     "2023": "old63_sum: sum over old provinces of NSO E03.12 GRDP per capita x NSO E02.03-07 average population",
     "2024": "nso_34 per capita x NSO PLV02 average population (as before)",
     "2025": "nso_34 per capita x NSO PLV02 average population (as before)"
+   },
+   "target": {
+    "2026": 10,
+    "2027": 10
+   },
+   "target_text": {
+    "2026": "10",
+    "2027": "10",
+    "2026_2030_avg": "≥10"
+   },
+   "target_pc": {
+    "2026": {
+     "usd": 3650,
+     "mvnd": null,
+     "text": "3.650 USD"
+    },
+    "2030": {
+     "usd": 6000,
+     "mvnd": null,
+     "text": "6.000 USD"
+    }
+   },
+   "target_q1_2026_result": 5.64,
+   "target_src": {
+    "2026": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/10/469894-1783655723_v1_1783676271_signed.pdf (NQ 169/NQ-CP 27/6/2026, Phụ lục, row 1-2)",
+    "2027": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/11/28/d03-nq47-kh-phat-trien-ktxh-2027-1-1795865273078984923068.pdf (NQ 47/2026/QH16 7/11/2026, Phụ lục II)"
+   },
+   "est_2026": {
+    "growth": 8.06,
+    "grdp_bn": null,
+    "grdp_pc_mvnd": null,
+    "grdp_pc_usd": null,
+    "q4_growth": 9.35,
+    "basis": "nso_estimate",
+    "src": "https://doisongphapluat.com.vn/nhung-dia-phuong-tang-truong-grdp-cao-nhat-nam-2026-a739827.html",
+    "date": "2026-12-02",
+    "note": "Cục Thống kê (Bộ Tài chính) estimates as of 1/12/2026, presented by the Finance Minister at the Government's November meeting (2/12/2026); table reported by Nhân Dân",
+    "projection": false,
+    "label": "estimate (ước tính), not official"
    }
   }
  },

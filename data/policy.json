@@ -4875,6 +4875,797 @@
      ]
     }
    ]
+  },
+  "fiscal_calendar": {
+   "as_of": "2026-12-02",
+   "note_vi": "Lịch tài khóa hằng năm theo luật đang có hiệu lực (12/2026): Luật Ngân sách nhà nước 89/2025/QH15 và Nghị định 73/2026, Luật Quản lý nợ công sửa đổi 141/2025/QH15 và Nghị định 84/2026, Luật Đầu tư công 58/2024 sửa đổi bởi 90/2025. Năm ngân sách 2027 là năm đầu luật mới chi phối toàn bộ chu kỳ dự toán (dự toán 2026 và quyết toán 2024 vẫn theo luật cũ). year_ref: next = năm ngân sách sau, current = năm hiện hành, prev = năm trước. Từ 1/1/2027 Luật Ngân sách nhà nước (hợp nhất) thay thế; xem gaps. Năm ngân sách trùng năm dương lịch (1/1–31/12, Điều 14 Luật 89/2025/QH15).",
+   "note_en": "Annual fiscal calendar under the laws in force (Dec 2026): State Budget Law 89/2025/QH15 and Decree 73/2026, Public Debt Management Law as amended by 141/2025/QH15 and Decree 84/2026, Public Investment Law 58/2024 as amended by 90/2025. Budget year 2027 is the first whose whole estimate cycle runs under the new law (the 2026 estimate and 2024 accounts followed the old law). year_ref: next = next budget year, current = this year, prev = last year. From 1 Jan 2027 the integrated State Budget Law takes over; see gaps. The budget year is the calendar year (1 Jan to 31 Dec, Art. 14 of Law 89/2025/QH15).",
+   "laws": [
+    {
+     "id": "nsnn2025",
+     "name_vi": "Luật Ngân sách nhà nước 2025",
+     "name_en": "State Budget Law 2025",
+     "number": "89/2025/QH15",
+     "in_force": "Thông qua 25/6/2025; hiệu lực từ năm ngân sách 2026 (1/1/2026), một số nội dung từ 1/7/2025; dự toán 2026 và quyết toán 2024 vẫn theo luật cũ (Điều 78)",
+     "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+    },
+    {
+     "id": "nd73_2026",
+     "name_vi": "Nghị định 73/2026/NĐ-CP quy định chi tiết Luật Ngân sách nhà nước",
+     "name_en": "Decree 73/2026/ND-CP implementing the State Budget Law",
+     "number": "73/2026/NĐ-CP",
+     "in_force": "Ký 10/3/2026; hiệu lực từ năm ngân sách 2026; thay Nghị định 163/2016, 45/2017 và 149/2025",
+     "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+    },
+    {
+     "id": "nsnn2015",
+     "name_vi": "Luật Ngân sách nhà nước 2015 (luật cũ, để so sánh)",
+     "name_en": "State Budget Law 2015 (old law, for comparison)",
+     "number": "83/2015/QH13 (sửa đổi bởi 59/2020/QH14, 56/2024/QH15)",
+     "in_force": "Năm ngân sách 2017–2025; hết hiệu lực khi Luật 89/2025/QH15 có hiệu lực",
+     "url": "https://luatvietnam.vn/tai-chinh/van-ban-hop-nhat-26-vbhn-vpqh-2025-hop-nhat-luat-ngan-sach-nha-nuoc-397261-d5.html"
+    },
+    {
+     "id": "nd163_2016",
+     "name_vi": "Nghị định 163/2016/NĐ-CP (đã thay thế, để so sánh)",
+     "name_en": "Decree 163/2016/ND-CP (replaced, for comparison)",
+     "number": "163/2016/NĐ-CP",
+     "in_force": "Đến hết năm ngân sách 2025; thay bởi Nghị định 73/2026/NĐ-CP",
+     "url": "https://caselaw.vn/van-ban-phap-luat/116323-nghi-dinh-so-163-2016-nd-cp-ngay-21-12-2016-cua-chinh-phu-huong-dan-luat-ngan-sach-nha-nuoc"
+    },
+    {
+     "id": "qlnc",
+     "name_vi": "Luật Quản lý nợ công (sửa đổi 2025)",
+     "name_en": "Public Debt Management Law (as amended 2025)",
+     "number": "20/2017/QH14, sửa đổi bởi 141/2025/QH15",
+     "in_force": "Luật gốc từ 1/7/2018; luật sửa đổi thông qua 10/12/2025, hiệu lực 1/1/2026",
+     "url": "https://pbgdpl.tuyenquang.gov.vn/Vanban/20266269306_37316.pdf"
+    },
+    {
+     "id": "nd94_84",
+     "name_vi": "Nghị định 94/2018/NĐ-CP về nghiệp vụ quản lý nợ công, sửa đổi bởi Nghị định 84/2026/NĐ-CP",
+     "name_en": "Decree 94/2018/ND-CP on public debt operations, as amended by Decree 84/2026/ND-CP",
+     "number": "94/2018/NĐ-CP; 84/2026/NĐ-CP",
+     "in_force": "Nghị định 84/2026/NĐ-CP ký và hiệu lực 25/3/2026 (thay Nghị định 317/2025/NĐ-CP)",
+     "url": "https://hethongphapluat.com/nghi-dinh-84-2026-nd-cp-sua-doi-cac-nghi-dinh-trong-linh-vuc-quan-ly-no-cong.html"
+    },
+    {
+     "id": "tt111_2018",
+     "name_vi": "Thông tư 111/2018/TT-BTC về phát hành và thanh toán công cụ nợ của Chính phủ trong nước",
+     "name_en": "Circular 111/2018/TT-BTC on domestic issuance of government debt instruments",
+     "number": "111/2018/TT-BTC",
+     "in_force": "Từ 1/1/2019 (hướng dẫn Nghị định 95/2018/NĐ-CP)",
+     "url": "https://hoatieu.vn/phap-luat/thong-tu-111-2018-tt-btc-161106"
+    },
+    {
+     "id": "dtc2024",
+     "name_vi": "Luật Đầu tư công 2024, sửa đổi bởi Luật 90/2025/QH15",
+     "name_en": "Public Investment Law 2024, as amended by Law 90/2025/QH15",
+     "number": "58/2024/QH15; 90/2025/QH15",
+     "in_force": "Luật 58/2024 từ 1/1/2025; Luật 90/2025 (thông qua 25/6/2025) từ 1/7/2025",
+     "url": "https://sotaichinh.tuyenquang.gov.vn/Vanban/2026420105141_6900.pdf"
+    },
+    {
+     "id": "tcqh",
+     "name_vi": "Luật Tổ chức Quốc hội (sửa đổi 2025) và Nội quy kỳ họp",
+     "name_en": "Law on the Organisation of the National Assembly (amended 2025) and session rules",
+     "number": "57/2014/QH13, sửa đổi bởi 62/2025/QH15; Nghị quyết 71/2022/QH15",
+     "in_force": "Luật sửa đổi hiệu lực 17/2/2025; Quốc hội họp thường lệ mỗi năm hai kỳ",
+     "url": "https://lsvn.vn/ky-hop-thuong-le-cua-quoc-hoi-co-the-khai-mac-khac-voi-ngay-quy-dinh-a157731.html"
+    },
+    {
+     "id": "nsnn_hopnhat",
+     "name_vi": "Luật Ngân sách nhà nước (hợp nhất, tích hợp đầu tư công)",
+     "name_en": "State Budget Law (integrated with public investment)",
+     "number": "chưa xác nhận số hiệu",
+     "in_force": "Thông qua 21/11/2026; hiệu lực 1/1/2027, áp dụng từ năm ngân sách 2027; một số quy định về giao, phân bổ dự toán 2027 và dự án đầu tư công khẩn cấp từ 21/11/2026",
+     "url": "https://nhandan.vn/quoc-hoi-thong-qua-luat-ngan-sach-nha-nuoc-hop-nhat-post1004471.html"
+    }
+   ],
+   "steps": [
+    {
+     "id": "b_directive",
+     "track": "budget",
+     "month_start": 5,
+     "month_end": 6,
+     "deadline_vi": "Trước ngày 15/5 (Thủ tướng); Bộ Tài chính hướng dẫn chậm nhất 10 ngày sau; bộ, tỉnh hướng dẫn đơn vị chậm nhất 7 ngày sau đó",
+     "deadline_en": "Before 15 May (PM); MoF guidance within 10 days; ministries and provinces guide their units within 7 days after that",
+     "actor_vi": "Thủ tướng; Bộ Tài chính; bộ, cơ quan trung ương, UBND tỉnh",
+     "actor_en": "Prime Minister; MoF; ministries and provincial People's Committees",
+     "what_vi": "Ban hành quy định (chỉ thị) xây dựng kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách năm sau; Bộ Tài chính ra văn bản hướng dẫn. Chu kỳ dự toán 2027: Chỉ thị 26/CT-TTg ký ngày 12/6/2026, muộn hơn mốc 15/5 vì Chính phủ nhiệm kỳ mới mới kiện toàn tháng 4/2026.",
+     "what_en": "PM issues the directive on next year's socio-economic plan and budget estimate; MoF issues guidance. For the 2027 cycle the directive (26/CT-TTg) was signed on 12 Jun 2026, after the 15 May deadline, as the new Government was formed in April 2026.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 46 khoản 1 Luật 89/2025/QH15; Điều 15 khoản 1–2 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Mốc 15/5 của Thủ tướng giữ nguyên. Cũ (NĐ 163/2016, Điều 22): Bộ Tài chính ban hành thông tư hướng dẫn và thông báo số kiểm tra trước 1/6; bộ, tỉnh hướng dẫn và thông báo số kiểm tra cho đơn vị trước 15/6.",
+      "old_en": "PM's 15 May deadline unchanged. Old (Decree 163/2016, Art. 22): MoF guidance circular and ceiling figures before 1 Jun; ministries and provinces guide units before 15 Jun.",
+      "new_vi": "Bộ Tài chính hướng dẫn chậm nhất 10 ngày sau quy định của Thủ tướng; bộ, tỉnh chậm nhất 7 ngày sau hướng dẫn của Bộ Tài chính (NĐ 73/2026, Điều 15).",
+      "new_en": "MoF guidance within 10 days of the PM's directive; ministries and provinces within 7 days of MoF guidance (Decree 73/2026, Art. 15)."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Nghị định 73/2026/NĐ-CP; Chỉ thị 26/CT-TTg (VietnamPlus)",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_submit",
+     "track": "budget",
+     "month_start": 7,
+     "month_end": 7,
+     "deadline_vi": "Trước ngày 10/7",
+     "deadline_en": "Before 10 July",
+     "actor_vi": "Bộ, cơ quan trung ương; UBND tỉnh",
+     "actor_en": "Ministries and central agencies; provincial People's Committees",
+     "what_vi": "Gửi Bộ Tài chính và Kiểm toán nhà nước dự toán thu, chi và phương án phân bổ ngân sách năm sau (đồng gửi Bộ KH&CN phần chi khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số; bộ chủ chương trình mục tiêu quốc gia).",
+     "what_en": "Send MoF and the State Audit Office next year's revenue/spending estimates and allocation plans (copy to the Ministry of Science and Technology for science/digital spending and to national target programme owners).",
+     "legal": {
+      "law_id": "nd73_2026",
+      "article": "Điều 15 khoản 3 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Trước ngày 20/7 (NĐ 163/2016, Điều 22 khoản 5).",
+      "old_en": "Before 20 July (Decree 163/2016, Art. 22(5)).",
+      "new_vi": "Trước ngày 10/7 (NĐ 73/2026, Điều 15 khoản 3).",
+      "new_en": "Before 10 July (Decree 73/2026, Art. 15(3))."
+     },
+     "src": {
+      "name": "Nghị định 73/2026/NĐ-CP; Nghị định 163/2016/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_framework",
+     "track": "budget",
+     "month_start": 8,
+     "month_end": 8,
+     "deadline_vi": "Trước ngày 1/8 (Bộ KH&CN, bộ chủ chương trình MTQG); trước ngày 10/8 (Bộ Tài chính báo cáo Thủ tướng)",
+     "deadline_en": "Before 1 Aug (science ministry, target-programme owners); before 10 Aug (MoF reports to PM)",
+     "actor_vi": "Bộ Tài chính; Bộ Khoa học và Công nghệ; bộ chủ chương trình mục tiêu quốc gia",
+     "actor_en": "MoF; Ministry of Science and Technology; national target programme owners",
+     "what_vi": "Tổng hợp đề xuất chi khoa học, công nghệ và chương trình mục tiêu quốc gia; Bộ Tài chính báo cáo Thủ tướng nguyên tắc, chỉ tiêu chủ yếu và khung cân đối thu, chi năm sau.",
+     "what_en": "Science/technology and target-programme proposals are compiled; MoF reports to the PM the principles, main targets and revenue-spending framework for next year.",
+     "legal": {
+      "law_id": "nd73_2026",
+      "article": "Điều 15 khoản 4–5 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Bộ chủ chương trình mục tiêu gửi phương án trước 15/8; Bộ KH&ĐT gửi phương án phân bổ chi đầu tư phát triển ngân sách trung ương trước 31/8 (NĐ 163/2016, Điều 22 khoản 6–7).",
+      "old_en": "Target-programme owners by 15 Aug; Ministry of Planning and Investment sent the central development-spending allocation by 31 Aug (Decree 163/2016, Art. 22(6)-(7)).",
+      "new_vi": "Trước 1/8 và 10/8; không còn bước riêng của Bộ KH&ĐT (đã hợp nhất vào Bộ Tài chính).",
+      "new_en": "1 Aug and 10 Aug; no separate Planning-ministry step (merged into MoF)."
+     },
+     "src": {
+      "name": "Nghị định 73/2026/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_ubtvqh",
+     "track": "budget",
+     "month_start": 9,
+     "month_end": 10,
+     "deadline_vi": "Trước ngày 20/9 (trình UBTVQH); gửi đại biểu Quốc hội chậm nhất 20 ngày trước ngày khai mạc kỳ họp cuối năm",
+     "deadline_en": "Before 20 Sep (to the NA Standing Committee); to deputies at least 20 days before the year-end session opens",
+     "actor_vi": "Chính phủ (Bộ Tài chính chuẩn bị); Ủy ban Thường vụ Quốc hội; Ủy ban Kinh tế và Tài chính thẩm tra",
+     "actor_en": "Government (prepared by MoF); NA Standing Committee; Economic and Finance Committee reviews",
+     "what_vi": "Chính phủ trình UBTVQH báo cáo đánh giá thực hiện ngân sách năm hiện hành, dự toán và phương án phân bổ ngân sách trung ương năm sau (gồm báo cáo nợ công) để cho ý kiến, rồi hoàn chỉnh gửi đại biểu.",
+     "what_en": "Government submits to the Standing Committee the current-year budget outturn estimate, next year's estimate and central allocation (with the public-debt report) for comment, then sends the final reports to deputies.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 46 khoản 2–3, Điều 49 Luật 89/2025/QH15; Điều 15 khoản 7–8 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": null,
+     "src": {
+      "name": "Luật 89/2025/QH15",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_na_decide",
+     "track": "budget",
+     "month_start": 10,
+     "month_end": 11,
+     "deadline_vi": "Trước ngày 10/11",
+     "deadline_en": "Before 10 November",
+     "actor_vi": "Quốc hội (kỳ họp thường lệ cuối năm)",
+     "actor_en": "National Assembly (regular year-end session)",
+     "what_vi": "Quốc hội quyết định và ban hành nghị quyết về dự toán ngân sách nhà nước và phương án phân bổ ngân sách trung ương năm sau (gồm tổng thu, tổng chi, bội chi, tổng mức vay). Dự toán 2027: Quốc hội biểu quyết ngày 9/11/2026.",
+     "what_en": "The NA decides and issues resolutions on next year's state budget estimate and central budget allocation (revenue, spending, deficit, total borrowing). The 2027 estimate was voted on 9 Nov 2026.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 46 khoản 4, Điều 19 khoản 4–5 Luật 89/2025/QH15"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Trước ngày 15/11 (Luật 83/2015, Điều 44 khoản 4).",
+      "old_en": "Before 15 Nov (Law 83/2015, Art. 44(4)).",
+      "new_vi": "Trước ngày 10/11 (Luật 89/2025, Điều 46 khoản 4), áp dụng từ dự toán 2027.",
+      "new_en": "Before 10 Nov (Law 89/2025, Art. 46(4)), from the 2027 estimate."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Luật 83/2015/QH13",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_pm_assign",
+     "track": "budget",
+     "month_start": 11,
+     "month_end": 11,
+     "deadline_vi": "Trước ngày 20/11; Bộ Tài chính giao chi tiết chậm nhất 5 ngày làm việc sau",
+     "deadline_en": "Before 20 November; MoF issues details within 5 working days",
+     "actor_vi": "Thủ tướng; Bộ Tài chính",
+     "actor_en": "Prime Minister; MoF",
+     "what_vi": "Thủ tướng giao dự toán thu, chi ngân sách năm sau cho từng bộ, cơ quan trung ương và từng tỉnh, thành phố; Bộ Tài chính giao chi tiết nhiệm vụ thu, chi.",
+     "what_en": "PM assigns next year's revenue and spending estimates to each ministry, central agency and province; MoF assigns the detailed tasks.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 46 khoản 5 Luật 89/2025/QH15; Điều 15 khoản 9–10 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": null,
+     "src": {
+      "name": "Luật 89/2025/QH15; Nghị định 73/2026/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_local",
+     "track": "budget",
+     "month_start": 12,
+     "month_end": 12,
+     "deadline_vi": "Trước ngày 10/12 (HĐND tỉnh); HĐND xã chậm nhất 10 ngày sau; UBND giao chậm nhất 5 ngày làm việc sau; mọi đơn vị nhận dự toán trước 31/12",
+     "deadline_en": "Before 10 Dec (provincial councils); commune councils within 10 days; committees assign within 5 working days; all units assigned before 31 Dec",
+     "actor_vi": "HĐND, UBND cấp tỉnh và cấp xã; bộ, cơ quan trung ương",
+     "actor_en": "Provincial and commune People's Councils and Committees; ministries",
+     "what_vi": "HĐND quyết định dự toán ngân sách địa phương và phân bổ ngân sách năm sau; UBND và các bộ giao dự toán đến từng đơn vị sử dụng ngân sách trước 31/12. Nếu HĐND chưa quyết định, lập lại dự toán, hạn chót 15/12 (hoặc 18/12 nếu Thủ tướng giao muộn).",
+     "what_en": "Councils decide next year's local budget and allocation; committees and ministries assign estimates to every spending unit before 31 Dec. If a council has not decided, the estimate is redone, deadline 15 Dec (18 Dec if the PM's assignment was late).",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 46 khoản 6–8, Điều 52 Luật 89/2025/QH15; Điều 15 khoản 11–12, Điều 16 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "HĐND cấp dưới (huyện, xã) quyết định chậm nhất 10 ngày sau HĐND cấp trên trực tiếp (chính quyền 3 cấp).",
+      "old_en": "Lower councils (district, commune) within 10 days of the council directly above (three-tier government).",
+      "new_vi": "Chỉ còn HĐND cấp xã, chậm nhất 10 ngày sau HĐND cấp tỉnh (chính quyền 2 cấp). Mốc 10/12 và 31/12 giữ nguyên.",
+      "new_en": "Only commune councils remain, within 10 days of the provincial council (two-tier government). The 10 Dec and 31 Dec deadlines are unchanged."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Nghị định 73/2026/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_overrun",
+     "track": "budget",
+     "month_start": 2,
+     "month_end": 2,
+     "deadline_vi": "Trước ngày 28/2",
+     "deadline_en": "Before 28 February",
+     "actor_vi": "Bộ Tài chính; cơ quan tài chính địa phương",
+     "actor_en": "MoF; local finance departments",
+     "what_vi": "Xây dựng phương án sử dụng số tăng thu so với dự toán và dự toán chi còn lại của năm trước, trình Chính phủ (UBND) quyết định, báo cáo UBTVQH (Thường trực HĐND) và Quốc hội (HĐND) tại kỳ họp gần nhất.",
+     "what_en": "Draft the plan for using last year's revenue overrun and unspent appropriations, for the Government (provincial committee) to decide and report to the NA Standing Committee and the next NA session.",
+     "legal": {
+      "law_id": "nd73_2026",
+      "article": "Điều 26 Nghị định 73/2026/NĐ-CP; Điều 61 khoản 2 Luật 89/2025/QH15"
+     },
+     "year_ref": "prev",
+     "changed_2025": null,
+     "src": {
+      "name": "Nghị định 73/2026/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "medium"
+    },
+    {
+     "id": "b_close",
+     "track": "budget",
+     "month_start": 1,
+     "month_end": 2,
+     "deadline_vi": "Chỉnh lý quyết toán kết thúc 31/1 năm sau; tạm ứng không được chuyển nộp lại trước 15/2",
+     "deadline_en": "Final-accounts adjustment period ends 31 January; advances not carried over are repaid by 15 February",
+     "actor_vi": "Mọi đơn vị dự toán; Kho bạc Nhà nước; cơ quan tài chính",
+     "actor_en": "All spending units; State Treasury; finance departments",
+     "what_vi": "Khóa sổ cuối năm; các khoản chưa chi hết bị hủy, trừ khoản được chuyển nguồn (bổ sung sau 30/9, vốn đầu tư công được kéo dài, chương trình MTQG không quá 31/12 năm sau, hợp đồng ký trước 31/12, tiền lương, an sinh, khoa học công nghệ...).",
+     "what_en": "Year-end closing; unspent appropriations lapse except carry-overs (added after 30 Sep, extended public investment, target programmes up to 31 Dec of the next year, contracts signed before 31 Dec, wages, social security, science...).",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 66 Luật 89/2025/QH15; Điều 30–31 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "prev",
+     "changed_2025": {
+      "old_vi": "Chỉnh lý quyết toán đến 31/1 (Luật 83/2015, Điều 64); danh mục chuyển nguồn hẹp hơn.",
+      "old_en": "Adjustment period to 31 Jan (Law 83/2015, Art. 64); narrower carry-over list.",
+      "new_vi": "Mốc 31/1 giữ nguyên; danh mục chuyển nguồn mở rộng (khoa học công nghệ, chuyển đổi số, dự trữ quốc gia, kinh phí tự chủ...).",
+      "new_en": "31 Jan unchanged; wider carry-over list (science, digital transformation, national reserves, autonomy funds...)."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Nghị định 73/2026/NĐ-CP",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_disclose",
+     "track": "budget",
+     "month_start": 1,
+     "month_end": 12,
+     "deadline_vi": "Thực hiện 3, 6, 9 tháng: công khai chậm nhất 10 ngày sau kỳ báo cáo; dự toán trình QH công khai chậm nhất 5 ngày làm việc sau khai mạc; dự toán, quyết toán được duyệt công khai chậm nhất 30 ngày",
+     "deadline_en": "3/6/9-month execution published within 10 days after the period; estimates before the NA published within 5 working days of the opening; approved estimates and accounts within 30 days",
+     "actor_vi": "Bộ Tài chính; cơ quan tài chính các cấp",
+     "actor_en": "MoF; finance departments at all levels",
+     "what_vi": "Công khai ngân sách theo quý (tháng 4, 7, 10) và theo năm.",
+     "what_en": "Quarterly (April, July, October) and annual budget disclosure.",
+     "legal": {
+      "law_id": "nd73_2026",
+      "article": "Điều 15 Luật 89/2025/QH15; Điều 37 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "current",
+     "changed_2025": {
+      "old_vi": "Báo cáo thực hiện hằng quý, 6 tháng công khai chậm nhất 15 ngày sau kỳ (Luật 83/2015, Điều 15).",
+      "old_en": "Quarterly and half-year execution published within 15 days (Law 83/2015, Art. 15).",
+      "new_vi": "Chậm nhất 10 ngày sau kỳ báo cáo (NĐ 73/2026, Điều 37 khoản 3).",
+      "new_en": "Within 10 days after the period (Decree 73/2026, Art. 37(3))."
+     },
+     "src": {
+      "name": "Nghị định 73/2026/NĐ-CP; Luật 83/2015/QH13",
+      "url": "https://hethongphapluat.com/nghi-dinh-73-2026-n-cp-huong-dan-luat-ngan-sach-nha-nuoc.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_adjust",
+     "track": "budget",
+     "month_start": 12,
+     "month_end": 12,
+     "deadline_vi": "Trước ngày 15/12 năm hiện hành",
+     "deadline_en": "Before 15 December of the current year",
+     "actor_vi": "Đơn vị dự toán cấp I; cơ quan tài chính",
+     "actor_en": "First-level spending units; finance departments",
+     "what_vi": "Hoàn thành điều chỉnh dự toán đã giao cho các đơn vị sử dụng ngân sách trong năm.",
+     "what_en": "Finish reallocating estimates already assigned to spending units during the year.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 55 khoản 3 Luật 89/2025/QH15"
+     },
+     "year_ref": "current",
+     "changed_2025": {
+      "old_vi": "Trước ngày 15/11 (Luật 83/2015, Điều 53 khoản 3).",
+      "old_en": "Before 15 Nov (Law 83/2015, Art. 53(3)).",
+      "new_vi": "Trước ngày 15/12 (Luật 89/2025, Điều 55 khoản 3).",
+      "new_en": "Before 15 Dec (Law 89/2025, Art. 55(3))."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Luật 83/2015/QH13",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_local_accounts",
+     "track": "budget",
+     "month_start": 3,
+     "month_end": 6,
+     "deadline_vi": "HĐND xã phê chuẩn trước 31/3; UBND tỉnh gửi Bộ Tài chính, KTNN trước 1/5; HĐND tỉnh phê chuẩn trước 1/7 năm sau",
+     "deadline_en": "Commune councils approve before 31 Mar; provinces send to MoF and State Audit before 1 May; provincial councils approve before 1 Jul of the following year",
+     "actor_vi": "HĐND, UBND cấp xã và cấp tỉnh; Sở Tài chính",
+     "actor_en": "Commune and provincial councils and committees; provincial finance departments",
+     "what_vi": "Quyết toán ngân sách địa phương của năm trước.",
+     "what_en": "Local final accounts for the previous year.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 71 khoản 3 Luật 89/2025/QH15; Điều 32 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "prev",
+     "changed_2025": {
+      "old_vi": "HĐND tỉnh phê chuẩn quyết toán ngân sách địa phương trước 31/12 năm sau (Luật 83/2015, Điều 69 khoản 5).",
+      "old_en": "Provincial councils approved local accounts before 31 Dec of the following year (Law 83/2015, Art. 69(5)).",
+      "new_vi": "Trước 1/7 năm sau; HĐND xã trước 31/3 (Luật 89/2025, Điều 71 khoản 3).",
+      "new_en": "Before 1 Jul of the following year; communes before 31 Mar (Law 89/2025, Art. 71(3))."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Luật 83/2015/QH13",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_national_accounts",
+     "track": "budget",
+     "month_start": 7,
+     "month_end": 9,
+     "deadline_vi": "Bộ, tỉnh gửi Bộ Tài chính, KTNN trước 5/7; Bộ Tài chính trình Chính phủ và gửi KTNN chậm nhất 15/8; Chính phủ báo cáo UBTVQH chậm nhất 20/9 năm sau",
+     "deadline_en": "Ministries and provinces to MoF and State Audit before 5 Jul; MoF to Government and State Audit by 15 Aug; Government to the NA Standing Committee by 20 Sep of the following year",
+     "actor_vi": "Đơn vị dự toán cấp I trung ương; UBND tỉnh; Bộ Tài chính; Kiểm toán nhà nước; Chính phủ",
+     "actor_en": "Central first-level units; provinces; MoF; State Audit Office; Government",
+     "what_vi": "Lập, kiểm toán và trình báo cáo quyết toán ngân sách nhà nước của năm trước.",
+     "what_en": "Compile, audit and submit the previous year's state budget final accounts.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 72 khoản 1–4 Luật 89/2025/QH15; Điều 32 Nghị định 73/2026/NĐ-CP"
+     },
+     "year_ref": "prev",
+     "changed_2025": {
+      "old_vi": "Bộ, tỉnh gửi trước 1/10 năm sau; Bộ Tài chính chậm nhất 14 tháng sau khi hết năm ngân sách; Chính phủ báo cáo UBTVQH chậm nhất 16 tháng (Luật 83/2015, Điều 70).",
+      "old_en": "Ministries and provinces before 1 Oct of the following year; MoF within 14 months of year-end; Government to the Standing Committee within 16 months (Law 83/2015, Art. 70).",
+      "new_vi": "5/7, 15/8, 20/9 năm sau (Luật 89/2025, Điều 72).",
+      "new_en": "5 Jul, 15 Aug, 20 Sep of the following year (Law 89/2025, Art. 72)."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Luật 83/2015/QH13",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_na_accounts",
+     "track": "budget",
+     "month_start": 10,
+     "month_end": 12,
+     "deadline_vi": "Chậm nhất 12 tháng sau khi kết thúc năm ngân sách (tức trước 31/12 năm sau, tại kỳ họp cuối năm)",
+     "deadline_en": "Within 12 months after the budget year ends (by 31 Dec of the following year, at the year-end session)",
+     "actor_vi": "Quốc hội",
+     "actor_en": "National Assembly",
+     "what_vi": "Quốc hội phê chuẩn quyết toán ngân sách nhà nước năm trước. Quyết toán 2025 là năm đầu theo luật mới, được phê chuẩn ngày 13/11/2026; quyết toán 2024 vẫn theo luật cũ (Điều 78).",
+     "what_en": "The NA approves the previous year's final accounts. The 2025 accounts were the first under the new law, approved on 13 Nov 2026; the 2024 accounts followed the old law (Art. 78).",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 72 khoản 5, Điều 78 Luật 89/2025/QH15"
+     },
+     "year_ref": "prev",
+     "changed_2025": {
+      "old_vi": "Chậm nhất 18 tháng sau khi hết năm ngân sách, tức kỳ họp giữa năm thứ hai sau năm ngân sách (Luật 83/2015, Điều 70 khoản 6–7).",
+      "old_en": "Within 18 months of year-end, i.e. at the mid-year session two years after the budget year (Law 83/2015, Art. 70(6)-(7)).",
+      "new_vi": "Chậm nhất 12 tháng, tức kỳ họp cuối năm của năm liền sau (Luật 89/2025, Điều 72 khoản 5).",
+      "new_en": "Within 12 months, i.e. at the year-end session of the following year (Law 89/2025, Art. 72(5))."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15; Luật 83/2015/QH13",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "b_midyear",
+     "track": "budget",
+     "month_start": 5,
+     "month_end": 6,
+     "deadline_vi": "Kỳ họp thường lệ giữa năm (thường khai mạc khoảng 20/5)",
+     "deadline_en": "Regular mid-year session (usually opens around 20 May)",
+     "actor_vi": "Chính phủ; Quốc hội",
+     "actor_en": "Government; National Assembly",
+     "what_vi": "Chính phủ báo cáo đánh giá bổ sung tình hình thực hiện thu, chi ngân sách năm trước tại kỳ họp thường kỳ gần nhất trong năm sau; kỳ họp cuối năm nhận báo cáo ước thực hiện năm hiện hành. Năm 2026 kỳ họp thứ nhất khóa XVI họp tháng 4 do bầu cử, nên mốc này lệch.",
+     "what_en": "Government gives the supplementary assessment of last year's budget execution at the next regular session; the year-end session receives the current-year outturn estimate. In 2026 the 16th NA's first session sat in April because of the election, so this timing shifted.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 62 khoản 8 Luật 89/2025/QH15; Điều 90 Luật Tổ chức Quốc hội"
+     },
+     "year_ref": "prev",
+     "changed_2025": null,
+     "src": {
+      "name": "Luật 89/2025/QH15; Tạp chí Luật sư Việt Nam (ngày khai mạc thông thường)",
+      "url": "https://lsvn.vn/ky-hop-thuong-le-cua-quoc-hoi-co-the-khai-mac-khac-voi-ngay-quy-dinh-a157731.html"
+     },
+     "confidence": "medium"
+    },
+    {
+     "id": "b_3yr_abolished",
+     "track": "budget",
+     "month_start": 7,
+     "month_end": 11,
+     "deadline_vi": "Bãi bỏ (không còn lập từ năm ngân sách 2026)",
+     "deadline_en": "Abolished (no longer prepared from budget year 2026)",
+     "actor_vi": "Bộ Tài chính; bộ, ngành, địa phương",
+     "actor_en": "MoF; ministries; provinces",
+     "what_vi": "Kế hoạch tài chính - ngân sách nhà nước 03 năm (lập cùng dự toán hằng năm) và Chương trình quản lý nợ công 03 năm không còn trong luật mới.",
+     "what_en": "The rolling 3-year fiscal-budget plan (prepared with each annual estimate) and the 3-year public debt management programme are no longer in the law.",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Luật 89/2025/QH15 (không quy định); Nghị định 73/2026 thay Nghị định 45/2017; Luật 141/2025/QH15 bãi bỏ Điều 23 Luật 20/2017/QH14"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Kế hoạch tài chính - NSNN 03 năm lập hằng năm cùng dự toán (Luật 83/2015, NĐ 45/2017); Chương trình quản lý nợ công 03 năm do Thủ tướng phê duyệt (Luật 20/2017, Điều 23).",
+      "old_en": "3-year fiscal-budget plan prepared each year with the estimate (Law 83/2015, Decree 45/2017); 3-year public debt programme approved by the PM (Law 20/2017, Art. 23).",
+      "new_vi": "Cả hai bị bỏ; chỉ còn kế hoạch tài chính 05 năm và kế hoạch vay, trả nợ công 05 năm và hằng năm.",
+      "new_en": "Both dropped; only the 5-year financial plan and the 5-year and annual borrowing plans remain."
+     },
+     "src": {
+      "name": "Luật 141/2025/QH15 (đề cương giới thiệu, Sở Tư pháp Tuyên Quang); Nghị định 73/2026/NĐ-CP",
+      "url": "https://pbgdpl.tuyenquang.gov.vn/Vanban/20266269306_37316.pdf"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "d_na_borrowing",
+     "track": "debt",
+     "month_start": 10,
+     "month_end": 11,
+     "deadline_vi": "Trước ngày 10/11 (cùng nghị quyết dự toán)",
+     "deadline_en": "Before 10 November (in the budget resolution)",
+     "actor_vi": "Quốc hội; Chính phủ trình",
+     "actor_en": "National Assembly, on the Government's submission",
+     "what_vi": "Quốc hội quyết định bội chi, nguồn bù đắp và tổng mức vay của ngân sách nhà nước (vay bù đắp bội chi và vay trả nợ gốc); hồ sơ trình kèm báo cáo nợ công (nợ đến hạn, lãi phải trả, nợ phát sinh thêm, khả năng trả nợ).",
+     "what_en": "The NA decides the deficit, its financing and total state-budget borrowing (deficit financing plus principal rollover); the submission includes a public-debt report (maturities, interest, new borrowing, repayment capacity).",
+     "legal": {
+      "law_id": "nsnn2025",
+      "article": "Điều 19 khoản 4 điểm c–d, Điều 46 khoản 4, Điều 49 khoản 6 Luật 89/2025/QH15"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Trước ngày 15/11.",
+      "old_en": "Before 15 Nov.",
+      "new_vi": "Trước ngày 10/11.",
+      "new_en": "Before 10 Nov."
+     },
+     "src": {
+      "name": "Luật 89/2025/QH15",
+      "url": "https://luatvietnam.vn/tai-chinh/luat-ngan-sach-nha-nuoc-2025-so-89-2025-qh15-405621-d1.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "d_annual_plan",
+     "track": "debt",
+     "month_start": 10,
+     "month_end": 1,
+     "deadline_vi": "Ngân hàng chính sách gửi đề xuất bảo lãnh trước 30/10; Bộ Tài chính trình trước 30/11 năm trước; Thủ tướng phê duyệt trước 31/12 năm trước; Bộ Tài chính công bố (tiếng Việt và tiếng Anh) chậm nhất 15 ngày làm việc sau",
+     "deadline_en": "Policy banks send guarantee requests before 30 Oct; MoF submits before 30 Nov of the prior year; PM approves before 31 Dec of the prior year; MoF publishes (Vietnamese and English) within 15 working days",
+     "actor_vi": "Bộ Tài chính (Cục Quản lý nợ và Kinh tế đối ngoại); Thủ tướng",
+     "actor_en": "MoF (debt management department); Prime Minister",
+     "what_vi": "Kế hoạch vay, trả nợ công hằng năm, gồm hạn mức vay về cho vay lại và hạn mức bảo lãnh Chính phủ, căn cứ tổng mức vay do Quốc hội quyết định. Kế hoạch 2026 được duyệt ngày 27/2/2026 (Quyết định 352/QĐ-TTg) trước khi có mốc mới; kế hoạch 2027 là năm đầu áp dụng hạn 31/12/2026.",
+     "what_en": "Annual public borrowing and repayment plan, including on-lending and government-guarantee limits, based on the NA's total borrowing. The 2026 plan was approved on 27 Feb 2026 (Decision 352/QD-TTg), before the new deadline; the 2027 plan is the first due by 31 Dec 2026.",
+     "legal": {
+      "law_id": "nd94_84",
+      "article": "Điều 24 khoản 6–6a Luật 20/2017/QH14 (sửa bởi Luật 141/2025/QH15); Điều 16 khoản 5, Điều 28a Nghị định 94/2018/NĐ-CP (sửa bởi Nghị định 84/2026/NĐ-CP); Điều 10 khoản 4 Nghị định 91/2018/NĐ-CP (sửa bởi Nghị định 84/2026/NĐ-CP)"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Luật và nghị định không quy định thời hạn phê duyệt; hạn mức cho vay lại và bảo lãnh do Chính phủ quyết định riêng.",
+      "old_en": "No approval deadline in the law or decree; on-lending and guarantee limits decided separately by the Government.",
+      "new_vi": "Trình trước 30/11, phê duyệt trước 31/12 năm trước, gộp hạn mức cho vay lại và bảo lãnh; công bố trong 15 ngày làm việc (NĐ 84/2026, từ 25/3/2026).",
+      "new_en": "Submit before 30 Nov, approve before 31 Dec of the prior year, with on-lending and guarantee limits included; publish within 15 working days (Decree 84/2026, from 25 Mar 2026)."
+     },
+     "src": {
+      "name": "Nghị định 84/2026/NĐ-CP; Luật 141/2025/QH15; Quyết định 352/QĐ-TTg (Thời báo Tài chính)",
+      "url": "https://hethongphapluat.com/nghi-dinh-84-2026-nd-cp-sua-doi-cac-nghi-dinh-trong-linh-vuc-quan-ly-no-cong.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "d_issuance_calendar",
+     "track": "debt",
+     "month_start": 12,
+     "month_end": 11,
+     "deadline_vi": "Trước 31/12: lịch đấu thầu dự kiến gửi Sở GDCK; kế hoạch phát hành năm và từng quý (không quy định ngày); đấu thầu hằng tuần: trái phiếu thứ Tư, tín phiếu thứ Hai",
+     "deadline_en": "Before 31 Dec: expected auction calendar to the exchange; annual and quarterly issuance plans (no fixed date); weekly auctions: bonds Wednesday, bills Monday",
+     "actor_vi": "Kho bạc Nhà nước; Sở Giao dịch Chứng khoán Hà Nội",
+     "actor_en": "State Treasury; Hanoi Stock Exchange",
+     "what_vi": "Kho bạc Nhà nước lập và công bố kế hoạch phát hành công cụ nợ Chính phủ cả năm và từng quý trên trang của Bộ Tài chính, Kho bạc, Sở GDCK, căn cứ chỉ tiêu huy động do Bộ Tài chính giao. Đấu thầu trái phiếu Chính phủ trên HNX hằng tuần, thanh toán ngày làm việc liền sau; Kho bạc có thể đổi ngày trong tuần.",
+     "what_en": "The State Treasury prepares and publishes the annual and quarterly government debt issuance plans on the MoF, Treasury and exchange websites, based on the funding target set by MoF. Weekly government bond auctions on HNX, settled the next working day; the Treasury may move the day within the week.",
+     "legal": {
+      "law_id": "tt111_2018",
+      "article": "Điều 3, Điều 5 Thông tư 111/2018/TT-BTC"
+     },
+     "year_ref": "next",
+     "changed_2025": null,
+     "src": {
+      "name": "Thông tư 111/2018/TT-BTC (bản đăng trên hoatieu.vn)",
+      "url": "https://hoatieu.vn/phap-luat/thong-tu-111-2018-tt-btc-161106"
+     },
+     "confidence": "medium"
+    },
+    {
+     "id": "d_debt_bulletin",
+     "track": "debt",
+     "month_start": 1,
+     "month_end": 12,
+     "deadline_vi": "Hằng quý, trước ngày cuối cùng của quý tiếp theo",
+     "deadline_en": "Quarterly, before the last day of the following quarter",
+     "actor_vi": "Bộ Tài chính",
+     "actor_en": "MoF",
+     "what_vi": "Công bố thông tin, số liệu nợ công (bản tin nợ công).",
+     "what_en": "Publish public-debt data (public debt bulletin).",
+     "legal": {
+      "law_id": "nd94_84",
+      "article": "Điều 61 Luật 20/2017/QH14 (sửa bởi Luật 141/2025/QH15); Điều 28 khoản 1 Nghị định 94/2018/NĐ-CP (sửa bởi Nghị định 84/2026/NĐ-CP)"
+     },
+     "year_ref": "current",
+     "changed_2025": null,
+     "src": {
+      "name": "Nghị định 84/2026/NĐ-CP",
+      "url": "https://hethongphapluat.com/nghi-dinh-84-2026-nd-cp-sua-doi-cac-nghi-dinh-trong-linh-vuc-quan-ly-no-cong.html"
+     },
+     "confidence": "medium"
+    },
+    {
+     "id": "d_5yr_plan",
+     "track": "debt",
+     "month_start": 4,
+     "month_end": 4,
+     "deadline_vi": "Kỳ họp thứ nhất của Quốc hội khóa mới (2026–2030: 24/4/2026); chuẩn bị ở năm thứ năm kỳ trước: Thủ tướng chỉ thị trước 15/5, Bộ Tài chính báo cáo trước 10/8, trình UBTVQH trước 20/9, Quốc hội khóa cũ cho ý kiến ở kỳ họp cuối năm",
+     "deadline_en": "First session of the new NA (2026-2030: 24 Apr 2026); prepared in the last year of the previous plan: PM directive before 15 May, MoF report before 10 Aug, Standing Committee before 20 Sep, outgoing NA comments at its year-end session",
+     "actor_vi": "Quốc hội; Chính phủ; Bộ Tài chính",
+     "actor_en": "National Assembly; Government; MoF",
+     "what_vi": "Quốc hội quyết định kế hoạch tài chính 05 năm quốc gia và kế hoạch vay, trả nợ công 05 năm, gồm giới hạn nợ công, nợ Chính phủ, nợ nước ngoài (2026–2030: Nghị quyết 26/2026/QH16).",
+     "what_en": "The NA decides the 5-year national financial plan and 5-year borrowing and repayment plan, with ceilings on public, government and external debt (2026-2030: Resolution 26/2026/QH16).",
+     "legal": {
+      "law_id": "nd73_2026",
+      "article": "Điều 17, Điều 19 khoản 2–3 Luật 89/2025/QH15; Điều 48 Nghị định 73/2026/NĐ-CP; Điều 9 Nghị định 94/2018/NĐ-CP"
+     },
+     "year_ref": "next",
+     "changed_2025": null,
+     "src": {
+      "name": "Nghị định 73/2026/NĐ-CP; Đại biểu Nhân dân (Nghị quyết 26/2026/QH16)",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "i_prep_dropped",
+     "track": "invest",
+     "month_start": 5,
+     "month_end": 8,
+     "deadline_vi": "Không còn mốc riêng trong Luật Đầu tư công (đi theo lịch dự toán: 15/5, 10/7, 10/8, 20/9)",
+     "deadline_en": "No separate deadlines in the Public Investment Law any more (follows the budget calendar: 15 May, 10 Jul, 10 Aug, 20 Sep)",
+     "actor_vi": "Thủ tướng; Chính phủ; Bộ Tài chính",
+     "actor_en": "Prime Minister; Government; MoF",
+     "what_vi": "Lập kế hoạch đầu tư công năm sau gắn với lập dự toán chi đầu tư phát triển.",
+     "what_en": "Next year's public investment plan is prepared with the development-spending estimate.",
+     "legal": {
+      "law_id": "dtc2024",
+      "article": "Điều 60 khoản 1–3 Luật 58/2024/QH15, bãi bỏ bởi Điều 7 khoản 42 Luật 90/2025/QH15"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Trước 15/5 Thủ tướng giao nhiệm vụ lập kế hoạch đầu tư công năm sau; trước 15/8 Chính phủ dự kiến khả năng cân đối chi đầu tư phát triển cho từng bộ, địa phương; UBND trình HĐND kỳ họp cuối năm (Luật 58/2024, Điều 60 khoản 1–3).",
+      "old_en": "Before 15 May PM tasks next year's public investment plan; before 15 Aug Government estimates development-spending capacity per ministry and province; committees submit to councils at year-end sessions (Law 58/2024, Art. 60(1)-(3)).",
+      "new_vi": "Ba khoản này bị bãi bỏ từ 1/7/2025 (Luật 90/2025/QH15).",
+      "new_en": "These three clauses were repealed from 1 Jul 2025 (Law 90/2025/QH15)."
+     },
+     "src": {
+      "name": "Luật 90/2025/QH15 (Công báo 907+908/2025)",
+      "url": "https://legalzone.vn/wp-content/uploads/legal-sources/procurement-ppp/luat-90-2025-qh15-sua-doi-dau-thau-ppp.pdf"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "i_annual_plan",
+     "track": "invest",
+     "month_start": 10,
+     "month_end": 12,
+     "deadline_vi": "Quốc hội quyết định tại kỳ họp cuối năm; Thủ tướng giao trước 30/11; bộ, địa phương phân bổ chi tiết và UBND giao trước 31/12",
+     "deadline_en": "NA decides at the year-end session; PM assigns before 30 Nov; ministries and provinces allocate in detail and committees assign before 31 Dec",
+     "actor_vi": "Quốc hội; Thủ tướng; bộ, cơ quan trung ương; HĐND, UBND các cấp",
+     "actor_en": "National Assembly; Prime Minister; ministries; local councils and committees",
+     "what_vi": "Kế hoạch đầu tư công vốn ngân sách nhà nước năm sau: tổng mức, cơ cấu vốn, danh mục và mức vốn từng dự án.",
+     "what_en": "Next year's state-budget public investment plan: total, structure, project list and amounts.",
+     "legal": {
+      "law_id": "dtc2024",
+      "article": "Điều 60 khoản 4–7 Luật 58/2024/QH15"
+     },
+     "year_ref": "next",
+     "changed_2025": null,
+     "src": {
+      "name": "Luật 58/2024/QH15 (Công báo 1525+1526/2024)",
+      "url": "https://sotaichinh.tuyenquang.gov.vn/Vanban/2026420105141_6900.pdf"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "i_disburse",
+     "track": "invest",
+     "month_start": 1,
+     "month_end": 1,
+     "deadline_vi": "Đến 31/1 năm sau; kéo dài không quá 31/12 năm sau",
+     "deadline_en": "Until 31 January of the following year; extensions no later than 31 December of the following year",
+     "actor_vi": "Bộ, cơ quan trung ương; HĐND tỉnh; Chủ tịch UBND các cấp; chủ đầu tư",
+     "actor_en": "Ministries; provincial councils; committee chairs; project owners",
+     "what_vi": "Thời hạn thực hiện và giải ngân vốn kế hoạch đầu tư công hằng năm; vốn bổ sung sau 30/9 được giải ngân đến 31/12 năm sau.",
+     "what_en": "Deadline to execute and disburse each year's public investment plan; capital added after 30 Sep may be disbursed until 31 Dec of the following year.",
+     "legal": {
+      "law_id": "dtc2024",
+      "article": "Điều 72 khoản 1–2 Luật 58/2024/QH15 (sửa bởi Điều 7 khoản 33 Luật 90/2025/QH15)"
+     },
+     "year_ref": "prev",
+     "changed_2025": {
+      "old_vi": "Thủ tướng (vốn ngân sách trung ương) và Chủ tịch UBND (vốn địa phương) cho phép kéo dài.",
+      "old_en": "Extensions granted by the PM (central capital) and committee chairs (local capital).",
+      "new_vi": "Người đứng đầu bộ, cơ quan trung ương và HĐND tỉnh cho phép kéo dài vốn ngân sách trung ương; thêm trường hợp chỉ có 01 dự án. Mốc 31/1 và 31/12 giữ nguyên (từ 1/7/2025).",
+      "new_en": "Heads of ministries and provincial councils grant extensions for central capital; a single-project case is added. The 31 Jan and 31 Dec dates are unchanged (from 1 Jul 2025)."
+     },
+     "src": {
+      "name": "Luật 90/2025/QH15 (Công báo 907+908/2025)",
+      "url": "https://legalzone.vn/wp-content/uploads/legal-sources/procurement-ppp/luat-90-2025-qh15-sua-doi-dau-thau-ppp.pdf"
+     },
+     "confidence": "high"
+    },
+    {
+     "id": "i_medium_term",
+     "track": "invest",
+     "month_start": 4,
+     "month_end": 4,
+     "deadline_vi": "Kỳ họp thứ nhất của Quốc hội khóa mới (2026–2030: 24/4/2026); trước 31/7 năm thứ tư Chính phủ trình UBTVQH nguyên tắc phân bổ; trước 31/12 năm thứ tư Thủ tướng thông báo tổng mức",
+     "deadline_en": "First session of the new NA (2026-2030: 24 Apr 2026); before 31 Jul of year four the Government sends allocation principles to the Standing Committee; before 31 Dec of year four the PM notifies totals",
+     "actor_vi": "Quốc hội; Chính phủ; Thủ tướng; HĐND tỉnh",
+     "actor_en": "National Assembly; Government; Prime Minister; provincial councils",
+     "what_vi": "Kế hoạch đầu tư công trung hạn 5 năm (2026–2030: tổng mức 8,22 triệu tỷ đồng, Quốc hội thông qua 24/4/2026).",
+     "what_en": "Five-year medium-term public investment plan (2026-2030: VND 8.22 quadrillion, passed 24 Apr 2026).",
+     "legal": {
+      "law_id": "dtc2024",
+      "article": "Điều 59 Luật 58/2024/QH15 (sửa bởi Điều 7 khoản 27 Luật 90/2025/QH15)"
+     },
+     "year_ref": "next",
+     "changed_2025": {
+      "old_vi": "Có thêm mốc: chỉ thị lập kế hoạch trước 30/6 năm thứ tư, thông báo tổng mức dự kiến trước 30/9 năm thứ tư, HĐND tỉnh cho ý kiến trước 31/1 năm thứ năm.",
+      "old_en": "Additional deadlines: directive before 30 Jun of year four, provisional totals before 30 Sep of year four, provincial council comments before 31 Jan of year five.",
+      "new_vi": "Ba mốc này bị bãi bỏ từ 1/7/2025; vốn trung hạn chưa phân bổ do Chính phủ quyết định, báo cáo Quốc hội cuối kỳ.",
+      "new_en": "These three were repealed from 1 Jul 2025; unallocated medium-term capital is decided by the Government and reported to the NA at the end of the period."
+     },
+     "src": {
+      "name": "Luật 90/2025/QH15; Tuổi Trẻ (24/4/2026)",
+      "url": "https://legalzone.vn/wp-content/uploads/legal-sources/procurement-ppp/luat-90-2025-qh15-sua-doi-dau-thau-ppp.pdf"
+     },
+     "confidence": "high"
+    }
+   ],
+   "gaps": [
+    {
+     "vi": "Luật Ngân sách nhà nước (hợp nhất) thông qua 21/11/2026, hiệu lực 1/1/2027 (áp dụng từ năm ngân sách 2027) và tích hợp Luật Đầu tư công: chưa tìm được số hiệu và toàn văn. Theo dự thảo (Thời báo Tài chính 23/10/2026), từ 2027 hạn Thủ tướng giao dự toán đổi từ 20/11 sang 30/11, Chính phủ trình dự toán tại kỳ họp cuối năm không có ngày cụ thể, khoản chuyển nguồn chi không quá 31/12 năm sau, kế hoạch đầu tư công hằng năm gộp vào dự toán chi đầu tư. Chưa đối chiếu được văn bản cuối; các bước trên vẫn ghi mốc của luật đang có hiệu lực.",
+     "en": "The integrated State Budget Law passed on 21 Nov 2026 (in force 1 Jan 2027, from budget year 2027, absorbing the Public Investment Law): number and final text not found. Per the draft (Thoi bao Tai chinh, 23 Oct 2026), from 2027 the PM's assignment deadline moves from 20 Nov to 30 Nov, the Government submits the estimate at the year-end session with no fixed date, carried-over spending ends by 31 Dec of the next year, and the annual public investment plan is folded into the investment-spending estimate. Not checked against the final text; the steps keep the deadlines of the laws in force today."
+    },
+    {
+     "vi": "Nhân Dân (21/11/2026) đưa tin một số quy định về giao, phân bổ dự toán 2027 của luật hợp nhất có hiệu lực từ 21/11/2026; chưa rõ những điều nào.",
+     "en": "Nhan Dan (21 Nov 2026) reports that some provisions of the integrated law on assigning and allocating the 2027 estimate apply from 21 Nov 2026; which ones is unclear."
+    },
+    {
+     "vi": "Chưa tìm được quyết định Thủ tướng giao dự toán 2027 (hạn 20/11/2026), nên chưa xác nhận mốc này đã đúng hạn.",
+     "en": "The PM's decision assigning the 2027 estimate (due 20 Nov 2026) was not found, so on-time delivery is unconfirmed."
+    },
+    {
+     "vi": "Kế hoạch vay, trả nợ công 2027 là năm đầu phải duyệt trước 31/12/2026; đến 2/12/2026 chưa thấy công bố.",
+     "en": "The 2027 borrowing plan is the first due by 31 Dec 2026; nothing published as of 2 Dec 2026."
+    },
+    {
+     "vi": "Nghị định 73/2026/NĐ-CP và 84/2026/NĐ-CP đọc từ bản đăng trên hethongphapluat.com (thuvienphapluat.vn trả 403); các mốc khớp với chú thích hướng dẫn trên luatvietnam.vn nhưng chưa đối chiếu Công báo.",
+     "en": "Decrees 73/2026 and 84/2026 were read from hethongphapluat.com copies (thuvienphapluat.vn returned 403); deadlines match luatvietnam.vn annotations but were not checked against the Official Gazette."
+    },
+    {
+     "vi": "Chưa xác minh quy định cũ cho ba mốc: phương án dùng tăng thu trước 28/2, công bố nợ công hằng quý, đề xuất bảo lãnh của ngân hàng chính sách trước 30/10; vì vậy để changed_2025 = null.",
+     "en": "Old rules not verified for three deadlines (revenue-overrun plan by 28 Feb, quarterly debt bulletin, policy-bank guarantee requests by 30 Oct), so changed_2025 is null there."
+    },
+    {
+     "vi": "Mốc Thủ tướng giao kế hoạch đầu tư công trước 30/11 có từ Luật 58/2024 (hiệu lực 2025); mốc của Luật 39/2019 trước đó chưa kiểm tra. Sửa đổi Luật Đầu tư công bởi Luật Xây dựng 2025 (từ 1/7/2026) chưa đọc.",
+     "en": "The PM's 30 Nov deadline for the public investment plan comes from Law 58/2024 (in force 2025); the earlier Law 39/2019 deadline was not checked. Amendments to the Public Investment Law by the 2025 Construction Law (from 1 Jul 2026) were not read."
+    },
+    {
+     "vi": "Ngày khai mạc thông thường 20/5 và 20/10 theo Nội quy kỳ họp (Nghị quyết 71/2022/QH15) lấy từ báo chí; UBTVQH có thể quyết định khác (2026: kỳ họp thứ nhất tháng 4, kỳ họp thứ hai 17/10–21/11).",
+     "en": "The usual opening dates of 20 May and 20 Oct (session rules, Resolution 71/2022/QH15) come from the press; the Standing Committee can set other dates (2026: first session in April, second session 17 Oct to 21 Nov)."
+    },
+    {
+     "vi": "Thông tư 111/2018/TT-BTC đọc từ hoatieu.vn (bản gốc); chưa kiểm tra sửa đổi sau 2018.",
+     "en": "Circular 111/2018/TT-BTC read from hoatieu.vn (original text); later amendments not checked."
+    },
+    {
+     "vi": "Mốc 30/10 cho đề xuất bảo lãnh của ngân hàng chính sách (gộp trong bước kế hoạch vay hằng năm) có độ tin cậy trung bình.",
+     "en": "The 30 Oct policy-bank guarantee deadline (merged into the annual borrowing-plan step) is medium confidence."
+    }
+   ]
   }
  }
 }
