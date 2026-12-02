@@ -5759,6 +5759,18 @@ function dsCards() {
       stT(`GDP bình quân đầu người tăng từ ${stN(v[0], 0)} USD năm ${L[0]} lên ${stN(v[i], 0)} USD năm ${L[i]}, gấp ${stN(v[i] / v[0], 1)} lần.`, `GDP per person rose from ${stN(v[0], 0)} USD in ${L[0]} to ${stN(v[i], 0)} USD in ${L[i]}, ${stN(v[i] / v[0], 1)} times as much.`)];
   });
 
+  // GRDP per person by province (SOC_GRDP, Society agent): the five richest and five poorest of the 34 in the latest year
+  if (typeof SOC_GRDP !== 'undefined') add('social', T.social, stT('GRDP bình quân đầu người theo tỉnh (USD)', 'GRDP per person by province (USD)'), () => {
+    const ys = [...new Set(Object.values(SOC_GRDP).flatMap(g => Object.keys(g.grdp_pc_usd || {})))].sort(), y = ys[ys.length - 1];
+    const P = Object.entries(SOC_GRDP).map(([n, g]) => ({ n, v: (g.grdp_pc_usd || {})[y] })).filter(x => x.v).sort((a, b) => b.v - a.v);
+    if (P.length < 10) return null;
+    const top = P.slice(0, 5).map(x => ({ ...x, c: ST.green })), bot = P.slice(-5).map(x => ({ ...x, c: ST.orange })), nat = (O.gdppc_usd || [])[+y - yr0];
+    return [dsHBars(top.concat(bot), { fmt: v => stN(v, 0), label: 'grdp per person by province' }),
+      stT(`Năm ${y}, ${P[0].n} có GRDP bình quân ${stN(P[0].v, 0)} USD/người, gấp ${stN(P[0].v / P[P.length - 1].v, 1)} lần ${P[P.length - 1].n} (${stN(P[P.length - 1].v, 0)} USD)${nat ? `; cả nước ${stN(nat, 0)} USD` : ''}.`,
+        `In ${y}, ${P[0].n} produced ${stN(P[0].v, 0)} USD per person, ${stN(P[0].v / P[P.length - 1].v, 1)} times ${P[P.length - 1].n} (${stN(P[P.length - 1].v, 0)} USD)${nat ? `; the national figure is ${stN(nat, 0)} USD` : ''}.`),
+      stLegend([{ n: stT(`5 tỉnh cao nhất (trong ${P.length})`, `Top 5 (of ${P.length})`), c: ST.green }, { n: stT('5 tỉnh thấp nhất', 'Bottom 5'), c: ST.orange }])];
+  });
+
   // ── Daily Living (LIVING, Society agent): illustrative monthly basket by city
   if (typeof LIVING !== 'undefined' && LIVING.items && LIVING.items.length) add('living', stT('Đời sống hằng ngày', 'Daily Living'), stT('Giỏ chi tiêu tháng minh họa theo thành phố (triệu đồng)', 'Illustrative monthly basket by city (million VND)'), () => {
     const rows = lvBasket(LIVING); if (!rows || !rows.length) return null;
@@ -5775,6 +5787,16 @@ function dsCards() {
     return [dsBars(L, [{ n: '%', c: ST.blue, v }], { hi: [n], fmt: x => dsPct(x, 2), label: 'gdp growth' }),
       g9 != null && g9 > prevMax ? stT(`GDP 9 tháng 2026 tăng ${dsPct(g9, 2)}, nhanh hơn mọi năm kể từ ${L[0]}.`, `GDP grew ${dsPct(g9, 2)} in the first nine months of 2026, faster than in any full year since ${L[0]}.`)
         : stT(`Tăng trưởng GDP gần nhất là ${dsPct(v[n], 2)} (${L[n]}).`, `The latest GDP growth figure is ${dsPct(v[n], 2)} (${L[n]}).`)];
+  });
+  // Real vs nominal GDP: nominal = NSO current prices; real = the first year's nominal level carried forward by NSO real growth (derived)
+  add('econ', T.econ, stT('GDP danh nghĩa và GDP thực (nghìn tỷ đồng)', 'Nominal and real GDP (trillion VND)'), () => {
+    const N = O.gdp_vnd_bn, g = O.gdp_growth, L = yrs(N.length), nom = N.map(v => v == null ? null : v / 1000), real = [nom[0]];
+    for (let i = 1; i < N.length; i++) real.push(real[i - 1] == null || g[i] == null ? null : real[i - 1] * (1 + g[i] / 100));
+    const i = dsLast(nom), xn = nom[i] / nom[0], xr = real[i] / real[0], defl = (xn / xr - 1) * 100;
+    return [dsLines(L, [{ n: stT('Danh nghĩa (giá hiện hành)', 'Nominal (current prices)'), c: ST.blue, v: nom }, { n: stT(`Thực (giá ${L[0]})`, `Real (${L[0]} prices)`), c: ST.green, v: real }], { fmt: v => stN(v, 0), label: 'nominal vs real gdp' }),
+      stT(`Từ ${L[0]} đến ${L[i]}, GDP danh nghĩa tăng ${stN(xn, 1)} lần nhưng GDP thực chỉ tăng ${stN(xr, 1)} lần; phần chênh là giá cả (chỉ số giảm phát GDP tăng ${stN(defl, 0)}%).`,
+        `From ${L[0]} to ${L[i]}, nominal GDP grew ${stN(xn, 1)} times but real GDP only ${stN(xr, 1)} times; the gap is prices (the GDP deflator rose ${stN(defl, 0)}%).`),
+      stLegend([{ n: stT('Danh nghĩa', 'Nominal'), c: ST.blue, k: 'line' }, { n: stT(`Thực, giá ${L[0]} (tính từ tăng trưởng thực của NSO)`, `Real, ${L[0]} prices (derived from NSO real growth)`), c: ST.green, k: 'line' }])];
   });
   add('econ', T.econ, stT('Lạm phát CPI so cùng kỳ, 24 tháng (%)', 'CPI inflation, year on year, 24 months (%)'), () => {
     const v = CPI_YOY_24, L = dsMonths(CPI_LATEST.month, v.length), last = v[v.length - 1], first = v[0];
