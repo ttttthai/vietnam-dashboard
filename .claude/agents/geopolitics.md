@@ -66,7 +66,8 @@ Finance 26,020; 20 VND moves the E5 build-up by about 12 VND/l). Post-release Fe
 PCE on 25/11) should name their source, since Finance and you quoted different ones.
 
 ## What you own
-`data/geopolitics.json` → page constants `GEOPOL` and `TRADE_CUR` (embed: `python3 tools/build/embed_data.py geopolitics`).
+`data/geopolitics.json` → page constants `GEOPOL` and `TRADE_CUR` (embed: `python3 tools/build/embed_data.py geopolitics`),
+and `data/visits.json` → `VISITS` (visits abroad and deals; see its section below).
 `TRADE_CUR` feeds chapter 2 of the tab, "Dòng chảy thương mại / Trade currents" (`tcChapter` in the page): `places` {code: {vi, en, ll:[lon, lat]}},
 `cats` [{id, kind goods|services, name_vi/en, code (HS/EBOPS), total (bn USD exported a year), desc_vi/en, flows: [[A, B, A→B, B→A] bn USD a year]}],
 `totals` (world goods/services exports), `year`, `note_vi/en`, `sources`. Values are rounded estimates; when you refresh them keep the
@@ -103,6 +104,27 @@ selling ports (`ports`), and `routes` that build the all-in landed price from co
 port and terminal fees, storage, financing, duties/taxes where relevant) with `all_in`, `uplift`, `confidence` and `date`;
 `vn_retail` holds Vietnam's pump prices (MoIT/Petrolimex ceilings). Weekly: refresh benchmarks and retail; monthly or on
 news: freight, insurance and fees. Most freight/insurance figures are estimates — keep `confidence` and `gaps` honest.
+
+## Visits abroad and deals (`data/visits.json` → `VISITS`, chapter "4 · Chuyến thăm & thỏa thuận", added 2026-12-03)
+Every official trip abroad since 1 Dec 2024 by the General Secretary, the State President and the Prime Minister, the
+business deals signed on each trip, and what became of each deal. Embed: `python3 tools/build/embed_data.py visits`.
+Shape: `as_of`, `window` {from, to}, `countries` {ISO3: {vi, en, iso_n}}, `lane_notes` {role: {vi, en}}, `gaps`,
+`trips` [{id `<yyyy-mm>-<role>-<iso3>`, role gs|president|pm, leader_vi/en, start, end, countries [{iso3, iso_n (numeric
+ISO, 3 digits — the map uses it), name_vi/en, city, lon, lat}], type state|official|working|summit|other, event_vi/en,
+summary_vi/en, outcomes_vi/en, docs_signed, deals_total_reported_usd_m, src {name, url, date}}],
+`deals` [{id, trip_id, title_vi/en, vn_party, foreign_party, foreign_iso3, sector, value_usd_m (stated only, never
+estimated; null + `value_note`), kind mou|framework|contract|licence|loan|other, signed, src, status, status_date (date of
+the latest EVIDENCE), status_vi/en, status_src, aggregate (true for an unnamed "N other agreements" row)}].
+Status scale (furthest stage with evidence): operating · building (groundbreaking or capital disbursed) · licensed
+(IRC/policy approval, binding contract, financial close, JV registered) · progress · paper · stalled · cancelled ·
+unknown (aggregates only). "Real" on the page = operating, building or licensed.
+Since 7 Apr 2026 the General Secretary is also State President: file those trips under `gs` (one lane), and keep the
+President lane's `lane_notes` saying so.
+**Weekly run:** (1) add any new trip by the three offices (official source) with its deals; (2) re-check the status of
+every deal not yet `operating` or `cancelled`, deals ≥ 100 m USD first: provincial licence news, Ministry of Finance FDI
+news, HOSE/HNX disclosures, partner releases; move status only on dated evidence, and update `status_date`,
+`status_vi/en` and `status_src`; (3) set `as_of`. Never invent; no workarounds for blocked sites. Durable notes go in
+`raw/visits/` (git-ignored).
 
 ## Workflow
 1. Read the current file and the dashboard's own data that bears on exposure (trade with US/China, oil imports,
