@@ -7,7 +7,8 @@
   "weekly_2026_11_06": "Weekly all-agents run (pre-approved). WebFetch reached sbv.gov.vn list pages and the public article API this run, so SBV values marked page-read were read from SBV, not from excerpts. SBV detail pages (CAR, ROA/ROE) returned 403. See FINSYS.sources.weekly_2026_11_06.",
   "weekly_2026_11_13": "Weekly all-agents run (pre-approved), run 2026-11-13 00:00 ICT (Thursday-night slot, so week-of-13/11 market values are Thursday 12/11 or earlier). SBV Sep-2026 M2/deposit and credit-by-sector tables not yet in the article API (checked); prudential page still at 30/09; CAR detail pages rejected. See FINSYS.sources.weekly_2026_11_13.",
   "weekly_2026_11_20": "Weekly all-agents run (pre-approved), run 2026-11-20 00:00 ICT (Thursday-night slot: week-of-20/11 market values are Thursday 19/11 or earlier and PROVISIONAL). SBV Sep-2026 M2/deposit and credit-by-sector tables still not in the article API (latest August). New from SBV pages read directly: ROA/ROE Q2 and Q3-2026, CAR 30/06-30/09/2026. The Vietcap chart feed (POST) was not pulled this run (request blocked by the session's permission layer), so the two newest VN-Index points are press-reported closes. See FINSYS.sources.weekly_2026_11_20.",
-  "weekly_2026_11_27": "Weekly all-agents run (pre-approved), run 2026-11-27 ICT. Week of 20/11 market points replaced with Friday 20/11 values; week of 27/11 added PROVISIONAL (Thursday 26/11 closes/fixings; ON from the 25/11 session). Credit +13.26% to 13/11 re-checked: repeated by Thuong Truong 26/11 without attribution, no SBV release found. SBV Sep-2026 M2/deposit and credit-by-sector tables still not in the article API (latest August, checked 2026-11-27). Fed odds updated to the CME reading of 25/11. See FINSYS.sources.weekly_2026_11_27."
+  "weekly_2026_11_27": "Weekly all-agents run (pre-approved), run 2026-11-27 ICT. Week of 20/11 market points replaced with Friday 20/11 values; week of 27/11 added PROVISIONAL (Thursday 26/11 closes/fixings; ON from the 25/11 session). Credit +13.26% to 13/11 re-checked: repeated by Thuong Truong 26/11 without attribution, no SBV release found. SBV Sep-2026 M2/deposit and credit-by-sector tables still not in the article API (latest August, checked 2026-11-27). Fed odds updated to the CME reading of 25/11. See FINSYS.sources.weekly_2026_11_27.",
+  "gov_bonds_2026_12_03": "New block FINSYS.gov_bonds (government bond issuance history 2015-2026, 2026 monthly to Oct, 2026 plan 500k->400k, 2027 and 2026-2030 borrowing plans, holders 2011-2026, secondary trading, listed size, repayments). Written 2026-12-03 on a direct request; not embedded. Sources inside the block; notes in raw/govbonds/."
  },
  "FINSYS": {
   "asof": "2026-11-27",
@@ -11124,22 +11125,22 @@
       "note": "DERIVED from SBV cash/M2 9.86% (Aug-2026) x SBV M2 20,774,696 bn (Aug-2026, https://sbv.gov.vn/vi/t%E1%BB%95ng-ph%C6%B0%C6%A1ng-ti%E1%BB%87n-thanh-to%C3%A1n-v%C3%A0-ti%E1%BB%81n-g%E1%BB%ADi-c%E1%BB%A7a-kh%C3%A1ch-h%C3%A0ng-t%E1%BA%A1i-tctd). SBV publishes only the ratio. IMF 'currency outside banks' (1,631 trn end-2024, IMF monetary survey in the SBV balance sheet) is a different definition."
      },
      "gov_bond_issued_2026_ytd": {
-      "value": 299100,
+      "value": 368422.5,
       "unit": "bn VND",
-      "as_of": "2026-09-30",
+      "as_of": "2026-10-31",
       "label_vi": "TPCP KBNN đã phát hành qua HNX từ đầu năm",
       "label_en": "Government bonds issued by the State Treasury via HNX, YTD",
-      "url": "https://thitruongtaichinhtiente.vn/thu-ngan-sach-9-thang-dat-86-5-du-toan-tang-12-1-so-voi-cung-ky-86105.html",
-      "note": "299,100 bn to 30/09/2026 = MoF 9M budget-execution release: 'Lũy kế 9 tháng ... phát hành 299,1 nghìn tỷ đồng TPCP, kỳ hạn bình quân 8,84 năm, lãi suất bình quân 4,2%/năm' (59.8% of the 500,000 bn plan, derived). Previous value: 261,108 bn to 16/09/2026 (vnexpress/znews excerpt). Firm month-end: 228,921.3 bn to end-Aug (HNX via VietnamPlus https://www.vietnamplus.vn/hnx-huy-dong-27756-ty-dong-qua-dau-thau-trai-phieu-chinh-phu-thang-tam-post1136568.vnp). search-engine excerpt, 2026-10-07 (page fetch blocked by egress proxy). Research 2026-11-06: the 2026 plan has since been reported cut to 400,000 bn (document not identified), so 59.8% is on the old base. Latest cumulative is in Policy gov_bond_issuance (368,422 bn to 30/10 per BVSC; 345.9 tn per the MoF, cut-off not stated); this fact is due a refresh."
+      "url": "https://thoibaotaichinhvietnam.vn/infographics-10-thang-huy-dong-trai-phieu-chinh-phu-dat-368-422-5-ty-dong-206725.html",
+      "note": "HNX auction total Jan–Oct 2026 = 368,422.5 bn (Thời báo Tài chính infographic). See FINSYS.gov_bonds.monthly_2026."
      },
      "gov_bond_plan_2026": {
-      "value": 500000,
+      "value": 400000,
       "unit": "bn VND",
       "as_of": "2026",
-      "label_vi": "Kế hoạch phát hành TPCP 2026 (đợt 1)",
-      "label_en": "2026 government bond issuance plan (tranche 1)",
-      "url": "https://hnx.vn/vi-vn/m-tin-tuc-hnx/Ke%20hoach%20phat%20hanh%20TPCP%20nam%202026-591881-0.html",
-      "note": "State Treasury plan announced via HNX, auctions at HNX, tenors 5-15 years in Q1. Excerpt-only: verified via search-engine excerpt 2026-10-06 (page fetch blocked by egress proxy)."
+      "label_vi": "Kế hoạch phát hành TPCP 2026 (điều chỉnh, ban đầu 500.000 tỷ)",
+      "label_en": "2026 government bond issuance plan (adjusted; originally 500,000 bn)",
+      "url": "https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-chu-dong-dieu-tiet-truoc-bien-dong-thi-truong-205320.html",
+      "note": "Adjusted from 500,000 to 400,000 bn (document/date not found). Original plan: HNX, KBNN CV 12608/KBNN-QLNQ 30/12/2025. See FINSYS.gov_bonds.plan_2026."
      },
      "gov_bond_outstanding": {
       "value": 2670000,
@@ -11259,13 +11260,13 @@
       "note": "SBV official ~87.6 bn USD on 18/06/2026. IMF International Liquidity total reserves incl. gold (TRGNV_REVS, national valuation) 86.10 bn Jul-2026 / 89.55 Jun-2026 - different definition (see the IMF monthly reserves series in the SBV balance sheet). SBV to publish IMF-template reserves data from 2027 (https://vietstock.vn/2026/05/ngan-hang-nha-nuoc-va-bo-tai-chinh-hoa-ky-ra-tuyen-bo-chung-ve-chinh-sach-ty-gia-va-du-tru-ngoai-hoi-757-1448772.htm)."
      },
      "gov_bond_issued_2026_sep": {
-      "value": 70179,
+      "value": 70139.2,
       "unit": "bn VND",
       "as_of": "2026-09",
       "label_vi": "TPCP KBNN phát hành trong tháng 9/2026 (tính: lũy kế 9T − 8T)",
       "label_en": "Government bonds issued by the State Treasury in Sep-2026 (derived: 9M − 8M cumulative)",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/27/vietnam-raises-us1bil-n-government-bond-auction-highest-volume-this-year",
-      "note": "Derived: 299,100 (MoF 9M, rounded) − 228,921.3 (HNX to end-Aug) = ~70,179 bn; precision limited by the rounded 9M figure. HNX's own September monthly total not found yet. Largest session: 23/9/2026, 26,550 bn (10-year 20,000 bn fully sold at 4.43%; 5-year 6,500 of 9,000 at 4.27%; 86% sold) per Reuters via The Star. Rejected: an excerpt 'Sep: 31 sessions, 20,800 bn, 10-year 4.67-4.80%' (https://vnbusiness.vn/thang-9-huy-dong-trai-phieu-chinh-phu-tang-gan-20.html) is from an earlier year (5-year 5.08-5.09% above the 10-year; inconsistent with 2026 auctions); another '18 auctions, 19,370 bn, -11.07% m/m' excerpt is likewise undated. search-engine excerpt, 2026-10-07 (page fetch blocked by egress proxy)."
+      "url": "https://www.vietnamplus.vn/thang-chin-huy-dong-hon-70139-ty-dong-qua-trai-phieu-chinh-phu-qua-dau-thau-post1141008.vnp",
+      "note": "HNX September 2026 auction result (VietnamPlus); replaces the earlier derived 70,179 (9M − 8M)."
      }
     },
     "flow_notes_vi": [
@@ -17420,6 +17421,1495 @@
     "https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188",
     "https://marketspeaker.com/briefs/december-fed-rate-hike-odds-98-percent-cme-fedwatch/"
    ]
+  },
+  "gov_bonds": {
+   "as_of": "2026-12-03",
+   "label_vi": "Trái phiếu Chính phủ (KBNN phát hành qua HNX)",
+   "label_en": "Government bonds (State Treasury, HNX auctions)",
+   "status_legend": {
+    "plan": "approved/announced target",
+    "outturn": "issued/settled"
+   },
+   "annual": {
+    "label_vi": "Phát hành TPCP theo năm (KBNN)",
+    "label_en": "Government bond issuance by year (State Treasury)",
+    "years": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "fields": {
+     "issued_auction_bn": {
+      "label_vi": "Phát hành qua đấu thầu (HNX)",
+      "label_en": "Issued via HNX auctions",
+      "unit": "bn VND"
+     },
+     "issued_vss_bn": {
+      "label_vi": "Phát hành riêng lẻ cho BHXH",
+      "label_en": "Private placement with Vietnam Social Security",
+      "unit": "bn VND"
+     },
+     "issued_total_bn": {
+      "label_vi": "Tổng phát hành (gồm BHXH)",
+      "label_en": "Total issued (incl. VSS placements)",
+      "unit": "bn VND"
+     },
+     "plan_bn": {
+      "label_vi": "Kế hoạch (ban đầu)",
+      "label_en": "Plan (original)",
+      "unit": "bn VND"
+     },
+     "plan_adjusted_bn": {
+      "label_vi": "Kế hoạch điều chỉnh",
+      "label_en": "Adjusted plan",
+      "unit": "bn VND"
+     },
+     "pct_of_plan": {
+      "label_vi": "% kế hoạch",
+      "label_en": "% of plan",
+      "unit": "%",
+      "note": "Base differs by year (original vs adjusted) - see each row's note."
+     },
+     "avg_tenor_years": {
+      "label_vi": "Kỳ hạn phát hành bình quân",
+      "label_en": "Average issuance tenor",
+      "unit": "years"
+     },
+     "avg_yield_pct": {
+      "label_vi": "Lãi suất phát hành bình quân",
+      "label_en": "Average issuance yield",
+      "unit": "%"
+     }
+    },
+    "rows": [
+     {
+      "year": 2015,
+      "issued_auction_bn": {
+       "value": null,
+       "unit": "bn VND",
+       "as_of": "2015",
+       "url": null,
+       "note": "No verified full-year figure found. A press excerpt cites 274,469 bn for bonds AND T-bills together (different definition, URL not verified) - not used."
+      },
+      "avg_yield_pct": {
+       "value": 6.36,
+       "unit": "%",
+       "as_of": "2015",
+       "url": "https://baodautu.vn/tai-co-cau-thi-truong-trai-phieu-de-thu-hut-nguon-von-ngoai-d59881.html",
+       "note": "Stated in a 9/3/2017 article comparing 2016 with 2015."
+      },
+      "avg_tenor_years": {
+       "value": 6.95,
+       "unit": "years",
+       "as_of": "2015",
+       "url": "https://baodautu.vn/tai-co-cau-thi-truong-trai-phieu-de-thu-hut-nguon-von-ngoai-d59881.html",
+       "note": "Derived: 2016 average tenor 8.77 years minus the stated +1.82 years vs 2015.",
+       "derived": true
+      }
+     },
+     {
+      "year": 2016,
+      "issued_total_bn": {
+       "value": 281750,
+       "unit": "bn VND",
+       "as_of": "2016",
+       "url": "https://baodautu.vn/tai-co-cau-thi-truong-trai-phieu-de-thu-hut-nguon-von-ngoai-d59881.html",
+       "note": "Total TPCP issued in 2016 (over 91% with tenor >= 5 years). Scope (auctions only or incl. VSS placements) not stated. Conflict: the MoF paper (Tạp chí Tài chính, Jan-2018) says 2017's 244,221 bn was 21.8% below 2016, which implies ~312,300 bn for 2016 on the same incl.-VSS basis."
+      },
+      "avg_yield_pct": {
+       "value": 6.49,
+       "unit": "%",
+       "as_of": "2016",
+       "url": "https://baodautu.vn/tai-co-cau-thi-truong-trai-phieu-de-thu-hut-nguon-von-ngoai-d59881.html"
+      },
+      "avg_tenor_years": {
+       "value": 8.77,
+       "unit": "years",
+       "as_of": "2016",
+       "url": "https://baodautu.vn/tai-co-cau-thi-truong-trai-phieu-de-thu-hut-nguon-von-ngoai-d59881.html",
+       "note": "Conflict: MoF paper gives 8.71 years for 2016 (https://vjol.info.vn/TC/article/download/45822/37118/)."
+      }
+     },
+     {
+      "year": 2017,
+      "issued_auction_bn": {
+       "value": 159921,
+       "unit": "bn VND",
+       "as_of": "2017",
+       "url": "https://vjol.info.vn/TC/article/download/45822/37118/",
+       "note": "MoF (Banking & Finance Dept) paper: 244,221 total = 159,921 by auction + 84,300 placed with Vietnam Social Security (VSS)."
+      },
+      "issued_vss_bn": {
+       "value": 84300,
+       "unit": "bn VND",
+       "as_of": "2017",
+       "url": "https://vjol.info.vn/TC/article/download/45822/37118/"
+      },
+      "issued_total_bn": {
+       "value": 244221,
+       "unit": "bn VND",
+       "as_of": "2017",
+       "url": "https://vjol.info.vn/TC/article/download/45822/37118/",
+       "note": "MoF: completed the year's plan (plan amount not stated)."
+      },
+      "avg_tenor_years": {
+       "value": 12.52,
+       "unit": "years",
+       "as_of": "2017",
+       "url": "https://vjol.info.vn/TC/article/download/45822/37118/"
+      },
+      "avg_yield_pct": {
+       "value": 6.07,
+       "unit": "%",
+       "as_of": "2017",
+       "url": "https://vjol.info.vn/TC/article/download/45822/37118/",
+       "note": "Conflict: MoF 'Vietnam Bond Market 2018' report gives 5.98% for 2017 (https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf)."
+      }
+     },
+     {
+      "year": 2018,
+      "issued_auction_bn": {
+       "value": 165797,
+       "unit": "bn VND",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+       "note": "MoF Vietnam Bond Market 2018: 50 auction sessions; calls 292,150 bn; +4.1% vs 2017."
+      },
+      "issued_vss_bn": {
+       "value": 31000,
+       "unit": "bn VND",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+       "note": "Private placement with VSS."
+      },
+      "issued_total_bn": {
+       "value": 196797,
+       "unit": "bn VND",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+      },
+      "plan_bn": {
+       "value": 220970,
+       "unit": "bn VND",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+       "note": "NA-approved 'Government bonds issued to finance the budget' (within central borrowing of 341,770 bn)."
+      },
+      "pct_of_plan": {
+       "value": 89.1,
+       "unit": "%",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+       "note": "Derived: 196,797 / 220,970.",
+       "derived": true
+      },
+      "avg_tenor_years": {
+       "value": 12.69,
+       "unit": "years",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+       "note": "Report prints '12.69 percent' - a typo for years."
+      },
+      "avg_yield_pct": {
+       "value": 4.71,
+       "unit": "%",
+       "as_of": "2018",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+      }
+     },
+     {
+      "year": 2019,
+      "issued_auction_bn": {
+       "value": 197769,
+       "unit": "bn VND",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+       "note": "MoF Vietnam Bond Market 2019: 48 sessions; calls 246,250 bn; bids 793,970 bn; +19.2% vs 2018."
+      },
+      "issued_vss_bn": {
+       "value": 42000,
+       "unit": "bn VND",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+       "note": "Private placement (VSS)."
+      },
+      "issued_total_bn": {
+       "value": 239769,
+       "unit": "bn VND",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf"
+      },
+      "plan_bn": {
+       "value": 242000,
+       "unit": "bn VND",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+       "note": "NA plan: TPCP through auctions to finance the budget (central borrowing 391,471 bn)."
+      },
+      "pct_of_plan": {
+       "value": 81.7,
+       "unit": "%",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+       "note": "Derived: auction 197,769 / plan 242,000. A press headline says '86% of plan' (thuonghieucongluan, not read; different base?).",
+       "derived": true
+      },
+      "avg_tenor_years": {
+       "value": 13.44,
+       "unit": "years",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+       "note": "Printed as '13.44 percent' (typo for years)."
+      },
+      "avg_yield_pct": {
+       "value": 4.51,
+       "unit": "%",
+       "as_of": "2019",
+       "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf"
+      }
+     },
+     {
+      "year": 2020,
+      "issued_auction_bn": {
+       "value": 323952,
+       "unit": "bn VND",
+       "as_of": "2020",
+       "url": "https://www.nso.gov.vn/?p=29973",
+       "note": "Via HNX auctions; 108% of the ADJUSTED plan (adjusted plan amount not stated). Verified from search excerpt only."
+      },
+      "pct_of_plan": {
+       "value": 108,
+       "unit": "%",
+       "as_of": "2020",
+       "url": "https://www.nso.gov.vn/?p=29973",
+       "note": "Of the adjusted plan."
+      },
+      "avg_tenor_years": {
+       "value": null,
+       "unit": "years",
+       "as_of": "2020",
+       "url": "https://znews.vn/huy-dong-hon-260000-ty-dong-trai-phieu-chinh-phu-sau-10-thang-post1148856.html",
+       "note": "Full-year figure not found. 10 months: 13.25 years."
+      },
+      "avg_yield_pct": {
+       "value": null,
+       "unit": "%",
+       "as_of": "2020",
+       "url": "https://znews.vn/huy-dong-hon-260000-ty-dong-trai-phieu-chinh-phu-sau-10-thang-post1148856.html",
+       "note": "Full-year figure not found. 10 months: 2.92%. 2021 articles imply ~2.85-2.86% (2021 rate + stated decline) - not stored."
+      }
+     },
+     {
+      "year": 2021,
+      "issued_auction_bn": {
+       "value": 318213,
+       "unit": "bn VND",
+       "as_of": "2021",
+       "url": "https://diendandoanhnghiep.vn/trai-phieu-chinh-phu-nam-2021-dat-98-ke-hoach-phat-hanh-sau-dieu-chinh-10115883.html",
+       "note": "VBMA full-year; 98% of the adjusted plan (amount not stated). HNX at ~17/12/2021: KBNN 313,243 bn = 83.97% of the 2021 plan (https://vneconomy.vn/nam-2021-hnx-huy-dong-thanh-cong-332-467-ty-tang-2-9-so-voi-cung-ky.htm); the original/adjusted plan amounts are not verified."
+      },
+      "pct_of_plan": {
+       "value": 98,
+       "unit": "%",
+       "as_of": "2021",
+       "url": "https://diendandoanhnghiep.vn/trai-phieu-chinh-phu-nam-2021-dat-98-ke-hoach-phat-hanh-sau-dieu-chinh-10115883.html",
+       "note": "Of the adjusted plan."
+      },
+      "avg_tenor_years": {
+       "value": 13.92,
+       "unit": "years",
+       "as_of": "2021",
+       "url": "https://diendandoanhnghiep.vn/trai-phieu-chinh-phu-nam-2021-dat-98-ke-hoach-phat-hanh-sau-dieu-chinh-10115883.html",
+       "note": "MoF."
+      },
+      "avg_yield_pct": {
+       "value": 2.3,
+       "unit": "%",
+       "as_of": "2021",
+       "url": "https://diendandoanhnghiep.vn/trai-phieu-chinh-phu-nam-2021-dat-98-ke-hoach-phat-hanh-sau-dieu-chinh-10115883.html",
+       "note": "MoF. HNX gives 2.27% (to mid-Dec) - https://vneconomy.vn/nam-2021-hnx-huy-dong-thanh-cong-332-467-ty-tang-2-9-so-voi-cung-ky.htm"
+      }
+     },
+     {
+      "year": 2022,
+      "issued_auction_bn": {
+       "value": 203222,
+       "unit": "bn VND",
+       "as_of": "2022",
+       "url": "https://baodauthau.vn/dau-thau-400000-ty-dong-tpcp-nam-2023-ky-vong-mat-bang-lai-suat-giam-post133796.html"
+      },
+      "plan_bn": {
+       "value": 400000,
+       "unit": "bn VND",
+       "as_of": "2022",
+       "url": "https://baodauthau.vn/dau-thau-400000-ty-dong-tpcp-nam-2023-ky-vong-mat-bang-lai-suat-giam-post133796.html"
+      },
+      "pct_of_plan": {
+       "value": 51,
+       "unit": "%",
+       "as_of": "2022",
+       "url": "https://baodauthau.vn/dau-thau-400000-ty-dong-tpcp-nam-2023-ky-vong-mat-bang-lai-suat-giam-post133796.html"
+      },
+      "avg_yield_pct": {
+       "value": 3.41,
+       "unit": "%",
+       "as_of": "2022",
+       "url": "https://baodauthau.vn/dau-thau-400000-ty-dong-tpcp-nam-2023-ky-vong-mat-bang-lai-suat-giam-post133796.html",
+       "note": "To 10/12/2022 KBNN gave 3.35% (https://baodauthau.vn/kho-bac-nha-nuoc-huy-dong-duoc-hon-194000-ty-dong-post132448.html)."
+      },
+      "avg_tenor_years": {
+       "value": null,
+       "unit": "years",
+       "as_of": "2022",
+       "url": "https://baodauthau.vn/kho-bac-nha-nuoc-huy-dong-duoc-hon-194000-ty-dong-post132448.html",
+       "note": "Full-year not found; to 10/12/2022: 12.72 years."
+      }
+     },
+     {
+      "year": 2023,
+      "issued_auction_bn": {
+       "value": 298476,
+       "unit": "bn VND",
+       "as_of": "2023",
+       "url": "https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm",
+       "note": "+39% vs 2022."
+      },
+      "plan_bn": {
+       "value": 400000,
+       "unit": "bn VND",
+       "as_of": "2023",
+       "url": "https://baodauthau.vn/dau-thau-400000-ty-dong-tpcp-nam-2023-ky-vong-mat-bang-lai-suat-giam-post133796.html",
+       "note": "Original plan."
+      },
+      "plan_adjusted_bn": {
+       "value": 305000,
+       "unit": "bn VND",
+       "as_of": "2023",
+       "url": "https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm",
+       "note": "MoF adjusted plan."
+      },
+      "pct_of_plan": {
+       "value": 98,
+       "unit": "%",
+       "as_of": "2023",
+       "url": "https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm",
+       "note": "Of the adjusted plan (74.6% of the original, derived)."
+      },
+      "avg_tenor_years": {
+       "value": 12.58,
+       "unit": "years",
+       "as_of": "2023",
+       "url": "https://nhandan.vn/special/15-nam-he-thong-trai-phieu-chinh-phu-HNX/index.html",
+       "note": "HNX 15-year special. MoF estimate at 30/1/2024: ~12.4-12.5 years (https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm)."
+      },
+      "avg_yield_pct": {
+       "value": 3.3,
+       "unit": "%",
+       "as_of": "2023",
+       "url": "https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm",
+       "note": "MoF estimate 'about 3.3%' (-0.18 pp vs 2022). Conflict: later releases compare 2024 with 3.21% for 2023."
+      }
+     },
+     {
+      "year": 2024,
+      "issued_auction_bn": {
+       "value": 330376,
+       "unit": "bn VND",
+       "as_of": "2024-12-25",
+       "url": "https://thoibaotaichinhvietnam.vn/infographics-phat-hanh-trai-phieu-chinh-phu-dat-330376-ty-dong-trong-nam-2024-167991.html",
+       "note": "KBNN to 25/12/2024 (highest of 2021-2024). HNX full-year figure not found; press excerpts cite 330,375-330,400 bn = 82.59-83% of plan. 11M: 323,006.5 bn = 80.75% (https://thitruongtaichinhtiente.vn/luy-ke-den-het-thang-11-2024-huy-dong-duoc-323-006-5-ty-dong-trai-phieu-chinh-phu-thong-qua-dau-thau-64512.html)."
+      },
+      "plan_bn": {
+       "value": 400000,
+       "unit": "bn VND",
+       "as_of": "2024",
+       "url": "https://thitruongtaichinhtiente.vn/luy-ke-den-het-thang-11-2024-huy-dong-duoc-323-006-5-ty-dong-trai-phieu-chinh-phu-thong-qua-dau-thau-64512.html",
+       "note": "Plan 400,000 bn (implied by 80.75% = 323,006.5; KBNN plan incl. VSS)."
+      },
+      "pct_of_plan": {
+       "value": 82.6,
+       "unit": "%",
+       "as_of": "2024-12-25",
+       "url": "https://thoibaotaichinhvietnam.vn/infographics-phat-hanh-trai-phieu-chinh-phu-dat-330376-ty-dong-trong-nam-2024-167991.html",
+       "note": "Derived: 330,376 / 400,000.",
+       "derived": true
+      },
+      "avg_tenor_years": {
+       "value": 11.12,
+       "unit": "years",
+       "as_of": "2024",
+       "url": "https://thoibaotaichinhvietnam.vn/infographics-phat-hanh-trai-phieu-chinh-phu-dat-330376-ty-dong-trong-nam-2024-167991.html"
+      },
+      "avg_yield_pct": {
+       "value": 2.52,
+       "unit": "%",
+       "as_of": "2024",
+       "url": "https://nhandan.vn/ocop/nam-2025-phat-hanh-hon-349509-ty-dong-trai-phieu-chinh-phu-lai-suat-binh-quan-321nam-post933398.html",
+       "note": "Derived from the 2025 release: 3.21% (2025 to 25/12) minus the stated +0.69 pp; matches press excerpts (2.52%). Excerpt-level.",
+       "derived": true
+      }
+     },
+     {
+      "year": 2025,
+      "issued_auction_bn": {
+       "value": 371499.76,
+       "unit": "bn VND",
+       "as_of": "2025",
+       "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html",
+       "note": "HNX full year; Dec-2025 64,581 bn. Superseded KBNN figure to 25/12: 349,509 bn (https://nhandan.vn/ocop/nam-2025-phat-hanh-hon-349509-ty-dong-trai-phieu-chinh-phu-lai-suat-binh-quan-321nam-post933398.html). A baodautu headline says 376,000 but its body says 371,499.76."
+      },
+      "plan_bn": {
+       "value": 500000,
+       "unit": "bn VND",
+       "as_of": "2025",
+       "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html"
+      },
+      "pct_of_plan": {
+       "value": 74.3,
+       "unit": "%",
+       "as_of": "2025",
+       "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html"
+      },
+      "avg_tenor_years": {
+       "value": 9.78,
+       "unit": "years",
+       "as_of": "2025",
+       "url": "https://www.vcci.com.vn/news/bam-sat-muc-tieu-on-dinh-vi-mo-va-tang-truong",
+       "note": "KBNN; portfolio average remaining maturity 8.54 years. 52 sessions, 211 calls, offered 672,500 bn."
+      },
+      "avg_yield_pct": {
+       "value": 3.26,
+       "unit": "%",
+       "as_of": "2025",
+       "url": "https://www.vcci.com.vn/news/bam-sat-muc-tieu-on-dinh-vi-mo-va-tang-truong",
+       "note": "KBNN full year. To 25/12: 3.21%."
+      }
+     },
+     {
+      "year": 2026,
+      "issued_auction_bn": {
+       "value": 368422.5,
+       "unit": "bn VND",
+       "as_of": "2026-10-31",
+       "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+       "note": "PARTIAL YEAR (Jan-Oct), HNX. Nov-2026 HNX total not yet published/found on 2026-12-03."
+      },
+      "plan_bn": {
+       "value": 500000,
+       "unit": "bn VND",
+       "as_of": "2026",
+       "url": "https://hnx.vn/vi-vn/m-tin-tuc-hnx/Ke%20hoach%20phat%20hanh%20TPCP%20nam%202026-591881-0.html",
+       "note": "Original plan (KBNN CV 12608/KBNN-QLNQ 30/12/2025 per vneconomy)."
+      },
+      "plan_adjusted_bn": {
+       "value": 400000,
+       "unit": "bn VND",
+       "as_of": "2026",
+       "url": "https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-chu-dong-dieu-tiet-truoc-bien-dong-thi-truong-205320.html",
+       "note": "Adjusted plan; document/date of the adjustment not found (reports to end-Aug still used 500,000)."
+      },
+      "pct_of_plan": {
+       "value": 92,
+       "unit": "%",
+       "as_of": "2026-10-31",
+       "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+       "note": "Of the adjusted 400,000 (73.7% of the original 500,000, derived)."
+      },
+      "avg_tenor_years": {
+       "value": 8.57,
+       "unit": "years",
+       "as_of": "2026-10-31",
+       "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+       "note": "-1.27 years y/y."
+      },
+      "avg_yield_pct": {
+       "value": 4.23,
+       "unit": "%",
+       "as_of": "2026-10-31",
+       "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+       "note": "9M: 4.20% (https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-chu-dong-dieu-tiet-truoc-bien-dong-thi-truong-205320.html)."
+      },
+      "partial": true
+     }
+    ],
+    "note": "Plan vs outturn: plan_* are plans; issued_* are outturns. 2026 is Jan-Oct (partial). Up to 2019 the Treasury also placed bonds directly with VSS (issued_vss_bn); from 2020 issuance is reported as HNX auction volume. Rows are not comparable across the 2019/2020 definition break without care.",
+    "issued_auction_bn": [
+     null,
+     null,
+     159921,
+     165797,
+     197769,
+     323952,
+     318213,
+     203222,
+     298476,
+     330376,
+     371499.76,
+     368422.5
+    ],
+    "issued_vss_bn": [
+     null,
+     null,
+     84300,
+     31000,
+     42000,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "issued_total_bn": [
+     null,
+     281750,
+     244221,
+     196797,
+     239769,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "plan_bn": [
+     null,
+     null,
+     null,
+     220970,
+     242000,
+     null,
+     null,
+     400000,
+     400000,
+     400000,
+     500000,
+     500000
+    ],
+    "plan_adjusted_bn": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     305000,
+     null,
+     null,
+     400000
+    ],
+    "pct_of_plan": [
+     null,
+     null,
+     null,
+     89.1,
+     81.7,
+     108,
+     98,
+     51,
+     98,
+     82.6,
+     74.3,
+     92
+    ],
+    "avg_tenor_years": [
+     6.95,
+     8.77,
+     12.52,
+     12.69,
+     13.44,
+     null,
+     13.92,
+     null,
+     12.58,
+     11.12,
+     9.78,
+     8.57
+    ],
+    "avg_yield_pct": [
+     6.36,
+     6.49,
+     6.07,
+     4.71,
+     4.51,
+     null,
+     2.3,
+     3.41,
+     3.3,
+     2.52,
+     3.26,
+     4.23
+    ]
+   },
+   "monthly_2026": {
+    "label_vi": "Phát hành TPCP 2026 theo tháng (HNX)",
+    "label_en": "2026 government bond issuance by month (HNX)",
+    "months": [
+     "T1/26",
+     "T2/26",
+     "T3/26",
+     "T4/26",
+     "T5/26",
+     "T6/26",
+     "T7/26",
+     "T8/26",
+     "T9/26",
+     "T10/26",
+     "T11/26"
+    ],
+    "issued_bn": [
+     26046,
+     34495,
+     19560,
+     45455,
+     33630,
+     23375,
+     18603.8,
+     27756,
+     70139.2,
+     69362,
+     null
+    ],
+    "ytd_bn": [
+     26046,
+     60541,
+     80101,
+     125556,
+     159186,
+     182561,
+     201165,
+     228921.3,
+     299060,
+     368422.5,
+     null
+    ],
+    "sessions": [
+     18,
+     12,
+     16,
+     null,
+     17,
+     20,
+     25,
+     null,
+     25,
+     20,
+     null
+    ],
+    "urls": [
+     "https://baodauthau.vn/huy-dong-26046-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post193742.html",
+     "https://baodauthau.vn/2-thang-dau-nam-2026-huy-dong-duoc-hon-60000-ty-dong-trai-phieu-chinh-phu-post194923.html",
+     "https://baodauthau.vn/huy-dong-19560-ty-dong-trai-phieu-chinh-phu-trong-thang-3-post196864.html",
+     "https://baodauthau.vn/huy-dong-45455-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-trong-thang-4-post198414.html",
+     "https://thoibaotaichinhvietnam.vn/infographics-5-thang-huy-dong-trai-phieu-chinh-phu-dat-159186-ty-dong-198592.html",
+     "https://baodauthau.vn/huy-dong-23375-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-trong-thang-6-post202309.html",
+     "https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-vuot-201-000-ty-dong-sau-7-thang-202105.html",
+     "https://www.vietnamplus.vn/hnx-huy-dong-27756-ty-dong-qua-dau-thau-trai-phieu-chinh-phu-thang-tam-post1136568.vnp",
+     "https://www.vietnamplus.vn/thang-chin-huy-dong-hon-70139-ty-dong-qua-trai-phieu-chinh-phu-qua-dau-thau-post1141008.vnp",
+     "https://thoibaotaichinhvietnam.vn/infographics-10-thang-huy-dong-trai-phieu-chinh-phu-dat-368-422-5-ty-dong-206725.html",
+     null
+    ],
+    "unit": "bn VND",
+    "note": "HNX monthly results via press. Cumulative figures as published by HNX (Apr YTD 125,556 is derived = Q1 80,101 + Apr 45,455; Aug YTD 228,921.3 per HNX/VietnamPlus). Monthly sums reconcile to 368,422.5 at end-Oct. Nov-2026 not yet found (HNX monthly lands ~early next month). Session counts: null where not read. Quarterly: Q1 80,101 (73% of Q1 plan 110,000); Q2 102,460 (derived); Q3 116,499 (derived).",
+    "quarters": {
+     "Q1/26": 80101,
+     "Q2/26": 102460,
+     "Q3/26": 116499,
+     "Q4/26_to_Oct": 69362
+    },
+    "quarters_note": "Q2/Q3 derived from monthly HNX totals."
+   },
+   "plan_2026": {
+    "original_bn": {
+     "value": 500000,
+     "unit": "bn VND",
+     "as_of": "2026",
+     "url": "https://hnx.vn/vi-vn/m-tin-tuc-hnx/Ke%20hoach%20phat%20hanh%20TPCP%20nam%202026-591881-0.html",
+     "note": "MoF task assigned to KBNN; KBNN CV 12608/KBNN-QLNQ 30/12/2025 (per https://vneconomy.vn/ba-yeu-to-anh-huong-chi-phi-vay-cua-chinh-phu-nam-2026.htm)."
+    },
+    "adjusted_bn": {
+     "value": 400000,
+     "unit": "bn VND",
+     "as_of": "2026",
+     "url": "https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-chu-dong-dieu-tiet-truoc-bien-dong-thi-truong-205320.html",
+     "note": "Adjusted; reason/date/document not stated in sources found."
+    },
+    "q1_plan_bn": {
+     "value": 110000,
+     "unit": "bn VND",
+     "as_of": "2026-Q1",
+     "url": "https://www.vcci.com.vn/news/bam-sat-muc-tieu-on-dinh-vi-mo-va-tang-truong",
+     "note": "Q1 plan; Jan-2026 30,000 bn."
+    },
+    "tranches_note": "Quarterly plans after Q1 and per-tenor planned amounts were not found in readable sources. Tenors offered: 5, 7, 10, 15, 20, 30 years (3-year re-tendered from May-2026); volumes by tranche/tenor may be adjusted to market conditions (KBNN).",
+    "outturn_by_tenor_to_oct": {
+     "as_of": "2026-10-31",
+     "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+     "unit": "bn VND",
+     "items": [
+      {
+       "tenor": "10y",
+       "value": 252225.8,
+       "share_pct": 68.5
+      },
+      {
+       "tenor": "5y",
+       "value": 111001.7,
+       "share_pct": 30.1
+      },
+      {
+       "tenor": "3y+15y+30y",
+       "value": 5195,
+       "share_pct": 1.4
+      },
+      {
+       "tenor": "7y",
+       "value": 0,
+       "note": "called, not issued"
+      },
+      {
+       "tenor": "20y",
+       "value": 0,
+       "note": "called, not issued"
+      }
+     ],
+     "note": "Outturn, not plan. Bid acceptance ('tỷ lệ trúng thầu') ~51%."
+    },
+    "borrowing_plan_2026": {
+     "decision": "352/QĐ-TTg, 27/2/2026",
+     "url": "https://nhandan.vn/cong-bo-ke-hoach-vay-tra-no-cong-nam-2026-post957618.html",
+     "unit": "bn VND",
+     "gov_borrowing_max": 969796,
+     "central_budget_borrowing": 959705,
+     "deficit_financing_max": 583700,
+     "borrowing_to_repay_principal_max": 376005,
+     "on_lending": 10092,
+     "gov_repayment_total": 534739,
+     "gov_repayment_direct": 493405,
+     "note": "Whole-of-government borrowing plan (TPCP + ODA/foreign + international bonds); TPCP share not stated in the release."
+    }
+   },
+   "plans": {
+    "y2027": {
+     "status": "plan",
+     "budget_resolution": {
+      "name": "NA resolution on the 2027 state budget estimate (passed 9/11/2026, 471/471)",
+      "number": "48/2026/QH16 (per brief; not confirmed in sources read)",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027-10442489.html"
+     },
+     "total_borrowing_bn": {
+      "value": 1279717,
+      "unit": "bn VND",
+      "as_of": "2027",
+      "url": "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+      "note": "Total state budget borrowing decided by the NA (all instruments)."
+     },
+     "borrowing_to_repay_principal_bn": {
+      "value": 539717,
+      "unit": "bn VND",
+      "as_of": "2027",
+      "url": "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+      "note": "Per the resolution appendix (as reported)."
+     },
+     "deficit_bn": {
+      "value": 739597,
+      "unit": "bn VND",
+      "as_of": "2027",
+      "url": "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+      "note": "= 4.5% of GDP; local deficit 150,779 bn (0.9% GDP)."
+     },
+     "tpcp_issuance_plan_bn": {
+      "value": null,
+      "unit": "bn VND",
+      "as_of": null,
+      "url": null,
+      "note": "No 2027 TPCP issuance plan found as of 2026-12-03. The Government's 2027 borrowing and repayment plan (Debt Law: by 31/12) and KBNN's annual issuance plan (usually late Dec / early Jan via HNX) are due."
+     },
+     "note": "VietnamPlus (6/11/2026) cites ~1.28 quadrillion total borrowing for 2027, up nearly 30% vs 2026."
+    },
+    "y2026_2030": {
+     "status": "plan",
+     "resolution": "26/2026/QH16 (number per brief/search excerpt; article does not print it), adopted 24/4/2026, 484/485",
+     "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+     "gov_borrowing_bn": {
+      "value": 6497000,
+      "unit": "bn VND",
+      "as_of": "2026-2030",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+      "note": "~6.497 quadrillion ('6,497 triệu tỷ')."
+     },
+     "central_budget_borrowing_bn": {
+      "value": 6327000,
+      "unit": "bn VND",
+      "as_of": "2026-2030",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html"
+     },
+     "gov_direct_repayment_bn": {
+      "value": 3200000,
+      "unit": "bn VND",
+      "as_of": "2026-2030",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+      "note": "~3.2 quadrillion."
+     },
+     "local_borrowing_bn": {
+      "value": 622000,
+      "unit": "bn VND",
+      "as_of": "2026-2030",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+      "note": "Local repayment ~47,000 bn."
+     },
+     "guarantee_limit_bn": {
+      "value": 68400,
+      "unit": "bn VND",
+      "as_of": "2026-2030",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html"
+     },
+     "deficit_pct_gdp": {
+      "value": 5,
+      "unit": "% GDP",
+      "as_of": "2026-2030 avg",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+      "note": "Central ~4.4%, local ~0.6%. Ceilings: public debt 60% (warning 50%), government debt 50% (warning 45%), external debt 50% (45%)."
+     },
+     "tpcp_total": {
+      "value": null,
+      "unit": "bn VND",
+      "as_of": null,
+      "url": null,
+      "note": "The 5-year resolution gives no TPCP-specific volume or tenor target in sources read."
+     }
+    }
+   },
+   "holders": {
+    "label_vi": "Cơ cấu nhà đầu tư nắm giữ TPCP",
+    "label_en": "Who holds government bonds",
+    "unit": "% of outstanding",
+    "points": [
+     {
+      "as_of": "2011",
+      "banks_pct": 79.6,
+      "insurance_incl_vss_pct": 19.53,
+      "other_pct": 1.0,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2012",
+      "banks_pct": 83.9,
+      "insurance_incl_vss_pct": 14.6,
+      "other_pct": 1.6,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2013",
+      "banks_pct": 79.8,
+      "insurance_incl_vss_pct": 15.3,
+      "other_pct": 4.7,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2014",
+      "banks_pct": 79.7,
+      "insurance_incl_vss_pct": 16.5,
+      "other_pct": 3.8,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2015",
+      "banks_pct": 76.7,
+      "insurance_incl_vss_pct": 19.5,
+      "other_pct": 3.8,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2016",
+      "banks_pct": 55.4,
+      "insurance_incl_vss_pct": 42.7,
+      "other_pct": 1.7,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2017",
+      "banks_pct": 52.7,
+      "insurance_incl_vss_pct": 45.4,
+      "other_pct": 1.9,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2018",
+      "banks_pct": 47.8,
+      "insurance_incl_vss_pct": null,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+      "source": "MoF"
+     },
+     {
+      "as_of": "2019-12",
+      "banks_pct": 43.9,
+      "insurance_incl_vss_pct": 54.7,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202106.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2020-12",
+      "banks_pct": 45.2,
+      "insurance_incl_vss_pct": 54.1,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202106.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2021-06",
+      "banks_pct": 42.0,
+      "insurance_incl_vss_pct": 57.1,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202109.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2021-09",
+      "banks_pct": 42.3,
+      "insurance_incl_vss_pct": 56.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202111.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2022-03",
+      "banks_pct": 41.4,
+      "insurance_incl_vss_pct": 57.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202206.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2022-06",
+      "banks_pct": 40.5,
+      "insurance_incl_vss_pct": 58.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202209.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2022-09",
+      "banks_pct": 38.9,
+      "insurance_incl_vss_pct": 60.5,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202211.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2022-12",
+      "banks_pct": 40.5,
+      "insurance_incl_vss_pct": 58.9,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202403.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2023-03",
+      "banks_pct": 41.7,
+      "insurance_incl_vss_pct": 57.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202306.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2023-06",
+      "banks_pct": 41.4,
+      "insurance_incl_vss_pct": 58.1,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202309.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2023-09",
+      "banks_pct": 39.9,
+      "insurance_incl_vss_pct": 59.7,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202311.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2023-12",
+      "banks_pct": 39.6,
+      "insurance_incl_vss_pct": 59.7,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202403.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2024-03",
+      "banks_pct": 38.7,
+      "insurance_incl_vss_pct": 60.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202406.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2024-06",
+      "banks_pct": 37.5,
+      "insurance_incl_vss_pct": 61.5,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202509.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2024-09",
+      "banks_pct": 39.4,
+      "insurance_incl_vss_pct": 59.8,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202411.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2025-06",
+      "banks_pct": 37.0,
+      "insurance_incl_vss_pct": 62.0,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202509.pdf",
+      "source": "ADB/MoF"
+     },
+     {
+      "as_of": "2025-09",
+      "banks_pct": 37.4,
+      "insurance_incl_vss_pct": 61.6,
+      "other_pct": null,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202603.pdf",
+      "source": "ADB/MoF"
+     }
+    ],
+    "extra_points": [
+     {
+      "as_of": "2019-09",
+      "banks_pct": 44.0,
+      "vss_pension_pct": 43.1,
+      "insurance_pct": 7.6,
+      "note": "ADB Nov-2020 split VSS ('pension funds') from insurers; foreign 0.6% at Sep-2020.",
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202011.pdf"
+     },
+     {
+      "as_of": "2020-09",
+      "banks_pct": 44.8,
+      "vss_pension_pct": 43.9,
+      "insurance_pct": 6.5,
+      "government_pct": 3.6,
+      "foreign_pct": 0.6,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202011.pdf",
+      "note": "Later restated by ADB (Nov-2021) as insurance 53.9 / banks 44.8."
+     },
+     {
+      "as_of": "2024-12",
+      "banks_plus_insurance_pct": 99.2,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202503.pdf"
+     },
+     {
+      "as_of": "2025-03",
+      "banks_plus_insurance_pct": 98.9,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202506.pdf"
+     },
+     {
+      "as_of": "2025-12",
+      "banks_plus_insurance_pct": 98.7,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202606.pdf",
+      "note": "ADB Sep-2026 gives 98.8% for the same date - conflict, both stored."
+     },
+     {
+      "as_of": "2026-03",
+      "banks_plus_insurance_pct": 97.0,
+      "securities_cos_pct": 0.5,
+      "investment_funds_pct": 0.1,
+      "foreign_pct": 0.1,
+      "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202609.pdf"
+     },
+     {
+      "as_of": "2024-08",
+      "banks_pct": 40,
+      "insurance_finance_funds_pct": 60,
+      "url": "https://nhandan.vn/special/15-nam-he-thong-trai-phieu-chinh-phu-HNX/index.html",
+      "note": "HNX 15-year special: banks ~80% before 2015."
+     }
+    ],
+    "definition": "'Insurance' includes Vietnam Social Security (VSS); press (Vietstock Oct-2026) says VSS alone holds ~60%. Pre-2019 MoF 'Insurance' series grows with VSS loan-to-bond conversions. Foreign holders <1% throughout (MoF: ~1% 2017-18; ADB 0.6-0.8% 2020-22; ~0.1% Mar-2026).",
+    "sbv_note": "No SBV holder line appears in MoF/ADB data (banks + insurers 97-99.5%). TPCP are eligible collateral in SBV open-market operations (repo, secondary market); no source found showing SBV buying at primary auctions. A legal citation for the primary-market prohibition was not verified this run. See FINSYS.sbv.plumbing.facts.gov_bond_holders_sbv_pct.",
+    "note": "Shares as published per report vintage; ADB restates earlier points between editions - not merged."
+   },
+   "secondary": {
+    "label_vi": "Giao dịch TPCP thứ cấp",
+    "label_en": "Secondary-market trading of government bonds",
+    "unit": "bn VND",
+    "annual_mof": {
+     "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+     "years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+     ],
+     "outright_bn": [
+      45268,
+      115857,
+      290847,
+      562281,
+      504985,
+      831220,
+      1036792,
+      899244,
+      1028768
+     ],
+     "repo_bn": [
+      827,
+      18101,
+      57501,
+      176177,
+      219447,
+      459642,
+      866481,
+      958933,
+      891824
+     ],
+     "total_bn": [
+      46095,
+      133958,
+      348348,
+      738458,
+      724432,
+      1290862,
+      1903273,
+      1858177,
+      1920592
+     ],
+     "avg_per_session_bn": [
+      186,
+      536,
+      1393,
+      2990,
+      2921,
+      5143,
+      7613,
+      7432,
+      7682
+     ],
+     "note": "MoF Vietnam Bond Market 2019 (Table 1 + Table 5). The 2018 report printed 2012 outright 15,857 and 2018 outright/repo/total 1,011,027/1,168,904/2,179,931 - revised in the 2019 report; 2019-report values used."
+    },
+    "avg_per_session_points": [
+     {
+      "period": "2021",
+      "value": 11232,
+      "url": "https://vneconomy.vn/nam-2021-hnx-huy-dong-thanh-cong-332-467-ty-tang-2-9-so-voi-cung-ky.htm",
+      "note": "HNX, to mid-Dec 2021; repo 32.67% of value; foreign 2.82% of value."
+     },
+     {
+      "period": "2024",
+      "value": 11780,
+      "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html",
+      "note": "Derived: 2025 average 14,845 / 1.2602 (stated +26.02%).",
+      "derived": true
+     },
+     {
+      "period": "2025",
+      "value": 14845,
+      "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html",
+      "note": "Dec-2025: outright 82.59%, repo 17.41%."
+     },
+     {
+      "period": "H1-2026",
+      "value": 16369,
+      "url": "https://baodauthau.vn/huy-dong-23375-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-trong-thang-6-post202309.html",
+      "note": "+10.2% vs 2025 average."
+     },
+     {
+      "period": "Jan-Oct 2026",
+      "value": 17530,
+      "url": "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+      "note": "+13.34% y/y; article does not clearly separate government from all bonds. Repo 427,318 bn (2.7x y/y), scope unclear."
+     }
+    ],
+    "foreign_net_buy_bn": [
+     {
+      "period": "2021",
+      "value": 9721,
+      "url": "https://vneconomy.vn/nam-2021-hnx-huy-dong-thanh-cong-332-467-ty-tang-2-9-so-voi-cung-ky.htm"
+     },
+     {
+      "period": "2025",
+      "value": 6002,
+      "url": "https://vneconomy.vn/ba-yeu-to-anh-huong-chi-phi-vay-cua-chinh-phu-nam-2026.htm",
+      "note": "Mainly Q2, 5-15 year tenors."
+     },
+     {
+      "period": "2025-12",
+      "value": 70,
+      "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html",
+      "note": "Foreign share of trading value 3.82% in Dec-2025."
+     }
+    ]
+   },
+   "outstanding": {
+    "label_vi": "Quy mô TPCP niêm yết tại HNX",
+    "label_en": "Government bonds listed on HNX (face value)",
+    "unit": "bn VND",
+    "points": [
+     {
+      "as_of": "2009-12",
+      "value": 159546,
+      "url": "https://nhandan.vn/special/15-nam-he-thong-trai-phieu-chinh-phu-HNX/index.html",
+      "note": "8.77% of GDP."
+     },
+     {
+      "as_of": "2018-12",
+      "value": 924855,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+     },
+     {
+      "as_of": "2019-12",
+      "value": 987814,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf"
+     },
+     {
+      "as_of": "2023-12",
+      "value": 1798875.4,
+      "url": "https://vneconomy.vn/no-cong-cach-xa-muc-tran-co-cau-no-chuyen-bien-tich-cuc.htm"
+     },
+     {
+      "as_of": "2024-08-31",
+      "value": 2145604,
+      "url": "https://nhandan.vn/special/15-nam-he-thong-trai-phieu-chinh-phu-HNX/index.html"
+     },
+     {
+      "as_of": "2025-12-31",
+      "value": 2534950,
+      "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html"
+     },
+     {
+      "as_of": "2026-05-31",
+      "value": 2691995,
+      "url": "https://thoibaotaichinhvietnam.vn/infographics-5-thang-huy-dong-trai-phieu-chinh-phu-dat-159186-ty-dong-198592.html",
+      "note": "via nhandan/HNX monthly; excerpt-level."
+     },
+     {
+      "as_of": "2026-06-30",
+      "value": 2715370,
+      "url": "https://baodauthau.vn/huy-dong-23375-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-trong-thang-6-post202309.html"
+     }
+    ],
+    "adb_treasury_bonds_outstanding": {
+     "unit": "bn VND",
+     "definition": "ADB Asia Bond Monitor 'Treasury bonds' (different scope from HNX listed value; not merged).",
+     "points": [
+      {
+       "as_of": "2016-12",
+       "value": 736932,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_201803.pdf"
+      },
+      {
+       "as_of": "2017-12",
+       "value": 788918,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_201803.pdf",
+       "note": "Revised to 796,551 in ABM Mar-2019."
+      },
+      {
+       "as_of": "2018-12",
+       "value": 898393,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_201903.pdf"
+      },
+      {
+       "as_of": "2019-12",
+       "value": 978904,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202003.pdf"
+      },
+      {
+       "as_of": "2020-12",
+       "value": 1207228,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202103.pdf",
+       "note": "Revised to 1,227,742 in ABM Mar-2022."
+      },
+      {
+       "as_of": "2021-12",
+       "value": 1349811,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202203.pdf"
+      },
+      {
+       "as_of": "2022-12",
+       "value": 1525134,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202303.pdf"
+      },
+      {
+       "as_of": "2024-12",
+       "value": 2220400,
+       "url": "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202503.pdf",
+       "note": "'Treasury and other government bonds' (incl. guaranteed and municipal) - broader."
+      }
+     ]
+    },
+    "cross_ref": "FINSYS.sbv.plumbing.facts.gov_bond_outstanding (~2.67 quadrillion, Mar-2026, MoF)."
+   },
+   "repayments": {
+    "label_vi": "Trả nợ gốc và đáo hạn TPCP",
+    "label_en": "Principal repayments and maturities",
+    "tpcp_maturing_2026_bn": {
+     "value": 38000,
+     "unit": "bn VND",
+     "as_of": "2026",
+     "url": "https://vneconomy.vn/ba-yeu-to-anh-huong-chi-phi-vay-cua-chinh-phu-nam-2026.htm",
+     "note": "~38,000 bn, lowest in 5 years, mostly in early months (charts sourced MoF, VCBS). Full maturity profile by year not found."
+    },
+    "maturity_profile": {
+     "value": null,
+     "unit": "bn VND",
+     "as_of": null,
+     "url": null,
+     "note": "Year-by-year TPCP principal due not found in MoF/VBMA public releases read. MoF 2018: portfolio by time to maturity end-2018: <=1y 9.1%, 1-5y 38.3%, >5y 52.6% (https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf)."
+    },
+    "portfolio_avg_time_to_maturity_years": [
+     {
+      "as_of": "2014",
+      "value": 4.87,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+     },
+     {
+      "as_of": "2016",
+      "value": 5.98,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+     },
+     {
+      "as_of": "2017",
+      "value": 6.7,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+     },
+     {
+      "as_of": "2018",
+      "value": 6.83,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf"
+     },
+     {
+      "as_of": "2019",
+      "value": 7.42,
+      "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf"
+     },
+     {
+      "as_of": "2025",
+      "value": 8.54,
+      "url": "https://www.vcci.com.vn/news/bam-sat-muc-tieu-on-dinh-vi-mo-va-tang-truong"
+     }
+    ],
+    "gov_repayment_plan_2026_bn": {
+     "value": 534739,
+     "unit": "bn VND",
+     "as_of": "2026",
+     "url": "https://nhandan.vn/cong-bo-ke-hoach-vay-tra-no-cong-nam-2026-post957618.html",
+     "note": "All government debt (not TPCP-only); direct 493,405 bn. Plan."
+    },
+    "borrowing_to_repay_principal_2027_bn": {
+     "value": 539717,
+     "unit": "bn VND",
+     "as_of": "2027",
+     "url": "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+     "note": "All government debt. Plan."
+    },
+    "buybacks_switches": {
+     "value": 12802,
+     "unit": "bn VND",
+     "as_of": "2011-2018",
+     "url": "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+     "note": "Bond switching operations by KBNN over 2011-2018 (cumulative). No buyback/switch volumes found for 2019-2026. KBNN also does term repurchase (reverse repo) of TPCP with idle cash (Circular 107/2020, amended 12/2023) - a cash-management tool, not a retirement."
+    }
+   },
+   "auction_yields": {
+    "label_vi": "Lãi suất trúng thầu phiên cuối tháng",
+    "label_en": "Winning yields at the last auction of the month",
+    "unit": "%",
+    "points": [
+     {
+      "as_of": "2025-12",
+      "5y": 3.2,
+      "10y": 4.0,
+      "30y": 4.13,
+      "url": "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html"
+     },
+     {
+      "as_of": "2026-01",
+      "5y": 3.3,
+      "10y": 4.04,
+      "15y": 4.12,
+      "url": "https://baodauthau.vn/huy-dong-26046-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post193742.html"
+     },
+     {
+      "as_of": "2026-02",
+      "10y": 4.09,
+      "url": "https://baodauthau.vn/2-thang-dau-nam-2026-huy-dong-duoc-hon-60000-ty-dong-trai-phieu-chinh-phu-post194923.html"
+     },
+     {
+      "as_of": "2026-09",
+      "5y": 4.27,
+      "10y": 4.43,
+      "30y": 4.62,
+      "url": "https://www.vietnamplus.vn/thang-chin-huy-dong-hon-70139-ty-dong-qua-trai-phieu-chinh-phu-qua-dau-thau-post1141008.vnp"
+     },
+     {
+      "as_of": "2026-10",
+      "note": "5y and 10y unchanged from end-Sep (4.27/4.43).",
+      "url": "https://thoibaotaichinhvietnam.vn/infographics-10-thang-huy-dong-trai-phieu-chinh-phu-dat-368-422-5-ty-dong-206725.html"
+     }
+    ]
+   },
+   "conflicts": [
+    "2026 plan: 500,000 bn (KBNN Dec-2025; % of plan in reports to Aug) vs adjusted 400,000 bn (reports from Oct-2026). Both stored; % of plan quoted on the base each source used.",
+    "Sep-2026 issuance: HNX 70,139.2 bn vs FINSYS.sbv.plumbing.facts.gov_bond_issued_2026_sep 70,179 (derived from rounded MoF 299,100). HNX figure is firmer.",
+    "2025 average yield 3.26% (full year) vs 3.21% (to 25/12); 2023 yield ~3.3% (MoF estimate) vs 3.21% (later comparisons); 2023 tenor 12.58 vs ~12.4-12.5.",
+    "2016 tenor 8.77 vs 8.71; 2017 yield 6.07% vs 5.98%; 2016 total 281,750 vs ~312,300 implied by MoF's 2017 -21.8%.",
+    "Holders Dec-2025 banks+insurance 98.7% (ABM Jun-2026) vs 98.8% (ABM Sep-2026)."
+   ],
+   "gaps": [
+    "2015 issuance total; 2020 full-year tenor/yield; 2022 full-year tenor; HNX full-year 2024 total (KBNN to 25/12 used)",
+    "Plan amounts for 2016, 2017, 2020, 2021 (adjusted plans not stated)",
+    "2026 per-tranche/per-tenor plan after Q1; Nov-2026 monthly result",
+    "2027 TPCP issuance plan and 2027 borrowing-plan decision (due by 31/12/2026)",
+    "Holder split for Dec-2024, Mar-2025, Dec-2025, Mar-2026 (only combined shares in ADB text)",
+    "Secondary trading totals 2020-2025 (only per-session averages), annual foreign net buying except 2021 and 2025",
+    "Maturity profile by year; buybacks/switches after 2018"
+   ],
+   "sources": [
+    "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2018.pdf",
+    "https://asianbondsonline.adb.org/documents/vmof-vietnam-bond-market-2019.pdf",
+    "https://vjol.info.vn/TC/article/download/45822/37118/",
+    "https://asianbondsonline.adb.org/vietnam/market_summary/vn_market_summary_202609.pdf",
+    "https://www.vietnamplus.vn/thi-truong-trai-phieu-linh-hoat-dieu-hanh-dong-von-tao-da-but-pha-cho-nam-2027-post1146679.vnp",
+    "https://thoibaotaichinhvietnam.vn/huy-dong-trai-phieu-chinh-phu-chu-dong-dieu-tiet-truoc-bien-dong-thi-truong-205320.html",
+    "https://baodauthau.vn/thang-122025-huy-dong-64581-ty-dong-trai-phieu-chinh-phu-qua-dau-thau-post192115.html",
+    "https://www.vcci.com.vn/news/bam-sat-muc-tieu-on-dinh-vi-mo-va-tang-truong",
+    "https://nhandan.vn/cong-bo-ke-hoach-vay-tra-no-cong-nam-2026-post957618.html",
+    "https://vcci.com.vn/news/ngan-sach-2027-va-bai-toan-can-doi-nguon-luc-cho-muc-tieu-phat-trien",
+    "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-tai-chinh-quoc-gia-va-vay-tra-no-cong-5-nam-giai-doan-2026-2030-10414840.html",
+    "https://vneconomy.vn/ba-yeu-to-anh-huong-chi-phi-vay-cua-chinh-phu-nam-2026.htm"
+   ],
+   "raw_notes": "raw/govbonds/progress.log (git-ignored); ADB summaries in raw/govbonds/adb, MoF reports in raw/govbonds/papers."
   }
  }
 }
