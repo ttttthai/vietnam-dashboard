@@ -171,7 +171,8 @@ Agent definitions live in `.claude/agents/`:
 Agents propose changes and wait for approval, with two pre-approved scheduled runs (local scheduled tasks, run while
 the Claude app is open):
 - `weekly-all-agents-update` — Thursdays 23:59 ICT: every tab agent updates its file, Research cross-checks, Ed
-  refreshes the story layer, the Narrator reviews the market and updates the films; logged in `data/research/weekly_log/`,
+  refreshes the story layer, the Narrator reviews the market and updates the films (then
+  `raw/voice/venv/bin/python tools/build/record_narration.py` re-records changed Vietnamese lines into `audio/vi/`); logged in `data/research/weekly_log/`,
   merged into main and pushed.
 - `daily-living-prices` — every day 05:00 ICT: Living refreshes everyday prices; merged into main and pushed.
 The server's own 06:00 ICT job refreshes the market snapshot (indices, FX incl. the Vietcombank USD rate, bank prices).

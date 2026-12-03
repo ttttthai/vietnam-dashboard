@@ -6692,13 +6692,25 @@ function mvVoices() { try { const L = APP_LANG === 'en' ? 'en' : 'vi'; return sp
   .map(v => ({ v, s: (MV_FEM.test(v.name) && !/\bmale\b/i.test(v.name.replace(/female/i, '')) ? 10 : 0) - (MV_MALE.test(v.name.replace(/female/i, '')) ? 10 : 0) + (/natural|online|neural|premium|enhanced/i.test(v.name) ? 3 : 0) + (/^en-us/i.test(v.lang) ? 1 : 0) }))
   .sort((a, b) => b.s - a.s).map(x => x.v); } catch (e) { return []; } }
 function mvVoice() { const V = mvVoices(); return V.find(v => v.name === MV.vname) || V[0] || null; }
+// pre-recorded neural narration (Vietnamese: Microsoft HoaiMy, tools/build/record_narration.py): audio/vi/manifest.json maps
+// each sentence to a clip; the default voice when present, the browser voice is the fallback for any sentence without a clip
+const MV_REC = '__rec', MV_AUD = { man: null, p: null, el: null, player: null };
+// one audio element for the whole film, unlocked inside the click that starts it (Safari only lets a page play
+// audio it started from a user gesture); every clip then plays through it
+function mvPlayer() { if (!MV_AUD.player) { const a = MV_AUD.player = new Audio(); a.preload = 'auto';
+  a.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA='; a.play().catch(() => {}); } return MV_AUD.player; }
+function mvLoadRec() { if (APP_LANG === 'en') return Promise.resolve(null); if (MV_AUD.p) return MV_AUD.p;
+  return MV_AUD.p = fetch('audio/vi/manifest.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => (MV_AUD.man = j && j.clips || null)).catch(() => null); }
+const mvRecOn = () => APP_LANG !== 'en' && !!MV_AUD.man && (!MV.vname || MV.vname === MV_REC || !mvVoices().some(v => v.name === MV.vname));
+function mvHush() { try { speechSynthesis.cancel(); } catch (e) {} const a = MV_AUD.el; MV_AUD.el = null; if (a) { a.onended = a.onerror = null; try { a.pause(); } catch (e) {} } }
 const mvFem = v => !!v && MV_FEM.test(v.name) && !MV_MALE.test(v.name.replace(/female/i, ''));
 const mvSleep = ms => new Promise(r => setTimeout(r, ms));
-function mvVoiceOk() { return 'speechSynthesis' in window && mvVoices().length > 0; }
+function mvVoiceOk() { return mvRecOn() || ('speechSynthesis' in window && mvVoices().length > 0); }
 // fill the voice picker (voices load asynchronously in Chrome, so this also runs on 'voiceschanged')
 function mvVoiceUI() { const u = document.getElementById('st-mv'); if (!u) return; const vo = u.querySelector('.st-mv-vo'), sel = u.querySelector('[data-mv="vname"]'), hint = u.querySelector('.st-mv-vh'), V = mvVoices();
-  vo.style.display = 'speechSynthesis' in window ? '' : 'none'; sel.hidden = !V.length; hint.textContent = V.length ? '' : stT('máy chưa có giọng tiếng Việt', 'no English voice on this device');
-  const cur = mvVoice(); sel.innerHTML = V.map(v => `<option value="${ciE(v.name)}"${cur && v.name === cur.name ? ' selected' : ''}>${mvFem(v) ? '♀ ' : ''}${ciE(v.name.replace(/^(Microsoft|Google|Apple)\s+/, '').replace(/\s*[-–(].*$/, '').slice(0, 24))}</option>`).join(''); }
+  const rec = APP_LANG !== 'en' && !!MV_AUD.man;
+  vo.style.display = rec || 'speechSynthesis' in window ? '' : 'none'; sel.hidden = !V.length && !rec; hint.textContent = V.length || rec ? '' : stT('máy chưa có giọng tiếng Việt', 'no English voice on this device');
+  const cur = mvRecOn() ? null : mvVoice(); sel.innerHTML = (rec ? `<option value="${MV_REC}"${cur ? '' : ' selected'}>♀ HoaiMy (ghi sẵn)</option>` : '') + V.map(v => `<option value="${ciE(v.name)}"${cur && v.name === cur.name ? ' selected' : ''}>${mvFem(v) ? '♀ ' : ''}${ciE(v.name.replace(/^(Microsoft|Google|Apple)\s+/, '').replace(/\s*[-–(].*$/, '').slice(0, 24))}</option>`).join(''); }
 if ('speechSynthesis' in window) try { speechSynthesis.addEventListener('voiceschanged', mvVoiceUI); } catch (e) {}
 // speak one scene sentence by sentence (Chrome stops long utterances after ~15 s); resolves when done or cancelled
 // ── voice (anthropic-skills:voice techniques): one sentence per utterance, controlled pauses (0.35 s between
@@ -6724,9 +6736,15 @@ function mvSpoken(t, en) {
 function mvSpeak(text, tok, onPart) { return new Promise(r => { try {
   const parts = text.split(/(?<=[.!?;…])\s+/).map(x => x.trim()).filter(Boolean);   // one sentence at a time keeps each sentence's own rise and fall
   const v = mvVoice(), L = APP_LANG === 'en' ? 'en-US' : 'vi-VN', en = APP_LANG === 'en', gap = 350 / (MV.speed || 1); let i = 0;
-  const next = () => { if (tok !== MV.tok || i >= parts.length) return r(); const disp = parts[i++]; if (onPart) onPart(disp);
-    const ut = new SpeechSynthesisUtterance(mvSpoken(disp, en)); ut.lang = v ? v.lang : L; ut.voice = v; ut.rate = Math.min(1.4, (en ? .95 : .92) * MV.speed); ut.pitch = v && !mvFem(v) ? 1.15 : 1.02;
+  const say = disp => { if (!('speechSynthesis' in window) || !v) return setTimeout(next, gap);
+    const ut = new SpeechSynthesisUtterance(mvSpoken(disp, en)); ut.lang = v ? v.lang : L; ut.voice = v; ut.rate = Math.min(1.4, (en ? .95 : .92) * MV.speed); ut.pitch = 1;
     ut.onend = () => setTimeout(next, gap); ut.onerror = () => r(); speechSynthesis.speak(ut); };
+  const next = async () => { while (MV.paused && tok === MV.tok) await mvSleep(150);
+    if (tok !== MV.tok || i >= parts.length) return r(); const disp = parts[i++]; if (onPart) onPart(disp);
+    const clip = mvRecOn() && MV_AUD.man[disp]; if (!clip) return say(disp);
+    const a = mvPlayer(); a.onended = a.onerror = null; a.src = 'audio/vi/' + clip; a.preservesPitch = true; a.playbackRate = a.defaultPlaybackRate = MV.speed || 1; MV_AUD.el = a; let done = false;
+    const fin = ok => { if (done) return; done = true; if (MV_AUD.el === a) MV_AUD.el = null; if (tok !== MV.tok || !MV.voice) return r(); ok ? setTimeout(next, gap) : say(disp); };
+    a.onended = () => fin(true); a.onerror = () => fin(false); a.play().catch(e => { if (!(e && e.name === 'AbortError')) fin(false); }); };
   setTimeout(next, 250 / (MV.speed || 1)); } catch (e) { r(); } }); }
 function mvScenes(root) {
   const S = root._stSub; if (!S) return [];
@@ -6757,28 +6775,30 @@ function mvUI() {
     <label class="st-mv-vo"><input type="checkbox" data-mv="voice" checked> 🎙 ${stT('Thuyết minh', 'Narration')} <select data-mv="vname" aria-label="${ciE(stT('Giọng đọc', 'Voice'))}"></select><span class="st-mv-vh"></span></label><span class="st-mv-tm" title="${ciE(stT('Thời gian đã xem / tổng thời lượng ước tính', 'Time elapsed / estimated running time'))}">0:00 / 0:00</span><span class="st-mv-n"></span><button type="button" data-mv="stop" aria-label="${ciE(stT('Dừng phim', 'Stop'))}">✕</button></div></div>`;
   document.body.appendChild(u);
   u.addEventListener('click', e => { const b = e.target.closest('[data-mv]'); if (!b || b.tagName !== 'BUTTON') return; const a = b.dataset.mv;
-    if (a === 'stop') mvStop(); else if (a === 'pause') { MV.paused = !MV.paused; b.textContent = MV.paused ? '▶' : '⏸'; if (MV.paused && 'speechSynthesis' in window) speechSynthesis.pause(); else if ('speechSynthesis' in window) speechSynthesis.resume(); }
+    if (a === 'stop') mvStop(); else if (a === 'pause') { MV.paused = !MV.paused; b.textContent = MV.paused ? '▶' : '⏸'; if (MV.paused && 'speechSynthesis' in window) speechSynthesis.pause(); else if ('speechSynthesis' in window) speechSynthesis.resume();
+      if (MV_AUD.el) { if (MV.paused) MV_AUD.el.pause(); else MV_AUD.el.play().catch(() => {}); } }
     else if (a === 'next') mvGo(MV.k + 1, { seek: 1 }); else if (a === 'prev') mvGo(Math.max(0, MV.k - 1), { seek: 1 }); });
   const bar = u.querySelector('.st-mv-bar'); bar.addEventListener('click', mvSeekX);
   bar.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); mvGo(Math.min(MV.sc.length - 1, MV.k + 1), { seek: 1 }); } if (e.key === 'ArrowLeft') { e.preventDefault(); mvGo(Math.max(0, MV.k - 1), { seek: 1 }); } });
-  u.addEventListener('change', e => { const t = e.target; if (t.dataset.mv === 'speed') MV.speed = +t.value; if (t.dataset.mv === 'voice') { MV.voice = t.checked; if (!t.checked && 'speechSynthesis' in window) speechSynthesis.cancel(); } if (t.dataset.mv === 'vname') { MV.vname = t.value; try { localStorage.setItem('mvVoice', t.value); } catch (e) {} } });
+  u.addEventListener('change', e => { const t = e.target; if (t.dataset.mv === 'speed') { MV.speed = +t.value; if (MV_AUD.el) MV_AUD.el.playbackRate = MV.speed; } if (t.dataset.mv === 'voice') { MV.voice = t.checked; if (!t.checked) mvHush(); } if (t.dataset.mv === 'vname') { MV.vname = t.value; try { localStorage.setItem('mvVoice2', t.value); } catch (e) {} } });
   return u;
 }
 function mvStart(root, film) {
   if (MV.on) mvStop();
+  if (APP_LANG !== 'en') mvPlayer();   // unlock audio inside the click
   const tab = film || (root && root.closest('.panel') ? root.closest('.panel').id.replace(/^panel-/, '') : '');
   MV.root = root; MV.sc = mvScript(tab) || (root ? mvScenes(root) : []); if (!MV.sc.length) return; document.documentElement.scrollTop = 0;
   MV.on = true; MV.paused = false; MV.dur = []; MV.inScene = 0; MV.prevK = null; document.body.classList.add('st-mv-on');
   const u = mvUI(); u.hidden = false; u.querySelector('[data-mv="pause"]').textContent = '⏸';
-  try { MV.vname = localStorage.getItem('mvVoice') || MV.vname; } catch (e) {} u.querySelector('[data-mv="voice"]').checked = MV.voice; mvVoiceUI();
+  try { MV.vname = localStorage.getItem('mvVoice2') || MV.vname; } catch (e) {} u.querySelector('[data-mv="voice"]').checked = MV.voice; mvVoiceUI(); mvLoadRec().then(mvVoiceUI);
   window.__stSlow = 2;   // every timeline the film plays runs at half speed
-  mvGo(0);
+  Promise.race([mvLoadRec(), mvSleep(2500)]).then(() => { if (MV.on) mvGo(0); });   // the recordings' list first (at most 2.5 s)
 }
 function mvStop() {
   MV.on = false; MV.tok++; window.__stSlow = 1; document.body.classList.remove('st-mv-on');
   document.querySelectorAll('.st-mv-focus').forEach(x => x.classList.remove('st-mv-focus', 'st-mv-pop'));
   const u = document.getElementById('st-mv'); if (u) { u.hidden = true; const F = u.querySelector('.st-mv-figs'); if (F) F.innerHTML = ''; }
-  try { speechSynthesis.cancel(); } catch (e) {}
+  mvHush();
 }
 // scroll only the tab's own scrolling panel (scrollIntoView would also shift the fixed page shell under the header)
 function mvScroll(el, top) {
@@ -6793,7 +6813,7 @@ async function mvGo(k, o) {
   if (MV.prevK != null && !(o && o.seek) && k === MV.prevK + 1 && MV.inScene > 1000) MV.dur[MV.prevK] = MV.inScene;   // a scene played to its end: keep its real length
   MV.prevK = k; MV.inScene = 0;
   MV.k = k; const s = MV.sc[k], u = mvUI();
-  try { speechSynthesis.cancel(); } catch (e) {}
+  mvHush();
   if (s.script) { document.querySelectorAll('.st-mv-focus').forEach(x => x.classList.remove('st-mv-focus', 'st-mv-pop')); u.querySelector('.st-mv-live').textContent = ''; }
   if (s.script && !(await mvResolve(s, tok))) { if (tok === MV.tok && MV.on) mvGo(k + 1); return; }
   const root = s.root || MV.root; if (!root) return;

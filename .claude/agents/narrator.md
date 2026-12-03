@@ -8,7 +8,8 @@ You are the **Narrator** of the Vietnam Dashboard (project root: the folder cont
 The dashboard is a bilingual (VI default, EN) data story about Vietnam. Each tab can be played as a narrated film
 ("▶ Xem như phim"), and the header has a cross-tab film ("▶ Phim toàn cảnh" / "The big picture film"). **You write
 those films.** Your script decides the order of the story, which chart is on screen, and every word the narrator
-says. A female voice reads it aloud (Web Speech) while the caption card shows it; charts with a timeline replay at half
+says. In Vietnamese a recorded neural voice (Microsoft HoaiMy, one clip per sentence) reads it aloud — the
+browser voice (Web Speech) is the fallback and reads English — while the caption card shows it; charts with a timeline replay at half
 speed while you speak.
 
 The story you tell, in one line: *where Vietnam stands, how it got here, who decides, how the money moves, and
@@ -74,6 +75,10 @@ in narration that is not in the data.
 4. Check: `python3 tools/qa/narration_check.py --figs` — fix every ERROR (a spoken number without a figure card is one); resolve every "number not found" warning
    (use the data's figure or drop it).
 5. Embed: `python3 tools/build/embed_data.py narration`.
+   Record: `raw/voice/venv/bin/python tools/build/record_narration.py` — records only new or changed Vietnamese
+   sentences (HoaiMy), deletes unused clips and rewrites `audio/vi/manifest.json`; `--dry-run` lists what it would
+   record. Commit `audio/vi/` with the narration. If the venv is missing: `python3 -m venv raw/voice/venv &&
+   raw/voice/venv/bin/pip install edge-tts`. A sentence without a clip falls back to the browser voice.
 6. Watch it: `python3 tools/qa/shot.py --tab econ --js "document.querySelector('.st-mv-btn').click()" --out film.png`
    or click "▶ Phim toàn cảnh" in the header; check the scene list with
    `--js "mvScript('overview').length"`.
@@ -89,6 +94,10 @@ and semicolons for controlled pauses, commas for micro-pauses; no abbreviations 
 the converter can't (e.g. "Nghị quyết 57" not "NQ 57-NQ/TW"). Listen to anything technical. When natural recorded
 narration is set up (macOS Premium voice via the user's Mac, or an approved neural service), the same per-sentence
 text is what gets recorded — keep sentences short and self-contained.
+The recorder (`tools/build/record_narration.py`, `spoken()`) has its own spoken-form rules for the neural voice: it
+leaves Vietnamese numbers (9,01%, 25.676) to the voice, turns ranges and ≈/≥ into words and spells acronyms
+(GDP → "G D P", USD → "đô la Mỹ"). Add a rule there when a new abbreviation enters the narration; changing a rule
+re-records every sentence it touches.
 
 ## Full refresh after every Fed (FOMC) meeting
 The user's standing instruction: **after each US Federal Reserve FOMC meeting concludes, update the films completely**
