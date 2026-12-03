@@ -1483,6 +1483,20 @@ def root():
     return FileResponse(HTML_FILE)
 
 
+# pre-recorded film narration (tools/build/record_narration.py): audio/<lang>/<hash>.mp3 + manifest.json
+AUDIO_DIR = (ROOT / "audio").resolve()
+
+
+@app.get("/audio/{path:path}")
+def audio_file(path: str):
+    f = (AUDIO_DIR / path).resolve()
+    if AUDIO_DIR not in f.parents or not f.is_file() or f.suffix not in (".mp3", ".json"):
+        return JSONResponse({"error": "not found"}, status_code=404)
+    if f.suffix == ".mp3":   # clip names are content hashes, so they never change
+        return FileResponse(f, media_type="audio/mpeg", headers={"Cache-Control": "public, max-age=31536000, immutable"})
+    return FileResponse(f, media_type="application/json", headers={"Cache-Control": "no-cache"})
+
+
 @app.get("/api/snapshot")
 def api_snapshot():
     return JSONResponse({**SNAPSHOT, "rates": fetch_rates()})   # rates re-read from the agents' data files
